@@ -1,0 +1,7 @@
+faster-whisper>=1.1
+numpy
+Pillow
+flask>=3.0
+# Whisper en GPU (Windows): librerías CUDA 12 para CTranslate2
+nvidia-cublas-cu12
+nvidia-cudnn-cu12==9.*

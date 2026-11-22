@@ -1,0 +1,168 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Editor de gameplays</title>
+<link rel="stylesheet" href="{{ url_for('static', filename='app.css') }}">
+</head>
+<body>
+<header class="barra">
+  <div class="marca">🎬 <button id="btn-proyecto" class="btn-proyecto" title="Proyectos: nuevo, abrir, recientes">📁 <b id="nombre-proyecto">Proyecto</b> ▾</button>
+    <span id="tipo-proyecto" class="chip-tipo"></span> <span id="ruta-config" class="tenue"></span></div>
+  <div class="acciones">
+    <span id="rec" class="rec oculto" title="Análisis en directo en marcha" onclick="App.irDirecto()"></span>
+    <span id="aviso-cambios" class="aviso oculto">Cambios sin guardar</span>
+    <button id="btn-guardar" class="primario" title="Guarda la configuración y el proyecto (Ctrl+S)">Guardar</button>
+    <button id="btn-ejecutar" title="Analiza la partida con las instrucciones y crea el proyecto de edición">▶ Analizar</button>
+    <button id="btn-render" title="Renderiza el proyecto tal como está en la línea de tiempo">🎬 Renderizar</button>
+    <button id="btn-detener" class="peligro oculto">■ Detener</button>
+  </div>
+</header>
+
+<main class="area">
+  <!-- Visor -->
+  <section class="visor">
+    <div class="visor-herr">
+      <button id="btn-facecam" title="Arrastra sobre el fotograma para marcar la facecam (F)">▭ Seleccionar facecam</button>
+      <span id="info-facecam" class="tenue"></span>
+      <span class="hueco"></span>
+      <button class="paso" data-paso="-10" title="−10 s (Mayús+←)">⏪</button>
+      <button class="paso" data-paso="-1" title="−1 s (←)">◀</button>
+      <button id="btn-play" class="play" title="Reproducir / pausa (espacio)">▶</button>
+      <input id="tc" class="tc" value="00:00:00" title="Escribe un tiempo y pulsa Intro">
+      <button class="paso" data-paso="1" title="+1 s (→)">▶</button>
+      <button class="paso" data-paso="10" title="+10 s (Mayús+→)">⏩</button>
+    </div>
+    <div class="escenario" id="escenario">
+      <div class="lienzo" id="lienzo">
+        <img id="fotograma" alt="">
+        <video id="vid-a" class="previa oculto" playsinline preload="auto"></video>
+        <video id="vid-b" class="previa oculto" playsinline preload="auto"></video>
+        <div id="cargando" class="cargando oculto">cargando…</div>
+        <div id="etiqueta-visor" class="etiqueta-visor oculto"></div>
+        <div id="caja-facecam" class="caja oculto">
+          <span class="etq">FACECAM</span>
+          <i data-h="nw"></i><i data-h="ne"></i><i data-h="sw"></i><i data-h="se"></i>
+        </div>
+      </div>
+      <div id="vacio" class="vacio">
+        <p>Añade el vídeo del gameplay para empezar, o analiza la partida en directo mientras juegas.</p>
+        <button class="primario" onclick="App.anadirVideo()">+ Añadir vídeo</button>
+        <button onclick="App.irDirecto()">● Análisis en directo</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inspector -->
+  <aside class="inspector">
+    <nav id="pestanas" class="pestanas"></nav>
+    <div id="panel" class="panel"></div>
+  </aside>
+
+  <!-- Línea de tiempo -->
+  <section class="linea">
+    <div class="linea-herr">
+      <div class="segmentado" id="modos">
+        <button data-modo="fuentes" title="Los vídeos de la sesión y sus pistas de audio">Fuentes</button>
+        <button data-modo="edicion" title="El proyecto de edición: regiones incluidas y excluidas">Edición</button>
+      </div>
+      <span id="herr-fuentes" class="herr-grupo">
+        <button onclick="App.anadirVideo()" title="Añade la continuación de la sesión (otro archivo seguido)">+ Vídeo</button>
+        <button onclick="App.anadirAudioExterno()">+ Audio externo</button>
+      </span>
+      <span id="herr-edicion" class="herr-grupo oculto">
+        <select id="vista" title="Cómo se muestra la línea de tiempo">
+          <option value="completo">Vídeo completo (= incluido, X excluido)</option>
+          <option value="edicion">Solo lo incluido (resultado)</option>
+        </select>
+        <button id="btn-deshacer" title="Deshacer (Ctrl+Z)">↶</button>
+        <button id="btn-rehacer" title="Rehacer (Ctrl+Y)">↷</button>
+        <button id="btn-cortar" title="Cortar la región en el cabezal (S)">✂</button>
+        <button id="btn-quitar" title="Quitar la región seleccionada (Supr)">✕</button>
+      </span>
+      <span class="tenue" id="duracion-total"></span>
+      <span class="hueco"></span>
+      <span class="tenue" title="Rueda: zoom · Mayús+rueda o arrastrar con el botón central: desplazar">rueda = zoom · botón central = desplazar</span>
+    </div>
+    <div class="pistas" id="pistas">
+      <div class="cabeceras" id="cabeceras"></div>
+      <div class="cuerpo" id="cuerpo">
+        <div id="vista-fuentes">
+          <div class="regla" id="regla"></div>
+          <div id="filas"></div>
+        </div>
+        <div id="vista-edicion" class="oculto">
+          <div id="ed-ancho">
+            <canvas id="ed-canvas"></canvas>
+            <div id="ed-bloques"></div>
+            <div id="ed-marca" class="ed-marca oculto"></div>
+          </div>
+        </div>
+        <div class="cabezal" id="cabezal"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Registro -->
+  <section class="registro oculto" id="registro">
+    <div class="registro-cab"><b>Ejecución</b> <span id="estado-ej" class="tenue"></span>
+      <span class="hueco"></span><button onclick="App.cerrarRegistro()">✕</button></div>
+    <pre id="registro-texto"></pre>
+  </section>
+</main>
+
+<div id="ed-tip" class="ed-tip oculto"></div>
+
+<!-- Explorador de archivos -->
+<dialog id="explorador">
+  <form method="dialog" class="exp">
+    <div class="exp-cab"><b id="exp-titulo">Elegir archivo</b><span class="hueco"></span><button value="cancelar">✕</button></div>
+    <div class="exp-ruta"><button type="button" id="exp-subir" title="Subir">⬆</button><input id="exp-ruta"></div>
+    <ul id="exp-lista" class="exp-lista"></ul>
+    <div class="exp-pie">
+      <span id="exp-ayuda" class="tenue"></span>
+      <span class="hueco"></span>
+      <button type="button" id="exp-limpiar" class="oculto">Quitar selección</button>
+      <button type="button" id="exp-aceptar" class="primario oculto"></button>
+    </div>
+  </form>
+</dialog>
+
+<!-- Proyectos -->
+<dialog id="dlg-proyectos">
+  <form method="dialog" class="dlg">
+    <div class="exp-cab"><b>Proyectos</b><span class="hueco"></span><button value="cancelar">✕</button></div>
+    <div class="dlg-cuerpo">
+      <div class="fila-btn"><button type="button" id="pr-abrir" class="primario">📂 Abrir proyecto…</button></div>
+      <h3>Nuevo proyecto (vídeos ya grabados)</h3>
+      <div class="ayuda">Empieza con la configuración del proyecto abierto (contexto del juego, pistas, IA, render…), sin vídeos ni prompt.
+        Para una partida en directo usa la pestaña Directo: crea su proyecto sola.</div>
+      <div class="campo"><label>Nombre</label><input id="pr-nombre" placeholder="p. ej. Rust — base nueva"></div>
+      <div class="campo"><label>Se crea dentro de</label>
+        <div class="fila-ruta"><input id="pr-carpeta"><button type="button" id="pr-examinar">Examinar…</button></div></div>
+      <div class="fila-btn"><button type="button" id="pr-crear">+ Crear y abrir</button></div>
+      <h3>Recientes</h3>
+      <ul id="pr-recientes" class="exp-lista recientes"></ul>
+    </div>
+  </form>
+</dialog>
+
+<!-- Rutas que no existen al abrir un proyecto -->
+<dialog id="dlg-rutas">
+  <form method="dialog" class="dlg">
+    <div class="exp-cab"><b>Rutas que no se encuentran en este PC</b><span class="hueco"></span><button value="cancelar">✕</button></div>
+    <div class="dlg-cuerpo">
+      <div class="ayuda">El proyecto se creó en otro PC o los archivos se han movido. Indica dónde están ahora. Al corregir una,
+        las demás que estén en la misma carpeta nueva se rellenan solas. El análisis ya hecho se conserva.</div>
+      <div id="rutas-lista"></div>
+    </div>
+    <div class="exp-pie"><span id="rutas-estado" class="tenue"></span><span class="hueco"></span>
+      <button value="cancelar">Ahora no</button><button type="button" id="rutas-aplicar" class="primario">Aplicar</button></div>
+  </form>
+</dialog>
+
+<div id="tostada" class="tostada oculto"></div>
+<script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,122 @@
+# Editor automático de gameplays
+
+Proyecto en Python que convierte un gameplay de 3-4 h en un vídeo de 20-25 min con progresión narrativa
+(no cortes sueltos). Responde siempre en español.
+
+## Material de entrada
+- Vídeo con el juego y la facecam del jugador superpuesta.
+- Pistas de audio separadas: micro (comentarios del jugador) y audio del juego (normalmente pistas de OBS en un MKV).
+
+## Equipo del usuario
+Windows, RTX 4080 SUPER (16 GB), Ryzen 7 9800X3D, 32 GB de RAM. Modelos locales con Ollama; Claude (vía Claude Code, con su suscripción) para el montaje.
+
+## Fases
+1. **Edición 1 (hecha, pendiente de probar con un gameplay real):** solo cortes, con progresión.
+2. **Edición 2 (pendiente):** sobre el resultado de la edición 1 (`trabajo/cortes.json` + pistas separadas),
+   añadir música, capas superpuestas (textos, etc.), transiciones…
+
+## Edición 1: arquitectura
+Se ejecuta con `python editar.py config.toml [--desde PASO] [--hasta PASO] [--render]` o desde la interfaz.
+Cada paso guarda su resultado en `trabajo/` y se puede reanudar. **El proceso termina creando el proyecto
+de edición (paso cortes); el render solo se hace cuando el usuario lo pide** (`--render`, `--desde render` o
+el botón Renderizar).
+
+- **Varios vídeos = una misma sesión** partida en archivos (el final de uno continúa en el siguiente). Nunca se
+  unen en disco: todo trabaja con tiempo global (`util.fuentes`, `util.tramos`). extraer encadena el audio
+  ajustando cada archivo a su duración; fotogramas guarda tiempos globales; render y EDL parten las regiones
+  que cruzan de un archivo a otro.
+- **Instrucciones de edición** (`[montaje] instrucciones`, el «prompt»): guían las dos pasadas de IA. Si dicen
+  una duración («15 minutos»), manda sobre duracion_min/max (`montaje.duracion_pedida`).
+- **Firmas**: `trabajo/entrada.json` (vídeos y pistas: si cambian, se analiza todo de nuevo), `analisis.json`
+  (instrucciones y contexto: si cambian, se repite desde pasada1) y `seleccion.json` (duración: desde pasada2).
+- **Proyecto** (`editor/proyecto.py`, `trabajo/proyecto.json`): lista ORDENADA de regiones {id, inicio, fin,
+  grupo, descripcion, motivo} en tiempo global. De él salen cortes.json, montaje.edl y montaje_resumen.txt.
+  `proyecto_ia.json` = propuesta original; `proyecto_anterior.json` = copia del editado a mano antes de regenerar.
+
+| Paso | Módulo | Salida |
+|---|---|---|
+| extraer | editor/extraer.py | micro.wav, juego.wav (mono, 16 kHz) |
+| transcribir | editor/transcribir.py | transcripcion.json (faster-whisper, marcas por palabra) |
+| audio | editor/audio.py | audio.json (dBFS por segundo + `juego_exceso_db`: dB que el impulso más fuerte de cada segundo destaca sobre el fondo = acción: disparos, golpes) |
+| fotogramas | editor/fotogramas.py | fotogramas/ + fotogramas.json (cambio de escena, mov_cara) |
+| describir | editor/describir.py | descripciones.jsonl (Ollama visión, reanudable) |
+| diario | editor/diario.py | diario.json/.txt (bloques de 30 s, métricas 0-9 por percentil) |
+| pasada1 | editor/montaje.py | pasada1/tramo_*.json + analisis.json (capítulos + momentos candidatos M001…, según las instrucciones; `sin_recorte` = no quitar tiempos muertos) |
+| pasada2 | editor/montaje.py | seleccion.json (la IA elige IDs; bucle de corrección de duración + ajuste automático) |
+| cortes | editor/ajustar.py | proyecto.json (+ cortes.json, montaje_resumen.txt, montaje.edl): amplía a frases enteras y quita tiempos muertos (sin voz ni acción > `tiempo_muerto_s`) |
+| render | editor/render.py | montaje_edicion1.mp4 desde proyecto.json (3 pistas de audio: mezcla, micro, juego). Solo bajo petición |
+
+- La configuración está en `config.toml`. `editor/llm.py` usa urllib, sin SDK: Ollama `/api/chat` y la API de Claude `/v1/messages` (clave en `ANTHROPIC_API_KEY`).
+- Proveedor de montaje por defecto: `claude_code`, que llama a `claude -p` (CLI de Claude Code) y gasta la suscripción
+  del usuario, no créditos de API. El usuario no quiere pagar la API aparte. Se quita `ANTHROPIC_API_KEY` del entorno
+  del subproceso para que no se facture a la API.
+- Se probó de punta a punta con un vídeo sintético, con Whisper, Ollama y Claude simulados. Lo que falta por probar son los modelos reales.
+
+## Proyectos
+Flujo real del usuario: captura en directo en el PC de grabación; análisis, montaje y render en el PC de juegos (4080).
+- Un proyecto = una carpeta con `proyecto.toml` (misma estructura que config.toml + `[proyecto] nombre, tipo
+  (diferido|directo), creado, captura`) y su trabajo al lado (`[trabajo] carpeta = "."`). Rutas dentro de la carpeta
+  del proyecto = relativas (viajan con él); las de fuera, absolutas. Cualquier .toml se puede abrir como proyecto
+  (el `config.toml` de siempre, con su `trabajo/`, sigue funcionando).
+- `ajustes.json` (junto a interfaz.py, por PC, no se comparte): recientes, último abierto, `carpeta_proyectos`.
+  `interfaz.py` sin argumentos abre el último proyecto (o config.toml).
+- Nuevo proyecto (`crear_proyecto`): copia el .toml del proyecto abierto (con comentarios) quitando vídeos, prompt y
+  audios externos; conserva contexto del juego, pistas, IA, render, directo.
+- Al abrir: `rutas_proyecto` lista vídeos, audios externos, carpeta de trabajo, captura y (si no está preparado)
+  carpeta de OBS; las que no existen se piden en un diálogo (al corregir una, las de la misma carpeta vieja se
+  prueban en la nueva). `POST /api/proyectos/rutas` las sustituye.
+- `editar.firma_entrada` usa nombre + tamaño de los archivos (no la ruta) para que cambiar de PC no obligue a
+  reanalizar; acepta también la firma antigua (con rutas) de análisis previos.
+- Probado (Chrome por CDP): directo crea y abre su proyecto; abrir en «otro PC» pide la carpeta de OBS, prepara y
+  analiza; vídeos movidos -> se corrige uno, el otro se rellena solo y editar.py no repite nada.
+
+## Análisis en directo (`editor/directo.py`, pestaña Directo)
+Para el PC de grabación (OBS + capturadora; el juego corre en el PC de la 4080). Se mantiene el flujo de vídeos ya
+grabados; esto es otra forma de llegar al mismo `trabajo/`.
+- **Captura** (`Captura`, la lanza la interfaz): un solo ffmpeg con 3 entradas DirectShow (cámara virtual de OBS,
+  micro, juego) -> `captura/f_*.jpg` (1 cada `intervalo_s`) + `micro.pcm`/`juego.pcm` (s16 mono 16 kHz, crudos para no
+  perder nada si se cuelga; `-flush_packets 1` para los medidores). Sin IA ni vídeo: <1 % CPU, ~100 MB RAM.
+  `sesion.json` guarda la hora real de la 1.ª muestra del micro y el desfase micro/juego (campo `start` de ffmpeg).
+  Se para con «q» por stdin. Los dispositivos tardan 1-3 s en arrancar.
+- **Preparar** (`python -m editor.directo preparar proyecto.toml`; en el mismo PC si `preparar_al_finalizar`, o en
+  otro PC abriendo el proyecto): busca en `[directo] carpeta_obs` los
+  archivos cuya hora (por `formato_nombre`) cubre la captura y espera a que OBS los cierre; estima el desfase por
+  los relojes y lo afina correlando (FFT, 8 kHz) el audio capturado con las pistas micro/juego de OBS, cada una por su
+  lado; escribe micro.wav/juego.wav/fotogramas en tiempo de OBS, apunta el proyecto a esos vídeos,
+  escribe entrada.json con la firma y ejecuta `editar.py --hasta diario`. Sin prompt hasta entonces.
+- «● Iniciar» crea un proyecto nuevo por partida (`<carpeta_proyectos>/Directo <fecha>/`, con la configuración del
+  proyecto abierto) y lo abre; la captura va en su `captura/` (`[proyecto] captura`).
+- Modo Edición sin proyecto: si hay diario, se ve la sesión entera (bloque tipo "a"), la pista «Qué pasa» (diario) y
+  la pestaña Momento. El prompt + ▶ Analizar crean el proyecto como siempre.
+- Probado: captura real con los dispositivos de este PC; preparar con datos sintéticos (2 vídeos OBS, reloj con 1,7 s
+  de error -> sincronizado a 0 ms), Whisper y Ollama reales hasta el diario.
+
+## Interfaz visual (`interfaz.py`, Flask)
+`python interfaz.py [config.toml]` → http://localhost:5000. Archivos: `interfaz.py` (API: config, info, fotograma,
+audio, explorar, ejecutar), `web/plantillas/index.html`, `web/estatico/app.js|app.css`.
+- Fotogramas y fragmentos de audio con ffmpeg bajo demanda: no depende de que el navegador reproduzca MKV/HEVC.
+- Guarda `config.toml` línea a línea, conservando los comentarios (`escribir_toml`).
+- Modo **Fuentes**: vídeos de la sesión y asignación de pistas (MICRO/JUEGO). Modo **Edición**: línea de tiempo del
+  proyecto con regiones incluidas (=) y excluidas (X, rayado); vistas «Vídeo completo» y «Solo lo incluido».
+  Arrastrar bordes (se pegan a los silencios entre frases; Alt para no pegar; borde rojo = corta una frase),
+  arrastrar regiones para reordenar, S cortar, Supr quitar, [ ] bordes al cabezal, Ctrl+Z/Y, «+ incluir» en lo
+  excluido. Vídeo y audio de una región van siempre juntos (son la misma región de tiempo).
+- Línea de tiempo: rueda = zoom alrededor del ratón (no hay slider); Mayús+rueda o arrastrar con el botón central =
+  desplazar la vista sin tocar regiones ni cabezal. El explorador de «+ Vídeo» permite marcar varios archivos
+  (clic) y los añade en el orden en que se marcaron.
+- Reproducción: `/api/previa` transcodifica con ffmpeg (NVENC, 960 px, MP4 fragmentado) el trozo de un archivo
+  con el audio mezclado; el cliente encadena los trozos con dos `<video>` alternos.
+- La pista del micro dibuja volumen + frases (barras claras); la del juego, volumen + acción (naranja).
+- Probado con Chrome por CDP (ratón y teclado reales) sobre 2 vídeos de 30 min: bordes, reordenar, cortar, quitar,
+  deshacer/rehacer, incluir, vistas, reproducción y guardado.
+
+## Criterios de montaje (pedidos por el usuario)
+- Manda lo que pasa en el juego sobre lo que comenta el jugador; nada de relleno (caminar o navegar sin más).
+- Nunca cortar palabras ni frases del jugador: si una jugada cae a mitad de una frase, entra la frase entera.
+- La duración es un tope (`duracion_max` y `proporcion_max` del original), no un objetivo que obligue a rellenar.
+- Primera prueba real: Rust, 30 min. La visión (qwen2.5vl:7b) puntuaba casi todo con interés 4 y el contexto le
+  hacía inventarse peleas; por eso la acción se mide sobre todo con el audio del juego.
+
+## Siguiente paso
+Probar el flujo con instrucciones con la sesión real de 2 vídeos (2026-11-20, en `//192.168.2.2/videos3`), ajustar
+los prompts de `montaje.py` según la calidad de la selección. Después, diseñar la edición 2.

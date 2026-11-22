@@ -1,0 +1,6 @@
+*.lnk
+.venv/
+__pycache__/
+trabajo/
+ajustes.json
+config.toml

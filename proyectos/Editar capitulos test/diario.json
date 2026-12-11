@@ -1,0 +1,3029 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 30.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje caminando por una calle urbana con coches y edificios alrededor.",
+   "Personaje camina por una calle urbana con vehículos y edificios.",
+   "jugador camina por una ciudad con palmeras y edificios",
+   "Vista desde un edificio, personaje en el interior, coches y personas en el exterior.",
+   "jugador camina por un pasillo industrial",
+   "Personaje caminando por un pasillo en un edificio.",
+   "Personaje caminando por un establecimiento, explorando el entorno.",
+   "Personaje en un supermercado, explorando el entorno.",
+   "Personaje en coche, cerca de una tienda, vista de la ciudad.",
+   "Pantalla de inicio o menú principal del juego."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS EN EL VIDEO DE HOY...",
+   "FOTOS MARCOSNODEL",
+   "FOTOS MARCOSNODEL EN EL VIDEO DE HOY",
+   "FOTOS MARCOSNODEL EN EL VIDEO DE HOY...",
+   "FOTOS, MARCOSNODEL, Chat de Lucky Boy",
+   "FOTOS, MARCOSNODEL, EN EL VIDEO DE HOY...",
+   "Store, FOTOS, MARCOSNODEL, Chat de la policía"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "Con muchísimo dinero aquí, pero... No, tío, no, no, no, no, no, no. No te va a quedar nada lo que te voy a robar. No, a mí no, a mí no, a mí no, a mí no. Es mi momento de escapar, yo creo. Eh, creo que se te han visto un poquito los cheats. Venga, tres minutos tiene",
+  "accion": 0,
+  "accion_max": 17.0,
+  "voz": 8,
+  "juego": 9,
+  "escena": 7,
+  "reaccion": 9,
+  "habla": 6
+ },
+ {
+  "ini": 30.0,
+  "fin": 60.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador revisa su inventario en un deserto",
+   "jugador camina por el desierto con coche en el suelo",
+   "jugador camina por la ciudad, vehículo en el camino.",
+   "Personaje caminando por una ciudad con coches y edificios alrededor.",
+   "jugador interactúa con inventario en un establecimiento",
+   "Jugador interactúa con una puerta en Rob Run.",
+   "jugador revisa su inventario en Rob Run.",
+   "Personaje camina por un almacén con estanterías y puertas",
+   "jugador camina por la ciudad, explorando",
+   "jugador navega por el entorno, posiblemente buscando un lugar para atracar."
+  ],
+  "texto_pantalla": [
+   "BOLSA, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS, Desactive, ALARMA, MARCOSNODEL, VULNERACIÓN EN CURSO...",
+   "Marcosnodei, Chat de Lucky Bay",
+   "Vulnerar, FOTOS, MARCOSNODEL, VULNERACIÓN EN CURSO..."
+  ],
+  "cara": [
+   "concentrado",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "el server este. Objetivo, hacernos ricos. Y no morir por 75 cheaters y 25 policías. Y yo creo que si nos hacemos la mesa de cargas, mesa de colecciones para hacer cargas, aunque sea de nivel 1, me vamos a sacar muchísimo dinero. Prácticamente todos los ítems que looteas te valen para la mesa de colecciones, la básica. Cuatro cosillas que haya aquí. Voy a vender todo esto así de primeras que llevamos 43 .000. Bueno, ya",
+  "accion": 0,
+  "accion_max": 18.0,
+  "voz": 5,
+  "juego": 4,
+  "escena": 2,
+  "reaccion": 9,
+  "habla": 8
+ },
+ {
+  "ini": 60.0,
+  "fin": 90.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador camina por una estructura de edificio",
+   "jugador camina por una estructura urbana",
+   "Personaje caminando en una ciudad, cerca de un coche",
+   "jugador en menú de fotos",
+   "jugador camina por una estructura urbana",
+   "jugador navega por un edificio en Rob Run.",
+   "jugador revisa inventario y opciones de trato",
+   "jugador selecciona un objeto en el inventario del coche",
+   "jugador revisa inventario en un garaje"
+  ],
+  "texto_pantalla": [
+   "CERRAR EL TRATO",
+   "FOTOS",
+   "FOTOS MARCOSNODEL",
+   "FOTOS | Subir"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "no. Bien. ¿Mal? ¿Vienen dos encima? Ah, vale. Van",
+  "accion": 0,
+  "accion_max": 17.0,
+  "voz": 3,
+  "juego": 5,
+  "escena": 5,
+  "reaccion": 1,
+  "habla": 0
+ },
+ {
+  "ini": 90.0,
+  "fin": 120.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador camina por una calle urbana",
+   "jugador camina por una ciudad desértica con coches y edificios",
+   "jugador navega por una ciudad con coche",
+   "jugador selecciona un arma en el mercado negro",
+   "jugador navega por el menú de inventario en Rob Run.",
+   "jugador interactúa con inventario en bar",
+   "Personaje caminando por un interior industrial.",
+   "jugador camina por un interior de edificio",
+   "jugador revisa inventario en una zona industrial",
+   "jugador revisa inventario y opciones de compra"
+  ],
+  "texto_pantalla": [
+   "COSTE DEL OBJETO, IMPORTE DE LA OPERACIÓN, CERRAR EL TRATO",
+   "FOTOS",
+   "FOTOS, Intercambi, PERISTA, MARCOSMODEL",
+   "HARRIS 500 MKI",
+   "MERCADO NEGRO",
+   "Mercado, Envíos, Alijo de efectivo, Hablar, Pagar el seguro"
+  ],
+  "cara": [
+   "bald, glasses, headset",
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "a lo suyo. Creo que es la primera vez que me encuentro a gente con cabeza. Porque no llevarían armas, seguramente. Si no, me habrían revento. Yo creo que desbloquearnos la escopetilla nos viene bien. Con cartuchos y munición para la pistola que hemos pillado. Pero ojalá llevara munición. Una",
+  "accion": 0,
+  "accion_max": 14.0,
+  "voz": 5,
+  "juego": 2,
+  "escena": 7,
+  "reaccion": 8,
+  "habla": 4
+ },
+ {
+  "ini": 120.0,
+  "fin": 150.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje caminando por un túnel industrial.",
+   "Personaje en un edificio, mirando al exterior.",
+   "Personaje caminando por un pasillo en un edificio.",
+   "jugador camina por un edificio en Rob Run",
+   "jugador interactúa con inventario en un establecimiento",
+   "jugador revisa su inventario en Rob Run",
+   "Jugador navega por una ciudad en Rob Run.",
+   "Personaje caminando por un interior de edificio.",
+   "jugador explorando un establecimiento",
+   "jugador revisa inventario en un establecimiento"
+  ],
+  "texto_pantalla": [
+   "CAJA FUERTE, MARCOSNODEL, BUSCANDO...",
+   "CAJA, MARCOSNODEL, VULNERACIÓN EN CURSO",
+   "FOTOS",
+   "FOTOS, MARCOSNODEL",
+   "FOTOS; Desactive",
+   "FOTOS; MARCOSNODEL; Puerta; Cerrar",
+   "FUKUROO SPARK, MALTERO, BOLSAS, EQUIPAMIENTO",
+   "MARCOSNODEL"
+  ],
+  "cara": [
+   "bald, glasses",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "basurísima. 11 .000. Y aquí que siempre suele haber una carga. Eso es. Y... Y esto para curarme. A ver qué hay aquí. A ver, prácticamente no llevo nada. Voy a ir a la llave. Esta que he pillado. Que está en la otra punta.",
+  "accion": 4,
+  "accion_max": 22.0,
+  "voz": 2,
+  "juego": 5,
+  "escena": 2,
+  "reaccion": 2,
+  "habla": 3
+ },
+ {
+  "ini": 150.0,
+  "fin": 180.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador interactúa con inventario en un establecimiento",
+   "jugador navega por la ciudad en coche",
+   "jugador navega en coche por ciudad",
+   "jugador revisa inventario y opciones de compra",
+   "jugador revisa su inventario y bolsa de dinero.",
+   "jugador selecciona una furgoneta de contrabandista en el menú de inventario",
+   "jugador revisa inventario en un coche",
+   "jugador navega por una ciudad desértica, explorando edificios y vehículos.",
+   "jugador revisa su inventario en un establecimiento",
+   "Jugador camina por una gasolinera en Rob Run."
+  ],
+  "texto_pantalla": [
+   "ALIJO DE EFECTIVO, BOLSA, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS, MARCOSNODEL, Drive by, OIL-UP, BLACK BAG",
+   "FOTOS, Tresble, Marcosnode, FUKUROU SP, ARK",
+   "FUKUBOU SPARK, MALTERO, CARGA, BOLSAS, EQUIPAMIENTO",
+   "FURGONETA DEL CONTRABANDISTA, BONIFICACIÓN POR VENTA -15%",
+   "MOTEL; FOTOS; MARCOSNODEL",
+   "PERISTA, BOLSAS, EQUIPAMIENTO, CERRAR EL TRATO"
+  ],
+  "cara": [
+   "concentrado",
+   "jugador sonríe",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Y encima llave volada desde allí. A ver, me gustaría usarla con la furgoneta. Pero bueno. Claramente furgoneta no tengo de momento. Ahora vendemos la carga también. Era una auténtica basura. Pero bueno. Pasa maquinote. ¿Llevas prisa? O ahora llevas más. 114. No, yo quería... Ah,",
+  "accion": 0,
+  "accion_max": 15.0,
+  "voz": 7,
+  "juego": 7,
+  "escena": 6,
+  "reaccion": 6,
+  "habla": 4
+ },
+ {
+  "ini": 180.0,
+  "fin": 210.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador revisa su inventario en el menú.",
+   "jugador revisa inventario en una estación de servicio",
+   "jugador en menú de opciones, posiblemente seleccionando una misión o configuración.",
+   "Interior de un establecimiento, personaje explorando",
+   "jugador revisa inventario en un almacén",
+   "jugador revisa su inventario en Rob Run",
+   "jugador revisa su inventario en Rob Run.",
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa su inventario en Rob Run.",
+   "jugador camina hacia una puerta de garaje"
+  ],
+  "texto_pantalla": [
+   "ARMARIO, BOLSAS, EQUIPAMIENTO",
+   "ARMARIO, BOLSAS, FOTOS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS, MARCOSNDEL, Chat de Longueville",
+   "FUKUBOO SPARK, MALETERO, BOLSA, EQUIPAMIENTO",
+   "MARCOSONDEO"
+  ],
+  "cara": [
+   "bald, glasses",
+   "concentrado",
+   "jugador concentrado",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "no quería gastar esto. Pensaba que llevaba la escopeta en la mano. Ah, venga ya. Aquí hay una carga, pero aquí vamos a tener carga mejor todavía. Si no se me cae el coche para abajo. Una bolsa de polvo, un AK, una planta morada. Aquí hay muchísima basurilla. De momento",
+  "accion": 0,
+  "accion_max": 14.0,
+  "voz": 5,
+  "juego": 5,
+  "escena": 0,
+  "reaccion": 8,
+  "habla": 4
+ },
+ {
+  "ini": 210.0,
+  "fin": 240.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa su inventario y bolsa en Rob Run.",
+   "Jugador en menú de Rob Run, opciones visibles.",
+   "jugador revisa inventario con armas y objetos",
+   "jugador revisa su inventario en Rob Run.",
+   "jugador revisa inventario en una caravana",
+   "jugador revisa su inventario en Rob Run",
+   "jugador navega por una ciudad en Rob Run",
+   "jugador navega en coche por ciudad",
+   "jugador camina por una zona industrial con vehículos y edificios.",
+   "jugador selecciona opción en menú del juego"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS MARCOSNODEL",
+   "FOTOS, Salir",
+   "FUKUBOU SPARK, MALERERO, CARGA, BOLSAS, FOTOS, EQUIPAMIENTO",
+   "FUKUBOU SPARK, MALTERO, BOLSAS, EQUIPAMIENTO",
+   "FUKUROU SPARK, MALETERO, BOLSAS, EQUIPAMIENTO",
+   "Recoger efectivo + $10.000"
+  ],
+  "cara": [
+   "bald, glasses",
+   "concentrado",
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "me voy a llevar esto y ahora vengo a por más cosas. Si puedo. Hay muchísimo dinero aquí, pero... No, tío. No, no, no, no, no, no.",
+  "accion": 3,
+  "accion_max": 31.0,
+  "voz": 2,
+  "juego": 9,
+  "escena": 0,
+  "reaccion": 0,
+  "habla": 1
+ },
+ {
+  "ini": 240.0,
+  "fin": 270.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa inventario en coche",
+   "Personaje caminando cerca de un vehículo policial.",
+   "jugador revisa su inventario en Rob Run.",
+   "jugador revisa inventario y bolsa de objetos",
+   "jugador en menú de fotos",
+   "jugador revisa inventario en un establecimiento",
+   "jugador selecciona un objeto en el inventario",
+   "jugador revisa inventario con armas y objetos",
+   "Personaje en una habitación, mirando hacia una puerta.",
+   "jugador camina por una casa, mira armario y fotos"
+  ],
+  "texto_pantalla": [
+   "ARMARIO GR; FOTOS",
+   "BOLSA, BOLSAS, EQUIPAMIENTO",
+   "BOLSA, EQUIPAMIENTO, RECOGER TODO",
+   "FOTOS",
+   "FOTOS, MARCOSNODER, PUERTA",
+   "FOTOS, SOLTAR CARGA"
+  ],
+  "cara": [
+   "bald, glasses",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Se ha muerto, ¿sabes? Se ha muerto después de 75 disparos Hola Buenas tardes, vengo a robarte de nuevo Chaleco de nivel 2 Que se me había olvidado pillarlo, sinceramente Y por si se reinicia esto Yo creo que me voy a llevar Esto de aquí está todo looteado ya Esto",
+  "accion": 0,
+  "accion_max": 18.0,
+  "voz": 9,
+  "juego": 8,
+  "escena": 3,
+  "reaccion": 1,
+  "habla": 4
+ },
+ {
+  "ini": 270.0,
+  "fin": 300.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por una gasolinera en Rob Run.",
+   "jugador interactúa con un cofre en un establecimiento",
+   "jugador revisa inventario en un establecimiento",
+   "jugador camina por una gasolinera en Rob Run.",
+   "jugador revisa inventario en una gasolinera",
+   "jugador interactúa con otro personaje en una gasolinera",
+   "jugador en una gasolinera, coches alrededor, chat visible",
+   "jugador revisa inventario en una caravana",
+   "Personaje caminando por un estacionamiento en Rob Run.",
+   "jugador en un estacionamiento, vehículo abierto, chat visible"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS MARCOSNODEL",
+   "FOTOS, Colocar, SOLTAR CARGA",
+   "FOTOS, Desconocido, FUKUROU SP, MARCOSNODEL",
+   "FOTOS, MARCOSNODEL",
+   "FOTOS, PUERTA, SOLTAR CARGA",
+   "FOTOS, RECAUDANDO...",
+   "Fotos, Recargando..."
+  ],
+  "cara": [
+   "expresión seria",
+   "jugador concentrado",
+   "neutral",
+   "pensativo",
+   "serio"
+  ],
+  "dicho": "lo voy a dejar, yo que sé Bien, esto sigue aquí Posiblemente pudiera venir hasta Por la otra carga y todo, pero... Si ya me la he jugado viniendo aquí tres veces, ya la cuarta va a ser que no.",
+  "accion": 0,
+  "accion_max": 19.0,
+  "voz": 5,
+  "juego": 4,
+  "escena": 3,
+  "reaccion": 6,
+  "habla": 2
+ },
+ {
+  "ini": 300.0,
+  "fin": 330.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador interactúa con un mecanismo de seguridad",
+   "Jugador navega por la ciudad, buscando objetivos.",
+   "jugador navega por una carretera costera en Rob Run.",
+   "jugador navega por una ciudad costera en coche",
+   "Jugador conduciendo en una ciudad con vista de edificios y palmeras.",
+   "jugador navega por el menú de inventario en Rob Run.",
+   "jugador interactúa con inventario en una joyería",
+   "jugador revisa su inventario en el menú.",
+   "Jugador navega en coche por el desierto",
+   "Pantalla de inicio del juego Rob Run con personajes y opciones."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, Interactuar",
+   "FOTOS, RECOGER, RECAUDANDO...",
+   "FUKUBOO SPARK, MALTERO, BOLSAS, EQUIPAMIENTO",
+   "MERCADO NEGRO, EQUIPAMIENTO, VEHÍCULOS, CONSTRUCCIÓN, BOLSAS, EQUIPAMIENTO",
+   "ROB RUN"
+  ],
+  "cara": [
+   "jugador concentrado",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Nos piramos aquí con 735 millones de dólares. En verdad son 200, pero bueno, 200 .000 solo. No es poco, no es poco. Lo siguiente, desbloquear esto por aquí, esto por aquí. Y ala, vámonos. Tenemos bastante dinero y la renta también. De las pocas veces que he sacado bastante dinero para salir de aquí. Vamos a intentar ponernos aquí en ASD. ASD. Y yo diría que",
+  "accion": 0,
+  "accion_max": 11.0,
+  "voz": 3,
+  "juego": 1,
+  "escena": 7,
+  "reaccion": 4,
+  "habla": 7
+ },
+ {
+  "ini": 330.0,
+  "fin": 360.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador navega en el desierto, explorando el entorno",
+   "jugador camina por el desierto con coche y armas disponibles",
+   "jugador camina por el desierto con un coche al lado.",
+   "jugador navega en coche por el desierto",
+   "jugador navega por el entorno en el desierto",
+   "jugador revisa inventario en una caravana",
+   "Jugador en menú de Rob Run, seleccionando puerta para abrir",
+   "jugador camina por el desierto, cerca de una caravana.",
+   "jugador navega por el menú de inventario en Rob Run.",
+   "jugador selecciona objetos en el mercado negro"
+  ],
+  "texto_pantalla": [
+   "FOR FANT FOTOS",
+   "FOTOS",
+   "MERCADO NEGRO",
+   "PUERTA, MARCOSNODEL, FOTOS, 17 m"
+  ],
+  "cara": [
+   "concentrado",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "estamos bien, ¿no? No nos pueden saltar por ningún lado. Por ahí igual sí. Habrá que jugárselo. Me van a radiar igualmente en cuanto llegue a tier 2. A la hora siguiente. O a la media hora, así que... No pasa nada. Genial, pues vaya por aquí. ¿Listo? A ver, ¿y me puedo desbloquear? Eh, sí. Tengo 104 .000. Esto, esto, esto, esto y esto. Hombre, por supuesto.",
+  "accion": 0,
+  "accion_max": 12.0,
+  "voz": 1,
+  "juego": 1,
+  "escena": 9,
+  "reaccion": 6,
+  "habla": 7
+ },
+ {
+  "ini": 360.0,
+  "fin": 390.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador navega por el menú de inventario en Rob Run.",
+   "jugador revisa su inventario en una cocina",
+   "jugador navega por el menú de inventario en Rob Run.",
+   "jugador revisa inventario en una oficina",
+   "jugador revisa inventario y colecciones en Rob Run.",
+   "jugador navega en coche por el desierto",
+   "jugador selecciona armas y objetos en inventario",
+   "Personaje camina por una habitación en Rob Run.",
+   "jugador revisa su inventario en Rob Run.",
+   "jugador camina por una calle urbana con vehículos y edificios"
+  ],
+  "texto_pantalla": [
+   "ARMARIO DE HERRAMIENTAS, BURCANDO...",
+   "BOLSA, EQUIPAMIENTO",
+   "COLECCIONES, BOLSAS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS, PLANO DE LA CASA, MARCOSNODEL",
+   "MERCADO NEGRO",
+   "MERCADO NEGRO, EQUIPAMIENTO, MESA DE COLECCIONES, BOLSA, FOTOS, MARCOSNODEL"
+  ],
+  "cara": [
+   "bald, glasses",
+   "expresión seria",
+   "jugador, serio",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Y esto también, y esto también. Bueno. Ahora vamos voladísimos. Anda que no. Con el AK y todo. Bueno. Mesa de colección es 15 .000. Sí. Ahora, esto es baratico. A ver qué me pide para la primera colección. Y vamos tirando. Uh, cosas de coches. Bueno, tenemos casi para hacer una carga. Me va a tocar una llave de justo la casa de aquí. Seguramente esté looteada,",
+  "accion": 0,
+  "accion_max": 17.0,
+  "voz": 1,
+  "juego": 2,
+  "escena": 9,
+  "reaccion": 7,
+  "habla": 7
+ },
+ {
+  "ini": 390.0,
+  "fin": 420.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador camina por una ciudad con coches y árboles",
+   "jugador camina por una calle urbana con coches y edificios al fondo.",
+   "jugador revisa inventario en una gasolinera",
+   "jugador navega por una ciudad en Rob Run",
+   "jugador camina por una calle con palmeras y edificios",
+   "jugador camina por una ciudad con palmeras y edificios.",
+   "jugador camina por una ciudad con vehículos y edificios",
+   "jugador camina por una ciudad con palmeras y edificios",
+   "Personaje caminando por una zona con palmeras y edificios.",
+   "Personaje caminando por una zona verde con coches y edificios."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS MARCOSNODEI 62 W",
+   "FOTOS MARCOSNODEL",
+   "FOTOS, MARCOSNODEL"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "pero la llave no creo. Se ha tenido que colar un policía justo arriba, ¿sabes? O eso, sí, míralo. Él tiene curas infinitas. No hay mucho que hacer.",
+  "accion": 0,
+  "accion_max": 17.0,
+  "voz": 0,
+  "juego": 0,
+  "escena": 0,
+  "reaccion": 1,
+  "habla": 1
+ },
+ {
+  "ini": 420.0,
+  "fin": 450.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador camina por una ciudad con palmeras y edificios",
+   "jugador navega en coche por ciudad",
+   "jugador navega por una ciudad en Rob Run",
+   "jugador interactúa con objetos en un interior",
+   "jugador revisa inventario con armas y munición",
+   "Personaje interactuando con objeto en interiores.",
+   "jugador revisa inventario con armas y dinero",
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa inventario en una oficina",
+   "jugador camina por una zona urbana con coche y edificios."
+  ],
+  "texto_pantalla": [
+   "BOLSA DE PO, MARCOSNODEL, INTERACTUANDO...",
+   "CAJA FUERTE, BOLSAS, EQUIPAMIENTO",
+   "Chat de Lucky Bay",
+   "FOTOS",
+   "FOTOS MARCOSNODEI",
+   "MARCOSNODEL"
+  ],
+  "cara": [
+   "bald, glasses",
+   "jugador concentrado",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Me va a tomar por saco. Tiene curas infinitas, pero no le da para más. La cabeza. Ah, bueno, pero es verde. No pasa nada. ¿Bolsa? ¿Bolsa es? ¿No te voy a decir yo que le voy a hacer asco a la bolsa esta? No me ha dado llave morada. Abre ya. ¡Abró! Bueno, si lo tengo aquí, mejor.",
+  "accion": 0,
+  "accion_max": 16.0,
+  "voz": 2,
+  "juego": 6,
+  "escena": 7,
+  "reaccion": 2,
+  "habla": 5
+ },
+ {
+  "ini": 450.0,
+  "fin": 480.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa inventario en garaje",
+   "Personaje caminando por una zona con palmeras y edificios.",
+   "Personaje caminando por una zona tropical con palmeras.",
+   "jugador revisa su inventario en el juego Rob Run.",
+   "jugador camina por una zona de ciudad con árboles y edificios",
+   "jugador revisa inventario en taller",
+   "jugador revisa inventario en un garaje",
+   "jugador recoge botellas de agua en un establecimiento",
+   "jugador revisa su inventario en una ubicación interior",
+   "jugador revisa el maletero del coche"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, Abrir, BOLSA, MARCOSNODEL",
+   "FOTOS, MARCOSNODEL, SOLTAR CARGA",
+   "FOTOS, Sair, MARCOSNODEI, FUKURON SP",
+   "PUERTA, FOTOS, COLMAR CARGA",
+   "¡NOOBMASTER99 ESTÁ EN BUSCA Y CAPTURA!"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Porque así me da para las piezas. ¿Y qué ha vendido? ¿Qué le ha dado? ¿Cuatro dólares? ¿La munición o qué? Eh, tengo un faro de automóvil. Pues ya puedo... Sí, esto sí. Laboratorio 100 % lo voy a hacer. Pero esto también me vendría genial, la verdad. Bueno, igual, todo por saco. Ábralo con esto. Encima",
+  "accion": 0,
+  "accion_max": 15.0,
+  "voz": 4,
+  "juego": 6,
+  "escena": 7,
+  "reaccion": 4,
+  "habla": 5
+ },
+ {
+  "ini": 480.0,
+  "fin": 510.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa inventario en Rob Run",
+   "jugador camina por una calle urbana",
+   "jugador navega por el menú de inventario en Rob Run.",
+   "jugador navega en el menú de inventario del juego",
+   "jugador inspecciona estantería en un establecimiento",
+   "jugador revisa su inventario y colecciones",
+   "jugador camina por el desierto con coches alrededor",
+   "Jugador en menú de exploración de distrito",
+   "jugador revisa inventario en un vehículo",
+   "jugador camina por un estacionamiento en Rob Run."
+  ],
+  "texto_pantalla": [
+   "COLECCIONES, BOLSAS, EQUIPAMIENTO",
+   "EL PESO, LOOTY BAY, NIVEL 2",
+   "FOTOS",
+   "FOTOS, ESTANTERÍA, PEQUEÑA",
+   "FUKUBOO SPARK, MALTERO, BOLSAS, EQUIPAMIENTO",
+   "FURGONETA 1, DEL CONTRABANDISTA, MARCOSNODEL, RECAUDANDO...",
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "bald, glasses",
+   "jugador concentrado",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "podemos hacer una carga y todo. Creo que voy a extraer con esto y ahora vengo a vender lo demás. La estantería me la puedo comprar. Tengo 22. Sí, sí, sí, sí, sí, sí. Ahí ya está. Y con esto que acabamos de lootear, tenemos para una carga. Vamos a vender nuestra primera carga. 57 .000 creo que eran en total. Nuestra primera carga.",
+  "accion": 0,
+  "accion_max": 16.0,
+  "voz": 1,
+  "juego": 3,
+  "escena": 8,
+  "reaccion": 6,
+  "habla": 6
+ },
+ {
+  "ini": 510.0,
+  "fin": 540.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario en un estacionamiento",
+   "jugador revisa inventario en un coche",
+   "jugador navega por un estacionamiento en Rob Run.",
+   "jugador revisa su inventario en la caravana.",
+   "jugador camina por el desierto con una caravana",
+   "jugador interactúa con armario de medicamentos",
+   "jugador revisa inventario en una vitrina",
+   "Personaje explorando un almacén con armas y cajas",
+   "jugador revisa inventario con una mochila y armas",
+   "jugador interactúa con inventario en el coche"
+  ],
+  "texto_pantalla": [
+   "ARMARIO DE MEDICAMENTOS",
+   "Actualizar colección, FOTOS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS MARCOSNODEL + $10.000",
+   "FOTOS, Bobir, 10/216, 10/164, 3",
+   "FOTOS, MALETERO, COLLOCAR CARGA",
+   "VITRINA"
+  ],
+  "cara": [
+   "concentrado",
+   "jugador sonríe",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Sigamos. La siguiente carga es de farmacia. Pues vámonos a la farmacia. Me ha salido una llave de... Bueno, de las casas. Pues igual me compro la mesa para abrir la caja esta también.",
+  "accion": 0,
+  "accion_max": 19.0,
+  "voz": 2,
+  "juego": 1,
+  "escena": 5,
+  "reaccion": 4,
+  "habla": 1
+ },
+ {
+  "ini": 540.0,
+  "fin": 570.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa su inventario en Rob Run",
+   "jugador revisa inventario en una caravana",
+   "jugador selecciona opción en menú del juego",
+   "jugador observa el interior de una caravana",
+   "jugador observa interior de edificio, posiblemente buscando objetos",
+   "jugador camina por un pasillo con puertas y armas en inventario",
+   "jugador selecciona una puerta en Rob Run",
+   "jugador revisa inventario y caja fuerte en Rob Run.",
+   "jugador revisa inventario y bolsa de objetos",
+   "Personaje caminando por un interior de edificio."
+  ],
+  "texto_pantalla": [
+   "Actualizar colección, BOLSA, EQUIPAMIENTO",
+   "FOTOS",
+   "MERCADO NEGRO",
+   "Marcosnodei",
+   "Marcosnodei, Chat de Lusty Bay",
+   "PUERTA, MARCOSNODEL, FOTOS, Vulnerar",
+   "PUERTA, MARCOSNODEL, VULNERACIÓN EN CURSO..."
+  ],
+  "cara": [
+   "jugador sonríe",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Y aquí tenemos dos, tres y cuatro. Oh, tenemos para otra carga. Y mientras, mesa para abrir. Ahora sí. Ole, media hora. Buenas tardes, vengo a robarte, ¿puedo? ¿No contestas? Eso es que sí. No me toca ninguna llave morada. Auténtica basura, eso sí. Voy",
+  "accion": 0,
+  "accion_max": 16.0,
+  "voz": 0,
+  "juego": 1,
+  "escena": 8,
+  "reaccion": 6,
+  "habla": 4
+ },
+ {
+  "ini": 570.0,
+  "fin": 600.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador interactúa con menú de opciones en el juego",
+   "jugador revisa inventario con armas y dinero",
+   "jugador navega por una ciudad en Rob Run.",
+   "jugador navega por una calle urbana en Rob Run.",
+   "jugador camina por una calle urbana en Rob Run.",
+   "Personaje caminando por una calle urbana",
+   "jugador revisa inventario en un vehículo",
+   "jugador camina por un edificio industrial",
+   "jugador revisa su inventario en el desierto",
+   "Jugador interactúa con un panel de control en un edificio."
+  ],
+  "texto_pantalla": [
+   "+$10.000",
+   "FOTOS",
+   "FOTOS MARCOSNODEL PROPERTY",
+   "FOTOS, Desactive",
+   "FOTOS, INTERCAMBIAR, PERISTA, MARCOSNODEL",
+   "FOTOS, RECOGIER, RECOGIER, RECOGIER, RECOGIER, RECOGIER",
+   "FOTOS, RECOGIR EFECTIVO",
+   "FUKUBOU SPARK, MALETERO, BOLSAS, EQUIPAMIENTO"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "a vender esto. Bueno. Y me da tiempo a vender la carga, creo. Acaba de tocar. Creo que ese tío no huele bien, ¿eh? Ah, sacamos aquí unos poquillos. Unos 96 .000. Eh, no está mal.",
+  "accion": 0,
+  "accion_max": 20.0,
+  "voz": 1,
+  "juego": 2,
+  "escena": 5,
+  "reaccion": 2,
+  "habla": 1
+ },
+ {
+  "ini": 600.0,
+  "fin": 630.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador camina por la ciudad, interactúa con objetos",
+   "jugador camina por una ciudad con coches y edificios",
+   "Personaje en una ciudad, mirando hacia un edificio.",
+   "Jugador camina por una ciudad con edificios y palmeras.",
+   "jugador revisa inventario con armas y munición",
+   "jugador camina por la ciudad, lleva una caja azul",
+   "jugador revisa su inventario en Rob Run",
+   "Personaje camina por una zona industrial con contenedores y edificios.",
+   "jugador revisa el contenido del maletero de un coche"
+  ],
+  "texto_pantalla": [
+   "A NEW SERVER FOR VETERANS IS AVAILABLE: \"WILD BAHIA\"",
+   "BOLSA, EQUIPAMIENTO, FOTOS",
+   "FOTOS",
+   "FOTOS, MALETERO, MARCOSNODEL"
+  ],
+  "cara": [
+   "jugador sonríe",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "No sé por qué razón ha venido este a por mí a saco, pero bueno. Parece que ya estaba en su pantalla. Yo qué sé. Ya no me fío de nada ni de nadie de este juego. Dios. ¡No veo!",
+  "accion": 1,
+  "accion_max": 23.0,
+  "voz": 1,
+  "juego": 8,
+  "escena": 1,
+  "reaccion": 1,
+  "habla": 2
+ },
+ {
+  "ini": 630.0,
+  "fin": 660.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Jugador camina por una ciudad con palmeras y edificios.",
+   "jugador camina por una ciudad con palmeras y edificios",
+   "Personaje camina hacia una puerta con cartel 'Staff Only'.",
+   "Personaje en una puerta de un edificio, posiblemente buscando entrada.",
+   "jugador selecciona una puerta en un menú",
+   "jugador revisa inventario en Rob Run",
+   "Personaje caminando por una ciudad con coches y edificios alrededor.",
+   "jugador revisa su inventario en Rob Run",
+   "jugador busca en un armario en una habitación"
+  ],
+  "texto_pantalla": [
+   "ARMARIO, MARCOSNODEL, BUSCANDO...",
+   "BOLSA, EQUIPAMIENTO, RECOGER TODO",
+   "BOLSA, EQUIPAMIENTO, RECOGER TODO, VIAJE RÁPIDO, CERRAR",
+   "FOTOS",
+   "FUKUBOU SPARK, MALETERO, BOLSAS, EQUIPAMIENTO",
+   "PUERTA, MARCOSNODEL"
+  ],
+  "cara": [
+   "jugador sonríe",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "¿Puedo robar ya o va a venir alguien más? Vámonos. Otra radio, tío. He pillado tres. He pillado, no. A ver, ese policía ya ha salido. Hay que irnos de aquí. Bueno, tres radios y una carga. Que esto me viene de lujo. En cuanto tengamos 200 .000 me hago el laboratorio.",
+  "accion": 0,
+  "accion_max": 20.0,
+  "voz": 7,
+  "juego": 7,
+  "escena": 3,
+  "reaccion": 0,
+  "habla": 5
+ },
+ {
+  "ini": 660.0,
+  "fin": 690.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador explorando un armario en un establecimiento",
+   "jugador interactúa con cajas de almacenamiento en un almacén.",
+   "jugador revisa su inventario y equipamiento en Rob Run.",
+   "jugador revisa su inventario en Rob Run",
+   "jugador navega por una ciudad en Rob Run",
+   "jugador camina por una calle urbana",
+   "jugador revisa su inventario en Rob Run",
+   "jugador revisa su inventario y colecciones",
+   "jugador selecciona una furgoneta de contrabandista en Rob Run",
+   "jugador revisa inventario en una caravana"
+  ],
+  "texto_pantalla": [
+   "BOLSA | EQUIPAMIENTO",
+   "COLECCIONES, BOLSAS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS; Abrir",
+   "FUKUBOU SPARK, MALTERO, CARGA, BOLSAS, EQUIPAMIENTO",
+   "FUKUROO SPARK, MALERERO, CARGA, BOLSAS, EQUIPAMIENTO",
+   "FURGONETA DEL CONTRABANDISTA",
+   "Fotos, Recogiendo, efectivo, $10.000",
+   "¡MACKINTOSH ESTÁ EN BUSCA Y CAPTURA!"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Termómetro. No, no veo. Ah, ostras. Esto para el reactor. Adiós. Pues me tengo que ir otra vez. Creo que tres. Sí, cuatro. Creo que tengo para otra carga más. Eh, más esto que voy a poner. Más esto que me lo voy a ench... Ostras, 48 .000, ¿qué vale? Ah. No, lo guardo, lo guardo. Pues ya tenemos para tres... Tres cocinas. Y... Una carga más. Venga. Y así vamos a repetir el proceso 70 millones de veces.",
+  "accion": 0,
+  "accion_max": 15.0,
+  "voz": 4,
+  "juego": 1,
+  "escena": 3,
+  "reaccion": 2,
+  "habla": 8
+ },
+ {
+  "ini": 690.0,
+  "fin": 720.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador navega por una ciudad en Rob Run",
+   "jugador navega por una ciudad en Rob Run.",
+   "jugador navega por la ciudad en coche",
+   "jugador navega por una ciudad con coche",
+   "Jugador navega en coche por ciudad costera",
+   "jugador camina por una calle urbana",
+   "jugador revisa inventario en una joyería",
+   "jugador revisa su inventario en Rob Run.",
+   "jugador navega por la ciudad en coche",
+   "jugador navega por una ciudad en coche"
+  ],
+  "texto_pantalla": [
+   "CAJA DE JOYA",
+   "Chat de Loso Bay",
+   "FOTOS",
+   "FOTOS; MARCOSNODEL; Chat de Larry Bay",
+   "FUKUBOU SPARK, MALETERO, BOLSAS, EQUIPAMIENTO",
+   "Looty Bay"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Diría que lo siento, pero sinceramente me importa una poca mierda. Uh. Bueno, si conseguimos salir tenemos una carga morada de joyas para abrir. Que va a dar cosas doradas. Y aquí para hacer otra carga. Ah, pues",
+  "accion": 1,
+  "accion_max": 22.0,
+  "voz": 4,
+  "juego": 3,
+  "escena": 3,
+  "reaccion": 6,
+  "habla": 2
+ },
+ {
+  "ini": 720.0,
+  "fin": 750.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario en una caravana",
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa inventario con armas y munición",
+   "Personaje camina por una estructura de madera en un entorno desértico.",
+   "Interior de un garaje, personaje en coche, pantalla de fotos.",
+   "jugador revisa inventario en un garaje",
+   "Personaje camina por un pasillo oscuro, armas en mano.",
+   "jugador camina por una estructura metálica",
+   "Jugador camina por un túnel industrial.",
+   "jugador camina por un pasillo industrial con coches y armas en inventario."
+  ],
+  "texto_pantalla": [
+   "CAJÓN DE BEBIDAS ALCOHÓLICAS, BOLSAS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS 22",
+   "MESA DE TRABAJO, BAJO DE CARGA, FOTOS, MARGOSNODEL"
+  ],
+  "cara": [
+   "jugador concentrado",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "mira. Acabo de llegar justísimamente justo. A ver qué cosas buenas han salido. Ahí va, botellas nada más. Claro. Bueno, si es una carga de bebidas, ¿por qué me va a salir? Diamantes. Media hora. Lo siento, pero tenía que hacerlo. Esto habría hecho lo mismo. Anda que te dé. Mala suerte.",
+  "accion": 0,
+  "accion_max": 18.0,
+  "voz": 7,
+  "juego": 8,
+  "escena": 8,
+  "reaccion": 7,
+  "habla": 5
+ },
+ {
+  "ini": 750.0,
+  "fin": 780.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario en un vehículo",
+   "jugador revisa inventario con armas y dinero",
+   "jugador revisa inventario y bolsa de dinero",
+   "jugador revisa su inventario en Rob Run.",
+   "Personaje recogiendo fotos en un establecimiento",
+   "jugador revisa su inventario y bolsa de dinero",
+   "Jugador revisa inventario en una cocina",
+   "jugador navega por el mercado negro del juego",
+   "jugador navega en el menú de inventario del juego Rob Run.",
+   "jugador revisa inventario en una habitación"
+  ],
+  "texto_pantalla": [
+   "BOLSA, EQUIPAMIENTO, FOTOS",
+   "BOLSA, EQUIPAMIENTO, RECOGER TODO",
+   "FOTOS",
+   "FOTOS, Intercambi",
+   "FOTOS, Usar, Modifica, MESA DE BLA, MARCOSNODEL",
+   "FUKUBOO SPARK, MALTERO, CARGA, BOLSA, EQUIPAMIENTO",
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "200 .000 llevo ahora mismo. Prácticamente. Este lleva cositas. Hola, vámonos. ¿Cuánto es esto? 404. Not found. Vamos a hacer el laboratorio. Ahí está. Y... Esto de momento. Luego ya cuando se vaya haciendo, entonces vamos desbloqueando",
+  "accion": 0,
+  "accion_max": 14.0,
+  "voz": 0,
+  "juego": 0,
+  "escena": 0,
+  "reaccion": 3,
+  "habla": 2
+ },
+ {
+  "ini": 780.0,
+  "fin": 810.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa inventario en una caravana",
+   "jugador revisa inventario en una estación de robos",
+   "jugador revisa inventario en Rob Run",
+   "jugador selecciona equipo en inventario",
+   "jugador revisa su inventario en Rob Run",
+   "jugador navega por el menú de inventario en Rob Run.",
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa inventario y opciones de compra en Rob Run.",
+   "jugador revisa su inventario en Rob Run",
+   "Personaje caminando por un almacén con cajas y estanterías."
+  ],
+  "texto_pantalla": [
+   "ARMARIO, BOLSAS, EQUIPAMIENTO",
+   "Bolsa, Equipamiento, Envíos",
+   "CERRAR EL TRATO",
+   "FOTOS",
+   "FOTOS, LETT, GUITAR CAGE, ENVIOS",
+   "FOTOS, MARCOSNODEL, PUERTA",
+   "MERCADO NEGRO, EQUIPAMIENTO, VEHÍCULOS, CONSTRUCCIÓN, BOLSA, EQUIPAMIENTO, OBJETOS DE NIVEL 2, ABIR ENVIOS, MARCOSNODEL, ABIR ENVIOS, ABIR ENVIOS, ABIR ENVIOS",
+   "REACTOR QUIMICO, BOLSAS, EQUIPAMIENTO",
+   "REACTOR QUÍMICO, BOLSAS, EQUIPAMIENTO",
+   "TERMÓMETRO INDUSTRIAL"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "habla, sonríe",
+   "jugador sonríe",
+   "neutral",
+   "pensativo",
+   "serio"
+  ],
+  "dicho": "las demás. ¡Ole! Entonces yo le pongo... ¡Uh! ¡Ay! Esto no se lo puedo poner porque es de nivel 2. Me ha... Me ha desilusionado, la verdad. Mira, motor industrial. Adentro. ¡Uh! Me acaba de salir la llave de aquí. ¡Qué bien!",
+  "accion": 0,
+  "accion_max": 15.0,
+  "voz": 1,
+  "juego": 0,
+  "escena": 1,
+  "reaccion": 4,
+  "habla": 3
+ },
+ {
+  "ini": 810.0,
+  "fin": 840.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador revisa cajas fuertes en un establecimiento",
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa inventario y equipamiento en Rob Run.",
+   "Personaje interactúa con una puerta en un establecimiento.",
+   "jugador revisa su inventario en Rob Run",
+   "jugador revisa inventario en la caravana",
+   "jugador revisa inventario y opciones de compra en Rob Run.",
+   "Personaje en un vehículo, mirando a través de un panel de seguridad.",
+   "jugador recoge dinero en una caravana"
+  ],
+  "texto_pantalla": [
+   "Bolsa, Equipamiento, Colecciones",
+   "CAJA FUERTE, MARCOSNODEL, Chat de Lusty Boy",
+   "COSTE DEL OBJETO, IMPORTE DE LA OPERACIÓN, CERRAR EL TRATO",
+   "DECODIFICADOR, PRECIO -2,000",
+   "FOTOS",
+   "FOTOS, Recoger $, MONTON DE DINERO",
+   "Marcosnode",
+   "PUERTA MARCOSNODEI",
+   "RECOGER TODO"
+  ],
+  "cara": [
+   "concentrado",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "¡Qué suerte y qué casualidad! Bueno, no me voy a quejar. ¡Uh! Y llave... Ah, pero es de aquí. Qué asco me da esa isla. Y tenemos dos decodificadores que hemos pillado de ahí. Luego hacemos de los mejores cuando estemos en tier 2. Tenemos para dos cargas. ¿Qué ha dicho? Ah, que se actualiza. Vale. Vamos a vender esta basurilla. No me gusta venderlo todo de golpe. Me gusta venderlo poco a poco e ir recogiendo poco a poco. En caso de que tengas que huir, sales",
+  "accion": 0,
+  "accion_max": 11.0,
+  "voz": 4,
+  "juego": 4,
+  "escena": 4,
+  "reaccion": 3,
+  "habla": 9
+ },
+ {
+  "ini": 840.0,
+  "fin": 870.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador revisa su inventario en una caravana",
+   "Jugador navega por una ciudad en Rob Run.",
+   "jugador navega por la ciudad en coche",
+   "jugador camina por una calle urbana en Rob Run.",
+   "Personaje caminando por una ciudad con coches y edificios alrededor.",
+   "Jugador camina por un interior oscuro, posiblemente un edificio industrial.",
+   "Personaje camina por un pasillo industrial.",
+   "Vista desde el interior de un coche, mirando hacia afuera.",
+   "Personaje caminando por un túnel industrial.",
+   "Personaje caminando por un área industrial con coches y cajas."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, MARCOSNODEL",
+   "FOTOS, MARCOSNODEL, Chat de Lucky Boy",
+   "FOTOS, MARCOSNODEY",
+   "FOTOS; MARCOSNODEL; Chat de Lonely Boy",
+   "Un hacker dice el siglo sobre un lugar... aparecerá un gran bote"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "pitando y no dejas dinero en la mesa. Mira que hay gente por ahí haciendo cosas malas, ¿eh? Que hay asesinatos, hay de todo. Yo no estoy haciendo nada. Yo solo estoy rulando por aquí con mi coche. Y de repente viene un señor. Me meto por aquí. Vaya. No, a mí no me pegáis, ¿eh? Irse. Tío. ¿Y por qué? ¿Por qué a mí? No, a mí no, a mí no, a",
+  "accion": 0,
+  "accion_max": 16.0,
+  "voz": 9,
+  "juego": 9,
+  "escena": 8,
+  "reaccion": 0,
+  "habla": 8
+ },
+ {
+  "ini": 870.0,
+  "fin": 900.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje en un túnel industrial, explorando el entorno.",
+   "Interior de un edificio, personaje en coche, pantalla con chat y objetivos.",
+   "Fin del evento: Soplo. Pantalla de fotos.",
+   "jugador camina por la ciudad, explorando",
+   "jugador navega por una calle vacía en Rob Run.",
+   "jugador camina por una ciudad costera, explorando edificios",
+   "jugador camina por una calle urbana",
+   "jugador camina por una ciudad con armas y armadura",
+   "Personaje caminando por una calle urbana",
+   "jugador revisa inventario en Rob Run"
+  ],
+  "texto_pantalla": [
+   "BOLSA, FOTOS, MARCOSNODEL",
+   "FIN DEL EVENTO: SÓPLO",
+   "FOTOS",
+   "FOTOS MARCOSNODEI",
+   "FOTOS, MARCOSNDEI, Chat de Lusty Bay",
+   "FOTOS, MARCOSNODEL, Chat de Lusty Bay"
+  ],
+  "cara": [
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "mí no, a mí no. A mí no. Me he curado. Toma. A mí no. ¡Pregaos! Bueno, se ha encargado el policía. Ya está. Mi acometido se ha hecho. Ahora ese policía, ¿qué va a hacer? ¿No irá para la izquierda, no? Vale. Pues",
+  "accion": 2,
+  "accion_max": 20.0,
+  "voz": 9,
+  "juego": 9,
+  "escena": 4,
+  "reaccion": 3,
+  "habla": 3
+ },
+ {
+  "ini": 900.0,
+  "fin": 930.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador navega en coche por carretera",
+   "Jugador interactúa con un menú de opciones en el juego.",
+   "Pantalla de inicio del juego Rob Run con personajes y opciones.",
+   "Jugador navega por el desierto con un vehículo",
+   "jugador revisa inventario en una cocina",
+   "jugador navega por el menú de vehículos y equipamiento.",
+   "jugador interactúa con inventario en una caravana",
+   "jugador revisa inventario en una caravana",
+   "Personaje camina por una casa, explorando el interior.",
+   "jugador revisa su inventario en Rob Run."
+  ],
+  "texto_pantalla": [
+   "COLECCIONES, BOLSAS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS MARCOSNODEL",
+   "FOTOS, MERCADO NE, MARCOSNODOL, ENVÍOS",
+   "FOTOS, TAQUILLA DE, LLAVES, MARCOSNODEL",
+   "MERCADO NEGRO, LONGHORN VAN, BOLSAS, EQUIPAMIENTO",
+   "MESA DE COLABORACION",
+   "ROB RUN",
+   "Un asentamiento en las afueras. Hace con el comercio y la construcción, ocupas una parcela en el territorio de otra persona."
+  ],
+  "cara": [
+   "expresión seria",
+   "jugador concentrado",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "lo uso. Ya está. Todo lo que podía salir mal, ha salido mal. Pero a la vez ha salido bien. Así que me da igual. No pasa nada. Yo me voy aquí con mis ciento y tantos mil tranquilamente. Aquí no ha pasado nada. 289. Pues vamos a hacer una jugada maestra que es desbloquear la... Siempre la llamo caravana, pero no. Es una furgoneta. Desbloqueamos la furgoneta y ahora sí que nos vamos a vender las cargas de dos en dos. A ver, igual me vengo arriba, pero creo que tengo para... Sí, sí, sí, sí. Tengo para otras dos cargas, madre santa. Nos vamos a",
+  "accion": 0,
+  "accion_max": 10.0,
+  "voz": 2,
+  "juego": 2,
+  "escena": 9,
+  "reaccion": 5,
+  "habla": 9
+ },
+ {
+  "ini": 930.0,
+  "fin": 960.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario en la caravana",
+   "jugador selecciona estantería en inventario",
+   "jugador revisa inventario en una habitación",
+   "jugador camina por una oficina en Rob Run",
+   "jugador revisa inventario en Rob Run",
+   "jugador saca una carga de un vehículo",
+   "jugador recoge objetos en un vehículo",
+   "jugador selecciona un vehículo en el menú de inventario",
+   "Personaje caminando por un estacionamiento, recogiendo objetos."
+  ],
+  "texto_pantalla": [
+   "CAJA DE JOYAS, BOLSAS, EQUIPAMIENTO",
+   "ESTANTERÍA, PEQUEÑA, MARCOSNODEL, FOTOS, Cargar, Soltar Carga, ENVIOS",
+   "FOTOS",
+   "FOTOS RECAUDANDO...",
+   "FOTOS, MARCOSNODEL, PEQUEÑO, ENVÍOS",
+   "FOTOS, MARCOSNODEL, SOLTAR CARGA, ENVIOS",
+   "FOTOS, RECOGENDO...",
+   "FURGONETA DEL CONTRABANDISTA, BONIFICACIÓN POR VENTA -15%",
+   "SOLTAR CARGA"
+  ],
+  "cara": [
+   "Neutral",
+   "jugador hablando",
+   "neutral",
+   "pensativo",
+   "serio"
+  ],
+  "dicho": "llevar cuatro cargas para vender. Creo que voy a ir de dos en dos, ¿eh? Voy a vender dos y luego dos. Voy solo. Si fuera acompañado lo haría de todo golpe, pero no. No hay que jugársela tanto. Y esto que ya se ha abierto. La caja de joyas morada. Que tiene, pues, auténtica basura. Cien mil. ¡Vámonos!",
+  "accion": 0,
+  "accion_max": 16.0,
+  "voz": 0,
+  "juego": 0,
+  "escena": 6,
+  "reaccion": 7,
+  "habla": 5
+ },
+ {
+  "ini": 960.0,
+  "fin": 990.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Jugador navega en coche por carretera costera.",
+   "jugador navega en coche por el desierto",
+   "jugador navega en el desierto, cerca de vehículos y estructuras.",
+   "jugador navega en un vehículo por el desierto",
+   "jugador explorando un almacén con cajas y paquetes",
+   "jugador revisa inventario y caja fuerte en Rob Run.",
+   "jugador recoge objetos en un establecimiento",
+   "jugador navega por el mapa de la ciudad de Looty Bay",
+   "jugador revisa inventario en una licorería",
+   "jugador camina por un edificio vacío"
+  ],
+  "texto_pantalla": [
+   "BOLSA | EQUIPAMIENTO",
+   "CUIDAD Looty Bay",
+   "FOTOS",
+   "FOTOS, CAJÓN DE B, BIDAS ALCOHÓLICAS",
+   "FOTOS, MARCOSNODEL"
+  ],
+  "cara": [
+   "expresión seria",
+   "serio"
+  ],
+  "dicho": "No, tío. ¿Cómo le gusta a la policía de quedarse ahí campeando, eh? Anda. Pájaro, no sabes nada. Esto está hecho, pero la caja no. Y hay un cargo. Este señor ha copiado mi estrategia, la de tirar las cosas para que nadie la coja. Pero he llegado antes. Me ha salido llave morada de aquí. Me gusta ese sitio. Aquí no debería venir la policía. En principio.",
+  "accion": 0,
+  "accion_max": 11.0,
+  "voz": 1,
+  "juego": 1,
+  "escena": 6,
+  "reaccion": 7,
+  "habla": 7
+ },
+ {
+  "ini": 990.0,
+  "fin": 1020.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador camina por la ciudad, interactúa con un coche",
+   "Personaje camina por un establecimiento, mira alrededor.",
+   "jugador camina por la ciudad, mira alrededor",
+   "jugador camina por la ciudad, mira a su alrededor",
+   "jugador revisa inventario en una celda",
+   "Personaje en un ascensor, posiblemente buscando un camino de escape.",
+   "jugador revisa armario en oficina",
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa inventario en un establecimiento",
+   "Personaje camina por una oficina, buscando información."
+  ],
+  "texto_pantalla": [
+   "ARMARIO DE MARCOSNODEL; BUSCANDO...",
+   "ARMARIO DE OFICINA",
+   "ARMARIO DE OFICINA, BOLSAS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS, MARCOSNODEL",
+   "FOTOS, arrestado!"
+  ],
+  "cara": [
+   "bald, glasses",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Te he pillado. Si no rompo nada, no debería de venir ningún policía ni nadie. Bueno, a ver, alguien sí, pero policía no debería de venir. ¿Qué es esto? Controlador de dron. No se puede usar, pero...",
+  "accion": 0,
+  "accion_max": 14.0,
+  "voz": 2,
+  "juego": 2,
+  "escena": 5,
+  "reaccion": 2,
+  "habla": 2
+ },
+ {
+  "ini": 1020.0,
+  "fin": 1050.0,
+  "situacion": "exploracion",
+  "interes": 5,
+  "visto": [
+   "jugador revisa su inventario en un menú",
+   "jugador revisa inventario en una caravana",
+   "Jugador navega en coche por ciudad, mira a su alrededor.",
+   "jugador camina por una calle urbana",
+   "jugador camina por un edificio dañado",
+   "jugador revisa inventario en una joyería",
+   "Personaje camina por un edificio interior.",
+   "Personaje en un hotel, explorando el entorno.",
+   "Jugador eliminado, pantalla de muerte con texto de falla",
+   "Jugador eliminado, pantalla de muerte en Rob Run."
+  ],
+  "texto_pantalla": [
+   "ARMARIO DE OFICINA, BOLSAS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS, MARCOSNODEL, arrestado",
+   "LONGHORN VAN, MALTERO, CARGA, BOLSAS, EQUIPAMIENTO",
+   "fotos, arrestado",
+   "¡FALLO! Te han eliminado. Has pedido el contenido de la bolsa y el equipamiento.",
+   "¡FALLO! Te han eliminado. Has perdido el contenido de la bolsa y el equipamiento."
+  ],
+  "cara": [
+   "serio",
+   "triste"
+  ],
+  "dicho": "Mola. No vale para nada, pero mola. Madre mía. ¡No, tío! ¿Pero por qué? ¡Venga ya! ¿Por qué viene esta gente ahora? Yo no he llamado a la alarma en ningún momento. No ha sonado en ningún momento la alarma.",
+  "accion": 0,
+  "accion_max": 16.0,
+  "voz": 5,
+  "juego": 9,
+  "escena": 4,
+  "reaccion": 9,
+  "habla": 3
+ },
+ {
+  "ini": 1050.0,
+  "fin": 1080.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador navega por una autopista urbana",
+   "jugador navega por una ciudad en Rob Run.",
+   "jugador navega por la ciudad en coche",
+   "Jugador navega por una calle urbana en Rob Run.",
+   "jugador navega por el menú de inventario en Rob Run.",
+   "Jugador en menú de configuración o opciones del juego.",
+   "Jugador observa un plano de una estructura en una habitación",
+   "El jugador equipa un objeto en el inventario.",
+   "jugador navega por el mapa, explorando áreas nuevas.",
+   "jugador navega por el mapa en Rob Run, explorando el entorno."
+  ],
+  "texto_pantalla": [
+   "ACCESO ANTICIPADO, NO REFLEJA LA CALIDAD FINAL DEL JUEGO.",
+   "FOTOS",
+   "FOTOS, Sali, MARCOSNODEI, FUKORO SP",
+   "MARCOSONDEI EQUIPANDO...",
+   "MERCADO NEGRO",
+   "PLANO DE LA ESTRUCTURA"
+  ],
+  "cara": [
+   "expresión seria",
+   "habla",
+   "serio",
+   "vacío"
+  ],
+  "dicho": "Claro, o sea, los policías iban siguiendo a la furgoneta esa de tres señores. Y claro, se han parado a por mí porque han dicho nada. Que les den que este tiene más loot. El congelador. Y así por lo menos... Aparte de que se queda comprado y el dinero gastado. No me inspira mucha confianza que haya aquí muerte y destrucción. Pero bueno, hay que jugársela. ¿Ya nos vamos a vender?",
+  "accion": 0,
+  "accion_max": 13.0,
+  "voz": 6,
+  "juego": 5,
+  "escena": 9,
+  "reaccion": 9,
+  "habla": 7
+ },
+ {
+  "ini": 1080.0,
+  "fin": 1110.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Jugador explorando una playa con vista a la ciudad",
+   "jugador revisa inventario en un menú",
+   "jugador camina por el desierto con armas y objetos en inventario.",
+   "jugador revisa inventario en una caravana",
+   "jugador revisa su inventario en una caravana",
+   "Personaje en una caravana en el desierto, interactuando con el entorno.",
+   "jugador navega en coche por el desierto",
+   "jugador navega por el desierto, cerca de un vehículo y estructuras.",
+   "jugador revisa inventario en Rob Run",
+   "jugador camina por una ciudad costera"
+  ],
+  "texto_pantalla": [
+   "BOLSA, EQUIPAMIENTO, MARCOSNODEL",
+   "FOTOS",
+   "FOTOS, Puerta, MARCOSNODEL",
+   "LONGHORN VAN, MALETERO, BOLSAS, EQUIPAMIENTO",
+   "LONGHORN VAN, MALTEÑO, CARGA, BOLSAS, EQUIPAMIENTO",
+   "PERISTA, BOLSA, EQUIPAMIENTO"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Vale, igual sí. Pero hay que irse rápido porque ese se va a poner la máscara dentro de nada. Y va a venir. Míralo, ahí lo tienes. ¡Corre! De momento nos vamos a llevar tres. Me he olvidado la hoja de ruta. Nos vamos a llevar tres. No es hoja de ruta. La hoja de ruta es del Sea of Thieves. Es la hoja de carga. Pero bueno. Para el caso es lo mismo. Es una hoja. Un libro. Vámonos. Llevo casi 200 .000. No hay que avaliciarse. Bueno.",
+  "accion": 0,
+  "accion_max": 15.0,
+  "voz": 6,
+  "juego": 8,
+  "escena": 9,
+  "reaccion": 5,
+  "habla": 9
+ },
+ {
+  "ini": 1110.0,
+  "fin": 1140.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador navega en coche por ciudad",
+   "jugador camina por una carretera costera",
+   "Personaje caminando por una carretera en Rob Run.",
+   "jugador camina por una ciudad con vehículos y edificios alrededor.",
+   "Personaje caminando por una ciudad con vista de edificios y carretera.",
+   "jugador camina por una carretera vacía en Rob Run.",
+   "Personaje caminando por la ciudad, mirando a su alrededor.",
+   "jugador revisa inventario en el coche",
+   "jugador camina por la ciudad, interactúa con objetos",
+   "Pantalla de inicio del juego Rob Run"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "ROB RUN"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Nada, ya me he muerto. Ya. Acabo de morir. Acabo de morir por un señor que está ahí campeando todo. Qué bien. Qué maravilla. Bueno, 200",
+  "accion": 0,
+  "accion_max": 16.0,
+  "voz": 5,
+  "juego": 4,
+  "escena": 4,
+  "reaccion": 5,
+  "habla": 1
+ },
+ {
+  "ini": 1140.0,
+  "fin": 1170.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "Pantalla de inicio del juego Rob Run",
+   "jugador camina por un pasillo en un edificio",
+   "jugador revisa inventario en un establecimiento",
+   "Jugador revisa inventario en un vehículo blindado.",
+   "jugador interactúa con un vehículo en el desierto",
+   "Personaje camina por un establecimiento, interactuando con objetos.",
+   "jugador revisa inventario con armas y equipo",
+   "Personaje en una oficina, explorando el entorno.",
+   "Personaje en una oficina, explorando el entorno",
+   "jugador revisa inventario en una oficina"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS capturadas, Interceptar",
+   "FOTOS, MALETERO, MARCOSNODEL, ENVÍOS",
+   "ROB RUN"
+  ],
+  "cara": [
+   "Neutral",
+   "neutral",
+   "serio"
+  ],
+  "dicho": ".000 menos. No pasa nada. Para la mesa de trabajo de carga. No me hace falta. Bueno, pues dos cargas que traemos para acá. Y, oh Dios, me salió uno dorado. Bueno, mira, lo procesamos y ahora sacamos un poquillo más de dinero. Vaya.",
+  "accion": 0,
+  "accion_max": 12.0,
+  "voz": 6,
+  "juego": 2,
+  "escena": 6,
+  "reaccion": 5,
+  "habla": 3
+ },
+ {
+  "ini": 1170.0,
+  "fin": 1200.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador camina por un edificio, armas en mano, chat activo",
+   "jugador camina por un interior vacío, posiblemente un establecimiento",
+   "jugador revisa inventario en una oficina",
+   "jugador camina por un establecimiento",
+   "Personaje en una habitación con armas y equipo",
+   "Personaje caminando por un pasillo en un edificio.",
+   "Personaje caminando por una ciudad con palmeras y edificios.",
+   "jugador interactúa con una puerta en un edificio.",
+   "jugador en menú de opciones, seleccionando una opción",
+   "Jugador camina por una estructura interior, posiblemente un edificio."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, MARCOSNODEL, Chat de Lusty Bay",
+   "FOTOS; Cerrar; MARCOSNODEL; Chat de Lusty Boy"
+  ],
+  "cara": [
+   "Neutral",
+   "facecam del jugador",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "El SP no le ha ido muy bien. SP Wallhack, como lo quieras llamar. Es mi momento de escapar, yo creo.",
+  "accion": 0,
+  "accion_max": 19.0,
+  "voz": 3,
+  "juego": 6,
+  "escena": 0,
+  "reaccion": 0,
+  "habla": 0
+ },
+ {
+  "ini": 1200.0,
+  "fin": 1230.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario con armas y munición",
+   "Personaje caminando por un interior oscuro, explorando.",
+   "jugador interactúa con inventario en una estación de policía",
+   "Jugador observa a un personaje en una habitación, posiblemente para robar.",
+   "jugador navega por el inventario en el Mercado Negro",
+   "jugador navega en el menú de inventario",
+   "jugador navega por el menú de inventario en Rob Run.",
+   "jugador selecciona chaleco antbalas en el menú de inventario",
+   "jugador navega en el menú de inventario en Rob Run.",
+   "jugador camina por la ciudad, cerca de un vehículo"
+  ],
+  "texto_pantalla": [
+   "ARRESTANDO... MARCOSNODEL",
+   "FOTOS",
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "O sea, ¿aquí todo el mundo va cheating o qué? O sea, ¿en qué momento un criminal ve dos puertas abiertas? Bueno, igual ha sido casualidad, yo qué sé. Se ha tenido que tirar para donde yo estaba, precisamente. ¿En qué momento luego dos policías vienen random por donde yo estoy sin hacer ruido ninguno? Estaba agachado todo el tiempo. No lo sé.",
+  "accion": 0,
+  "accion_max": 19.0,
+  "voz": 3,
+  "juego": 3,
+  "escena": 1,
+  "reaccion": 9,
+  "habla": 6
+ },
+ {
+  "ini": 1230.0,
+  "fin": 1260.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador navega por una ciudad en Rob Run",
+   "jugador navega en coche por ciudad",
+   "jugador camina por la ciudad, cerca de un vehículo",
+   "jugador camina por una ciudad, cerca de un vehículo",
+   "jugador navega en coche por la ciudad",
+   "jugador navega por una carretera urbana",
+   "jugador camina por una ciudad con coche y armas disponibles.",
+   "jugador camina por una ciudad costera, explorando el entorno.",
+   "jugador camina por una zona con vegetación y edificios",
+   "jugador camina por la ciudad, mira objetos y vehículos"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS Salir",
+   "FOTOS, MARCOSNODEI"
+  ],
+  "cara": [
+   "expresión seria",
+   "serio"
+  ],
+  "dicho": "¿Por qué este tío sabe dónde estoy en todo momento? Es que ya no me huele bien nadie. O sea, voy a morir instantáneamente porque este tío va cheating, posiblemente. Sabía que ibas cheating. Es que lo sabía perfectamente.",
+  "accion": 2,
+  "accion_max": 22.0,
+  "voz": 9,
+  "juego": 7,
+  "escena": 0,
+  "reaccion": 0,
+  "habla": 2
+ },
+ {
+  "ini": 1260.0,
+  "fin": 1290.0,
+  "situacion": "exploracion",
+  "interes": 5,
+  "visto": [
+   "Jugador eliminado, pantalla de muerte con mensaje de fallo.",
+   "Jugador muerto, mensaje de fallo en pantalla",
+   "jugador camina por una calle con palmeras y edificios",
+   "jugador equipando armas en un menú de inventario",
+   "Personaje caminando por una ciudad con palmeras y vehículos.",
+   "jugador observa a un personaje en el aire, posible trampa o escape.",
+   "Personaje caminando por una calle con palmeras y edificios.",
+   "jugador camina por la ciudad, cerca de contenedores y vehículos.",
+   "jugador camina entre cajas en una zona de la ciudad",
+   "jugador camina entre cajas en una ciudad"
+  ],
+  "texto_pantalla": [
+   "Chat de Lazy Bay",
+   "Chat de Lucky Bay",
+   "EQUIPANDO...",
+   "FOTOS",
+   "¡FALLO! Te han eliminado. Has predicho el contenido de la bolsa y el equipamiento."
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio",
+   "triste"
+  ],
+  "dicho": "Estaba clarísimo, pero como eres retrasado mental, pues es lo que te ha pasado. O sea, nadie te va a seguir así de descaradamente, a no ser que vayas cheating. Ah, vale. Bueno. Y ahora va a venir la policía.",
+  "accion": 0,
+  "accion_max": 13.0,
+  "voz": 6,
+  "juego": 5,
+  "escena": 4,
+  "reaccion": 5,
+  "habla": 2
+ },
+ {
+  "ini": 1290.0,
+  "fin": 1320.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador camina por una zona industrial con contenedores y palmeras.",
+   "jugador camina por una zona industrial con contenedores y vehículos",
+   "jugador camina por una calle urbana con coche de policía en el fondo.",
+   "jugador revisa su inventario en Rob Run",
+   "jugador revisa su inventario en Rob Run.",
+   "jugador revisa inventario y bolsa en Rob Run",
+   "jugador revisa su inventario en Rob Run",
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa inventario en un vehículo",
+   "Personaje caminando por una calle con palmeras y contenedores."
+  ],
+  "texto_pantalla": [
+   "BOLSA, EQUIPAMIENTO, RECOGER TODO",
+   "BOLSA, FOTOS, EQUIPAMIENTO",
+   "Chaleco antibalas de asalto, Bolsa, Equipamiento",
+   "Chat de Lucky Bay",
+   "Chat de Lusty Bay",
+   "FOTOS",
+   "Marcosnode, Chat de Lazy Bay, Chat de Lazy Bay",
+   "Marcosnodei"
+  ],
+  "cara": [
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "Estaba clarísimo, pero este policía es retrasado. Bueno, como decía, nadie te va a seguir así de descaradamente a no ser que sea un cheater o un retrasado. Ese señor era las dos cosas. Este, bueno, era medio medio también. Y como no me ha matado. ¡Ojo! Me voy de aquí, pero corriendo... Corriendo",
+  "accion": 0,
+  "accion_max": 14.0,
+  "voz": 8,
+  "juego": 8,
+  "escena": 1,
+  "reaccion": 0,
+  "habla": 5
+ },
+ {
+  "ini": 1320.0,
+  "fin": 1350.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador camina con botellas de gas en una calle urbana",
+   "Personaje caminando por una zona industrial con armamento y mapas.",
+   "jugador camina en un entorno desértico con una caravana en el fondo.",
+   "jugador interactúa con el inventario en un vehículo",
+   "jugador interactúa con inventario en un coche",
+   "jugador interactúa con una puerta en un edificio",
+   "jugador selecciona puerta en Rob Run",
+   "jugador selecciona una caja en el inventario",
+   "jugador navega en coche por ciudad",
+   "jugador camina por la ciudad, explorando"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, MALETERO, MARCOSNODEL",
+   "FOTOS, PUERTA, MARCOSNODEI",
+   "FOTOS, PUERTA, MARCOSNODEL, Pulsar, ENVIOS",
+   "PUERTA, FOTOS, Pulsar",
+   "PUERTA, MARCOSNODEL",
+   "SOLTAR CARGA"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "mucho. Genial. Oye, pues. De aquí podemos sacar... Yo diría que el millón y medio. Yo creo. Si lo procesamos todo. Lo que pasa es que son dos horas para procesarse cada cosa. ¡Qué bueno, qué bueno, qué bueno! Me tendría que ir ya, sinceramente. Nada, tío. Pero... ¿Por qué",
+  "accion": 2,
+  "accion_max": 21.0,
+  "voz": 8,
+  "juego": 5,
+  "escena": 6,
+  "reaccion": 8,
+  "habla": 4
+ },
+ {
+  "ini": 1350.0,
+  "fin": 1380.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador navega por una ciudad en Rob Run.",
+   "jugador navega por la ciudad en un coche",
+   "jugador navega por un entorno industrial, explorando vehículos y estructuras.",
+   "jugador revisa inventario en el juego Rob Run.",
+   "jugador camina por una ciudad, cerca de un coche",
+   "Jugador navega por una ciudad en Rob Run.",
+   "jugador navega por la ciudad en un coche",
+   "jugador navega en coche por ciudad",
+   "Jugador navega por la ciudad en coche, mirando alrededor.",
+   "jugador camina por una ciudad futurista"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS MARCOSNODE",
+   "FOTOS, MARCOSNODEL, Chat de la policía"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "razón? O sea... ¿Qué necesidad hay de esto ahora mismo? Ah, vale. Nah, es brutal. Es que alguien ve a un solo player y se va a por él directamente. No voy a poder huir porque, bueno, van más rápido que yo. No entiendo nada, no entiendo nada. Y encima lo... Ah,",
+  "accion": 2,
+  "accion_max": 24.0,
+  "voz": 8,
+  "juego": 8,
+  "escena": 2,
+  "reaccion": 4,
+  "habla": 5
+ },
+ {
+  "ini": 1380.0,
+  "fin": 1410.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador camina por una zona urbana con coche y edificios",
+   "jugador camina por una ciudad costera con vehículos y edificios al fondo.",
+   "jugador navega por el desierto con un vehículo",
+   "jugador camina por el desierto con una caravana y armas disponibles.",
+   "jugador camina por el desierto, cerca de un coche y una puerta.",
+   "jugador revisa su inventario en una caravana",
+   "jugador revisa inventario con botella de agua y paquete de droga",
+   "Personaje camina por una calle urbana con vehículos y edificios al fondo.",
+   "jugador revisando inventario en un establecimiento",
+   "jugador revisa inventario en una oficina"
+  ],
+  "texto_pantalla": [
+   "ARMARIO DE MARCOSNODEL; BUSCANDO...",
+   "FOTOS",
+   "FOTOS MARCOSNODEL",
+   "FOTOS, Puerta, MARCOSNODEL",
+   "LONGHORN VAN, MALETERO, BOLSAS, EQUIPAMIENTO",
+   "PUERTA, FOTOS, MARCOSNODE"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "neutral",
+   "pensativo",
+   "serio"
+  ],
+  "dicho": "bueno, sí. Oye, me han dado un disparo. Oh, Dios. Son buenísimos. Bueno, no pasa nada. Creo que ahora sí puedo huir. Me fastidia mucho porque sé yo, 100 % seguro, que a un trío o a un dúo no se lo van a hacer. A un solo sí, porque son... Pues eso, no están bien de la cabeza. A un solo, por supuesto, que se lo hacen. Pero tío, es que me están dando solo botellas de estas. No me quejo, o sea, yo por mí me puedes dar 500 .000 más si quieres. Sin problema, ninguno.",
+  "accion": 0,
+  "accion_max": 18.0,
+  "voz": 7,
+  "juego": 6,
+  "escena": 3,
+  "reaccion": 8,
+  "habla": 9
+ },
+ {
+  "ini": 1410.0,
+  "fin": 1440.0,
+  "situacion": "inventario",
+  "interes": 4,
+  "visto": [
+   "Personaje en una habitación con armas y cajas",
+   "jugador revisa inventario en una caja de almacenamiento",
+   "Personaje camina por un establecimiento, mira alrededor.",
+   "jugador revisa inventario en una tienda",
+   "Personaje camina por interior de tienda, mira botellas.",
+   "Personaje camina por un establecimiento, explorando.",
+   "jugador revisa inventario en un establecimiento",
+   "Jugador enfrenta a un enemigo en un establecimiento",
+   "jugador revisa inventario en una tienda saqueada",
+   "jugador revisa inventario en una gasolinera"
+  ],
+  "texto_pantalla": [
+   "Botella de Black P",
+   "Desconocido, FOTOS, Marcosnodel",
+   "FOTOS",
+   "FOTOS | Desconectado | MARCOSNODEL",
+   "LA ALARMA SONARÁ EN",
+   "LA ALARMA SONARÁ EN FOTOS"
+  ],
+  "cara": [
+   "expresión seria",
+   "intenso",
+   "neutral",
+   "serio",
+   "sorpresa"
+  ],
+  "dicho": "Creo que se te han visto un poquito los cheats. Creo, ¿eh? No estoy yo muy seguro. Ah, vale, ahora este es inmortal.",
+  "accion": 1,
+  "accion_max": 29.0,
+  "voz": 8,
+  "juego": 7,
+  "escena": 2,
+  "reaccion": 3,
+  "habla": 0
+ },
+ {
+  "ini": 1440.0,
+  "fin": 1470.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario en una tienda",
+   "Jugador en moto, cerca de un coche rojo, en una calle urbana.",
+   "Personaje camina por una ciudad con coches y edificios.",
+   "jugador ordena inventario en un establecimiento",
+   "Jugador camina por un establecimiento, mira alrededor.",
+   "Personaje en un establecimiento, explorando el interior.",
+   "jugador revisa inventario en un establecimiento",
+   "Personaje camina por un establecimiento, mira alrededor.",
+   "Personaje camina por un establecimiento con objetos robados al suelo.",
+   "Personaje en una oficina, explorando el entorno."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, Carrer, Puerta",
+   "FOTOS, Cerrar, Chat de la policía",
+   "FOTOS, Desconocido, 15",
+   "FOTOS, MARCOSNODEL, Chat de la policía",
+   "FOTOS, Puerta, Marcosnode",
+   "QuickIce",
+   "The Farmstead Store"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "jugador ordenando",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "Sí, efectivamente es inmortal, o sea, no hay manera de darle. Y ahora viene la poli. Qué maravilla todo. ¿Va a venir alguien más o me puedo ir ya?",
+  "accion": 4,
+  "accion_max": 31.0,
+  "voz": 9,
+  "juego": 9,
+  "escena": 1,
+  "reaccion": 2,
+  "habla": 1
+ },
+ {
+  "ini": 1470.0,
+  "fin": 1500.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa inventario en una tienda",
+   "Personaje camina por una ciudad, explorando alrededor.",
+   "jugador revisa inventario en una tienda",
+   "jugador revisa su inventario y bolsa de dinero",
+   "jugador navega por la ciudad en un vehículo",
+   "jugador navega por la ciudad en un coche",
+   "jugador navega por un estacionamiento subterráneo",
+   "jugador revisa su inventario en Rob Run.",
+   "Jugador camina por la ciudad, explorando el entorno."
+  ],
+  "texto_pantalla": [
+   "FIN DEL EVENTO: CARGA VALIOSA",
+   "FOTOS",
+   "FOTOS MARCOSNODEL",
+   "LONGHORN VAN, MALERERO, CARGA, BOLSAS, EQUIPAMIENTO",
+   "PUERTA, MARCOSNODEL"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión neutral",
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Ah, vale. Por lo menos ha venido solo a reanimar a este señor. Por eso han acompañado seguramente, ¿no? ¡No veo! Bueno, que se entretenga con ellos. Ahí, ahí. Gracias. ¡No se entretiene con ellos! ¡Mira por mí! No llevo nada, nada más que una planta y no sé cuánto dinero y no sé cuántas placas. ¿En qué momento una persona decide...?",
+  "accion": 1,
+  "accion_max": 21.0,
+  "voz": 9,
+  "juego": 9,
+  "escena": 1,
+  "reaccion": 0,
+  "habla": 6
+ },
+ {
+  "ini": 1500.0,
+  "fin": 1530.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador navega en coche por carretera costera",
+   "Menú de opciones en el juego, seleccionando una opción",
+   "Jugador en menú de construcción de asentamientos",
+   "Pantalla de inicio del juego Rob Run con personajes y opciones.",
+   "Personaje explorando una oficina en Rob Run.",
+   "Personaje interactúa con un armario en una oficina.",
+   "jugador revisa inventario en un establecimiento",
+   "jugador revisa inventario en el menú de Rob Run",
+   "Jugador navega por una ciudad en Rob Run.",
+   "jugador revisa inventario en una caravana"
+  ],
+  "texto_pantalla": [
+   "ARMARIO DE MARCOSNODEL",
+   "ARMARIO DE OFICINA, BOLSAS, EQUIPAMIENTO",
+   "ARMARIO DE; OFICINA; MARCOSNODEL; BÚSQUEDA...",
+   "FAIRFIELD - DISTRITO DE NIVEL 1",
+   "FALLROCK - DISTRITO DE NIVEL 2",
+   "FOTOS",
+   "LONGHORN VAN, MALTERO, CARGA, BOLSAS, EQUIPAMIENTO",
+   "PERISTA, BOLSAS, EQUIPAMIENTO",
+   "ROB RUN"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "neutral",
+   "serio",
+   "sorprendido",
+   "sorpresa"
+  ],
+  "dicho": "Eh... Acabo de vender. Llevo... ¿Cuánto dinero llevo? 259. Acabo de vender. Llevo 259 .000 dólares. Voy a matar a alguien. Pues te has salido como el santo ojete por retrasado. Asusta tú. Parece que han explotado las palomitas. ¡Oh! Bueno, pues vamos a vender un papelito. Bueno, un papelito y un",
+  "accion": 1,
+  "accion_max": 24.0,
+  "voz": 9,
+  "juego": 8,
+  "escena": 3,
+  "reaccion": 9,
+  "habla": 5
+ },
+ {
+  "ini": 1530.0,
+  "fin": 1560.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador recoge dinero y armas en una caravana",
+   "jugador revisa inventario en una camioneta",
+   "jugador navega en coche por ciudad",
+   "jugador camina por una calle urbana",
+   "jugador navega por un entorno abierto con vehículos y edificios en el fondo.",
+   "Jugador en menú de configuración o planificación",
+   "jugador revisa inventario en la cocina",
+   "jugador navega por el mercado negro en Rob Run",
+   "Personaje en una habitación con mapa y armas",
+   "jugador camina por una estructura en el desierto."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS MARCOSNODEI",
+   "FOTOS MARCOSNODEL",
+   "FOTOS | MERCADO NE | MARCOSNODEL | Chat de la policía | ENVÍOS",
+   "FOTOS, Buzón de co, Marcosnode, Abre",
+   "LONGHORN VAN MALTERO CARGA",
+   "MERCADO NEGRO",
+   "MONTÓN DE DINERO, Marcosnodei, Recoger efectivo"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "hablante",
+   "jugador hablando",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "PC. Por 250, 270 por ahí. ¿Por cuánto era al final? Por 357. ¡Ostras! Pues hay que salir de aquí vivos. No depende de mí. Depende de cuántos cheaters me vengan. 1 .600 .000. Pues ya está. Tier 2. Y para adelante. Comprar... Esta es la de nivel 2. Pues vámonos. Nos quedamos con 600 .000. Bueno, para investigar algo. Aunque sea el coche rojo. El",
+  "accion": 0,
+  "accion_max": 12.0,
+  "voz": 3,
+  "juego": 4,
+  "escena": 5,
+  "reaccion": 4,
+  "habla": 7
+ },
+ {
+  "ini": 1560.0,
+  "fin": 1590.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador camina por el patio de una caravana en Rob Run.",
+   "jugador navega en coche por el desierto",
+   "Pantalla de confirmación para cambiar de terreno en Rob Run.",
+   "jugador navega por el mercado negro para comprar objetos y armas",
+   "jugador navega por el menú de inventario en Rob Run.",
+   "Personaje en una habitación, mirando hacia afuera a un patio.",
+   "jugador equipando en un menú de inventario",
+   "jugador camina hacia un coche en una ciudad",
+   "jugador camina por la ciudad, mira a su alrededor"
+  ],
+  "texto_pantalla": [
+   "ADVERTENCIA: Si alquilas una nueva parcela, te mudarás allí y todo el contenido de tu base se transferirá. Ya no alquilarás la parcela antigua. ¿Confirman?",
+   "EQUIPANDO...",
+   "FOTOS",
+   "FOTOS MARCOSNODE",
+   "FOTOS, MARCOSNODEI",
+   "MERCADO NEGRO, EQUIPAMIENTO, BOLSAS, OBJETOS DE NIVEL 2",
+   "MERCADO NEGRO, OBJETOS DE NIVEL 2, AR: $56.000"
+  ],
+  "cara": [
+   "bald, glasses",
+   "expresión seria",
+   "serio"
+  ],
+  "dicho": "coche rojo nos va a venir bien también. A ver, aquí... Aquí yo creo que no... No, aquí no me pueden entrar. Esto está despejadísimo. Pues ya está. Sin pensarlo. Vamos a traernos aquí la base. Venga, que sí, que muy bonito. Tráete todo lo que quieras. Pero ha llegado el momento de comenzar a hacer esto y a ver si podemos raidear a alguien. Tengo uno por aquí. Está medio relleno, pero vamos a ir rellenando este de momento.",
+  "accion": 0,
+  "accion_max": 14.0,
+  "voz": 3,
+  "juego": 3,
+  "escena": 9,
+  "reaccion": 4,
+  "habla": 8
+ },
+ {
+  "ini": 1590.0,
+  "fin": 1620.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Personaje camina por una zona urbana con edificios y vehículos.",
+   "jugador camina cerca de una cerca metálica en una ciudad.",
+   "Personaje camina cerca de una cerca metálica en una ciudad.",
+   "jugador camina por una ciudad con palmeras y vehículos",
+   "jugador camina por una ciudad con edificios y palmeras.",
+   "jugador camina por un estacionamiento en Rob Run.",
+   "jugador camina por una calle urbana, cerca de vehículos y contenedores.",
+   "jugador camina por una ciudad, cerca de un coche y contenedores",
+   "jugador camina por una calle urbana con cajas y un coche",
+   "Personaje caminando en una ciudad, cerca de un coche y un edificio."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS MARCOSNODEL"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Diría que todos muertos. A no ser que quede otro por ahí. ¡Qué susto tú!",
+  "accion": 2,
+  "accion_max": 25.0,
+  "voz": 2,
+  "juego": 3,
+  "escena": 1,
+  "reaccion": 1,
+  "habla": 0
+ },
+ {
+  "ini": 1620.0,
+  "fin": 1650.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador interactúa con un vehículo en una ciudad",
+   "Personaje caminando por un almacén vacío",
+   "jugador camina por un almacén con armas y cajas",
+   "Personaje en un edificio, mirando hacia afuera.",
+   "Personaje camina por un establecimiento, mira pantalla y armas.",
+   "jugador camina por un edificio, mira al suelo",
+   "jugador navega por un edificio, explorando áreas.",
+   "Personaje caminando por un almacén con cajas y mesas.",
+   "Personaje camina por almacén, mira alrededor.",
+   "Personaje interactúa con objeto en interiores"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, Cerrar, MARCOSNODEL, Chat de la policía",
+   "FOTOS, Cerrar, PUERTA, MARCOSNODEL",
+   "PUERTA, FOTOS, Cerrar"
+  ],
+  "cara": [
+   "bald, glasses",
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "La última bala, tú. Son dos.",
+  "accion": 5,
+  "accion_max": 23.0,
+  "voz": 0,
+  "juego": 2,
+  "escena": 1,
+  "reaccion": 5,
+  "habla": 0
+ },
+ {
+  "ini": 1650.0,
+  "fin": 1680.0,
+  "situacion": "inventario",
+  "interes": 5,
+  "visto": [
+   "Jugador eliminado, pantalla de muerte con opciones de reinicio o fotos.",
+   "Pantalla de inicio del juego Rob Run",
+   "Jugador en menú de Rob Run, seleccionando opciones.",
+   "jugador navega por un área industrial con coches y contenedores.",
+   "Jugador camina por un área con contenedores y un panel de control.",
+   "Jugador interactúa con un panel de control en un edificio.",
+   "jugador interactúa con inventario en un establecimiento",
+   "jugador recoge un arma en un mostrador",
+   "jugador revisa inventario en una estación de policía",
+   "jugador revisa inventario en una sala de almacenamiento."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, Desactive, ALARMA, VULNERACIÓN EN CURSO",
+   "FOTOS, MARCOSNODEL, Chat de la policía",
+   "ROB RUN",
+   "Recoger c",
+   "Vulnerar, FOTOS, PUERTA, VULNERACIÓN EN CURSO...",
+   "¡FALLO! Te han eliminado. Has predicho el contenido de la bolsa y el equipamiento."
+  ],
+  "cara": [
+   "expresión neutral",
+   "expresión seria",
+   "jugador concentrado",
+   "neutral",
+   "serio",
+   "sonriente",
+   "triste"
+  ],
+  "dicho": "Es imposible. Es que no puedo matar a nadie. En cuanto hay una mínima pelea, no puedo matar a nadie. Porque ya vienen 70 tíos. Es increíble. Con esto para mí es más divertido jugar un día, me piro. Jugar otro día en otro server diferente, me piro. Porque el primer día siempre hay gente que está looteando. Siempre hay gente que está jugando. Solo quieren conseguir dinero y tal. Pero ya del segundo día para adelante la gente solo va a buscar dar por saco. Y fastidiar a la gente que quiere avanzar o que quiere, yo que sé, jugar al juego. Por ejemplo. Carga",
+  "accion": 0,
+  "accion_max": 10.0,
+  "voz": 8,
+  "juego": 6,
+  "escena": 6,
+  "reaccion": 8,
+  "habla": 9
+ },
+ {
+  "ini": 1680.0,
+  "fin": 1710.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador navega por la ciudad en el mapa de Rob Run",
+   "jugador revisa inventario en una tienda",
+   "jugador interactúa con inventario en coche",
+   "jugador interactúa con un objeto en el inventario",
+   "jugador selecciona equipo en menú de inventario",
+   "Fin del evento: Carga Valiosa",
+   "jugador interactúa con un vendedor en un establecimiento",
+   "jugador revisa su inventario en Rob Run.",
+   "Personaje en una habitación con armas y objetos alrededor.",
+   "Personaje camina por interior de edificio, explorando."
+  ],
+  "texto_pantalla": [
+   "CARGA VÁLID | INTERACTUANDO...",
+   "FIN DEL EVENTO: CARGA VALIOSA",
+   "FOTOS",
+   "FOTOS, VENDEDOR, MARCOSNODEL",
+   "GOODS FOR 600",
+   "Looty Bay",
+   "Recoger c",
+   "SOLTAR CARGA"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "valiosa en dos minutos, justo aquí. A cinco metros. En verdad son a 130, pero bueno. ¡Que se peguen! Me da exactamente igual. Vámonos. Solo otro hoja y todo eso. Ahora voy y tradeo esto ahí donde el motel de Leni. Ahí está. Venga. Muy",
+  "accion": 0,
+  "accion_max": 13.0,
+  "voz": 7,
+  "juego": 6,
+  "escena": 5,
+  "reaccion": 8,
+  "habla": 3
+ },
+ {
+  "ini": 1710.0,
+  "fin": 1740.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Personaje camina por una ciudad desértica, cerca de vehículos y edificios.",
+   "Personaje en un pueblo del desierto, cerca de vehículos y edificios.",
+   "jugador interactúa con inventario en una habitación",
+   "Personaje en coche, vista de contenedores y calle",
+   "Personaje caminando por una calle urbana",
+   "jugador revisa su inventario en el menú.",
+   "jugador revisa su inventario en Rob Run",
+   "jugador interactúa con el inventario en una mesa de trabajo",
+   "jugador revisa su inventario en el desierto",
+   "Personaje camina por una estructura de madera en un entorno desértico."
+  ],
+  "texto_pantalla": [
+   "A NEW SERVER FOR VETERANS IS AVAILABLE: \"WILD FALLS\"",
+   "BOLSA, EQUIPAMIENTO",
+   "BOLSA, FOTOS, MARCOSNODEL",
+   "CARGA VALIOSA, BOLSA, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS MARCOSNODE",
+   "MESA DE TRABAJO, BAJO DE CARGA"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral"
+  ],
+  "dicho": "pronto vamos a raidear a alguien. Vamos a llenar otros dos de estos y yo creo que ya podremos raidear a alguien. Ya está. Solo me quedaba eso por lootear y me voy a la mierda. Otro más. Voy a hacer una cosa. Se me ha hecho todo. Porque esto ahora lo puedo vender. Bueno, sabía que iba a salir todo esto. Unos 300... 350 más o menos nos va a dar cuando lo vendamos. Esto se ha procesado también. Ahora hay que venderlo. Pero voy a comprarme el coche rojo.",
+  "accion": 0,
+  "accion_max": 12.0,
+  "voz": 7,
+  "juego": 4,
+  "escena": 3,
+  "reaccion": 7,
+  "habla": 9
+ },
+ {
+  "ini": 1740.0,
+  "fin": 1770.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa inventario en una oficina",
+   "Personaje en una caravana, explorando el entorno.",
+   "jugador revisa inventario en una cocina",
+   "jugador revisa inventario en un garaje",
+   "jugador revisa inventario y bolsa de dinero",
+   "Jugador camina por un túnel industrial.",
+   "Personaje en coche, ciudad desierta, vista de edificios y calles.",
+   "jugador revisa su inventario en Rob Run",
+   "jugador revisa inventario en cocina",
+   "jugador navega en el menú de inventario del juego Rob Run."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS MARCOSNODEL",
+   "FOTOS | MERCADO NE | MARCOSNODEI",
+   "FOTOS, MARCOSNODEL",
+   "FUKUBOO TENSA, MALERERO, BOLSAS, EQUIPAMIENTO",
+   "MERCADO NE",
+   "MERCADO NEGRO",
+   "MESA DE BLANQUEO, ALMACENAMIENTO, BOLSAS, EQUIPAMIENTO"
+  ],
+  "cara": [
+   "bald, glasses",
+   "expresión seria",
+   "facecam del jugador",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Y ya por lo menos vamos más rápido. Ahora sí. Ahora ya puedo elegir entre el coche rápido o coche que pese. Me queda más por vender en base, pero claramente no me lo voy a traer todo así para venderlo todo de una. No soy imbécil. Podría haberlo hecho, pero quién iba a saber que no iba a venir nadie. Bueno, lo que voy a hacer va a ser comprarme el siguiente nivel de laboratorio. Ahora que tenemos 600 .000 por aquí y por aquí. Y",
+  "accion": 0,
+  "accion_max": 11.0,
+  "voz": 5,
+  "juego": 3,
+  "escena": 7,
+  "reaccion": 7,
+  "habla": 8
+ },
+ {
+  "ini": 1770.0,
+  "fin": 1800.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "Jugador en menú de Rob Run, opciones de exploración y acciones disponibles.",
+   "jugador revisa inventario en un refugio del desierto",
+   "jugador revisa inventario en un laboratorio químico",
+   "Jugador construye en un reactor de Rob Run.",
+   "Personaje caminando por una fábrica industrial",
+   "Personaje caminando por un edificio, buscando objetos.",
+   "jugador revisa inventario en una habitación",
+   "Personaje camina por un interior de edificio, explorando.",
+   "jugador revisa inventario en una oficina",
+   "Jugador navega en coche por una ciudad"
+  ],
+  "texto_pantalla": [
+   "ARMARIO DE MARCOSNODEL BÚSQUEDO...",
+   "FOTOS",
+   "FOTOS | LETTRES | STEPS",
+   "NUEVO SERVIDOR DISPONIBLE: GOLDEN LAGUNA",
+   "PLANO DE LA ESTRUCTURA (LABORATORIO QUÍMICO)",
+   "REACTOR QUI"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "le puedo poner esta mejora. Que me salió de gratis hace ya 500 años. Entonces yo esto se lo quito. Creo que no lo voy a poder poner dos modificaciones. Sí. Ah, pues ya está. Es que me lo da. Voy a dropear esto para que no lo pille nadie. Y esto me lo llevo. Es que me lo da. O sea, me está dando solo bidones. Es que el juego quiere que yo haga laboratorio. Me tenía que haber tenido una cámara morada. Se me ha olvidado.",
+  "accion": 0,
+  "accion_max": 13.0,
+  "voz": 7,
+  "juego": 5,
+  "escena": 8,
+  "reaccion": 3,
+  "habla": 9
+ },
+ {
+  "ini": 1800.0,
+  "fin": 1830.0,
+  "situacion": "exploracion",
+  "interes": 5,
+  "visto": [
+   "jugador navega por una ciudad desértica con coches y edificios.",
+   "Jugador navega por una ciudad con coches y tiendas.",
+   "jugador observa a un personaje caído en una calle",
+   "Personaje en coche, vista de calle, tienda y policía en fondo.",
+   "Personaje caminando por una calle urbana.",
+   "jugador camina por una ciudad en Rob Run.",
+   "Jugador eliminado, pantalla de muerte con nombre del eliminado y opciones de reanudación.",
+   "El jugador ha sido eliminado en Rob Run.",
+   "Pantalla de inicio del juego Rob Run",
+   "jugador interactúa con estantería en un establecimiento"
+  ],
+  "texto_pantalla": [
+   "AGRI TERRA, Store",
+   "ESTANTERÍA DE REPUESTOS",
+   "FOTOS",
+   "FOTOS MARCOSNODEL",
+   "ROB RUN",
+   "¡FALLO! Te han eliminado. Has predicho el contenido de la bolsa y el equipamiento."
+  ],
+  "cara": [
+   "expresión de frustración",
+   "expresión seria",
+   "hablando",
+   "neutral",
+   "serio",
+   "triste"
+  ],
+  "dicho": "Ahora lo que voy a hacer va a ser invertir en todo la base. Bueno, no tengo ningún posible en ninguna de las... Si se le ha retrasado que si te quitas el chip me matas antes. ¡Ah, no! Que eres normal y no sabes disparar. Qué bien. Es lo que le faltaba a este juego. Los spin bots.",
+  "accion": 0,
+  "accion_max": 20.0,
+  "voz": 6,
+  "juego": 4,
+  "escena": 7,
+  "reaccion": 7,
+  "habla": 6
+ },
+ {
+  "ini": 1830.0,
+  "fin": 1860.0,
+  "situacion": "inventario",
+  "interes": 5,
+  "visto": [
+   "jugador revisa inventario en una tienda",
+   "Jugador interactúa con un panel de control en una puerta.",
+   "Personaje interactúa con un panel de control en una puerta",
+   "Personaje camina por una puerta de garaje en una ciudad.",
+   "jugador camina por una calle con vehículos y árboles",
+   "jugador revisa inventario con fotos y chat de la policía",
+   "Jugador eliminado, pantalla de muerte con nombre del jugador y opciones de reanudación",
+   "Pantalla de inicio del juego Rob Run con personajes y opciones.",
+   "jugador revisa inventario con armas y objetos",
+   "jugador selecciona una caja de equipamiento"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS | ARMARIO DE | Herramientas | MARCOSNODEL | Chat de la policía",
+   "FOTOS, MARCOSNODEI, PUERTA",
+   "FOTOS; MARCOSNODEL; Chat de la policía",
+   "ROB RUN",
+   "Recoger, arpa, + $81, +3 al progreso, + $1.190",
+   "SOLTAR CARGA",
+   "¡FALLO! Te han eliminado. Has predicho el contenido de la bolsa y el equipamiento."
+  ],
+  "cara": [
+   "concentración",
+   "concentrado",
+   "expresión seria",
+   "expresión triste",
+   "neutral"
+  ],
+  "dicho": "Casi, ¿eh? Casi, si no llegara a ser tres. Pero claro, por supuesto, eran tres. Es que me está dando bidones solo.",
+  "accion": 2,
+  "accion_max": 24.0,
+  "voz": 0,
+  "juego": 0,
+  "escena": 8,
+  "reaccion": 6,
+  "habla": 0
+ },
+ {
+  "ini": 1860.0,
+  "fin": 1890.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador camina por un interior moderno con armas",
+   "Personaje camina por interior de edificio, mirando a su alrededor.",
+   "jugador revisa inventario en una estación de servicio",
+   "Jugador interactúa con un panel de control en un establecimiento.",
+   "jugador interactúa con contenedor de basura",
+   "jugador interactúa con contenedores de basura en una ciudad",
+   "Jugador observa a un personaje en una calle urbana",
+   "Personaje en una ciudad, cerca de un coche y contenedores.",
+   "Personaje caminando cerca de un coche y contenedores.",
+   "Personaje camina por una calle urbana, mira a su alrededor."
+  ],
+  "texto_pantalla": [
+   "CONTENEDOR DE BASURA",
+   "FOTOS",
+   "FOTOS, CONTENEDOR, MARCOSNODEL, DE BASURA",
+   "FOTOS, PUERTA, MARCOSNODEL",
+   "INTERCEPT FOTOS"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "",
+  "accion": 7,
+  "accion_max": 26.0,
+  "voz": 0,
+  "juego": 0,
+  "escena": 2,
+  "reaccion": 5,
+  "habla": 0
+ },
+ {
+  "ini": 1890.0,
+  "fin": 1920.0,
+  "situacion": "exploracion",
+  "interes": 3,
+  "visto": [
+   "Personaje en un establecimiento, posiblemente robando.",
+   "jugador revisa inventario en una tienda",
+   "Jugador interactúa con puerta en un establecimiento",
+   "Personaje caminando en un almacén con cajas y estanterías.",
+   "jugador revisa inventario en una tienda",
+   "Personaje caminando por un pasillo en un establecimiento.",
+   "jugador camina por un interior de edificio",
+   "Personaje interactúa con objeto en interiores, posiblemente para robar.",
+   "Personaje en una habitación, mirando hacia un pasillo.",
+   "jugador revisa inventario en una oficina"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "PUERTA, FOTOS, Cerrar",
+   "PUERTA, MARCOSNODEL, VULNERAR, GANZIA SI, VULNERACIÓN EN CURSO...",
+   "Recoger caja"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "¿Es el mismo otra vez? No te voy a matar. Tírate kill y así tardas más en respawnear. Tío, no para de seguirme.",
+  "accion": 3,
+  "accion_max": 24.0,
+  "voz": 3,
+  "juego": 7,
+  "escena": 0,
+  "reaccion": 1,
+  "habla": 1
+ },
+ {
+  "ini": 1920.0,
+  "fin": 1950.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Personaje en una oficina, mirando a otro personaje en el techo.",
+   "jugador revisa inventario con armas y objetos",
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa inventario en una habitación",
+   "jugador revisa inventario en una barra de equipamiento.",
+   "Jugador navega por un área desértica con varios vehículos y edificios.",
+   "jugador navega por el mapa en Rob Run, explorando el entorno.",
+   "Vista de una caravana en un desierto con indicadores de dirección.",
+   "jugador navega por el desierto con un vehículo",
+   "jugador camina por el desierto, cerca de una caravana."
+  ],
+  "texto_pantalla": [
+   "210 SW 240 255 W 285 300 NW",
+   "BOLSA, EQUIPAMIENTO, MARCOSNODEL",
+   "BOLSAS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS, Cerrar, MARCOSCNODEI",
+   "Page tu donde con Lenny"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "Este ya no es el mismo, pero bueno. ¿Qué está pasando aquí? ¿Me das otra radio o qué? Otro más por aquí. Y nos piramos. Y yo creo que con esto podemos intentar petar a alguien. Ahora vamos a buscar una víctima por ahí. Ostras, este tiene ahí dinerillo en la mesa, ¿eh? Yo creo que le vamos a entrar a este.",
+  "accion": 1,
+  "accion_max": 21.0,
+  "voz": 3,
+  "juego": 7,
+  "escena": 4,
+  "reaccion": 9,
+  "habla": 6
+ },
+ {
+  "ini": 1950.0,
+  "fin": 1980.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "jugador camina por el desierto con armas y equipo",
+   "Personaje caminando por el desierto con armamento",
+   "jugador camina por el desierto, cerca de vehículos y valla.",
+   "jugador revisa su inventario en Rob Run",
+   "jugador revisa inventario en Rob Run",
+   "jugador navega por el desierto, cerca de una caravana y vehículos",
+   "jugador navega en un terreno desértico con un vehículo",
+   "Jugador navega en un coche por el desierto",
+   "jugador navega en coche por el desierto",
+   "jugador navega en el desierto con coches y armas."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "Marcosnode, OldMetalNara, recoger todo, viaje rápido",
+   "fotos, contenedor pequeño, bolsa, equipamiento"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "hablando",
+   "serio"
+  ],
+  "dicho": "Tiene a un vecino enfrente. No. Qué casualidad que estos antes no me han atacado. Ahora que voy armado y voy con los decodificadores, sí. Ya oléis mal. Nada más que por eso. Ya oléis mal.",
+  "accion": 1,
+  "accion_max": 23.0,
+  "voz": 8,
+  "juego": 7,
+  "escena": 5,
+  "reaccion": 1,
+  "habla": 1
+ },
+ {
+  "ini": 1980.0,
+  "fin": 2010.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador navega en coche por el desierto",
+   "jugador navega por el mapa del juego",
+   "jugador navega por el mapa de Rob Run.",
+   "jugador navega en coche por el desierto",
+   "jugador navega por el desierto, cerca de una caravana y estructuras.",
+   "jugador revisa inventario en el desierto",
+   "Jugador interactúa con una puerta en un establecimiento.",
+   "jugador camina por el desierto cerca de una caravana",
+   "jugador camina por el desierto, mira alrededor, recoge objetos"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, RAS ALTAS DEL SUR, TIER",
+   "PUERTA MARCOSNODEL",
+   "TIERRAS ALTAS DEL SUR"
+  ],
+  "cara": [
+   "concentrado",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "Encima no me he bajado. O sea, no se me ve si llevo arma o no llevo arma. No saben lo que llevo. O sí. Es que ya pasan tantas cosas que son coincidencias ahí raras que dices... ¿Será coincidencia? ¿Será algo más? Vamos a hacer la prueba. Vale, estamos dentro. Buenas tardes. Tiene bastante. Tiene bastante dinerillo. Creo que voy a usar primero uno morado. No sé cuál me voy a usar. Voy a guardar aquí este y",
+  "accion": 0,
+  "accion_max": 9.0,
+  "voz": 5,
+  "juego": 7,
+  "escena": 4,
+  "reaccion": 3,
+  "habla": 8
+ },
+ {
+  "ini": 2010.0,
+  "fin": 2040.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario en un lugar seguro",
+   "jugador camina por el desierto, recoge objetos y interactúa con el entorno.",
+   "jugador camina por el desierto con una caravana en el fondo.",
+   "jugador revisa el contenido del maletero de una caravana",
+   "jugador revisa inventario en un edificio",
+   "jugador camina por un almacén abandonado",
+   "jugador explorando el entorno en el desierto",
+   "jugador revisa inventario en una estructura",
+   "Personaje interactúa con objetos en una caravana.",
+   "jugador construye en un terreno en el desierto"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, SEGURIDAD, MARCOSNODEL",
+   "FOTOS, Vulnerar",
+   "MALETERO MARCOSNODEL",
+   "SISTEMA DE SEGURIDAD"
+  ],
+  "cara": [
+   "concentrado",
+   "expresión seria",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "voy a usar uno morado y dos verdes. Por si acaso no tuviera ningún fusible. Y así no gasto tres y tres seis. No gasto uno de más. Vale. Este por aquí. Y ahora dos de estos. Nada por aquí. Nada por aquí. Me queda uno y dos de los gordos. No te va a quedar nada de lo que te voy a robar. ¡Ojo! Creo que",
+  "accion": 0,
+  "accion_max": 15.0,
+  "voz": 4,
+  "juego": 1,
+  "escena": 5,
+  "reaccion": 5,
+  "habla": 7
+ },
+ {
+  "ini": 2040.0,
+  "fin": 2070.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa inventario en una casa",
+   "jugador recoge dinero en un establecimiento",
+   "jugador revisa inventario en una caravana",
+   "jugador interactúa con inventario en una cocina",
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa inventario en un baño",
+   "jugador revisa inventario en Rob Run"
+  ],
+  "texto_pantalla": [
+   "ACCESO ANTICIPADO. NO REFLEJA LA CALIDAD FINAL DEL JUEGO.",
+   "CONTENEDOR PEQUEÑO, BOLSAS, EQUIPAMIENTO",
+   "FOTOS, CONTENEDOR, PEQUEÑO, MARCOSNODEL, VULNERACIÓN EN CURSO...",
+   "FOTOS, MERCADO NE, GRO",
+   "FOTOS, PLANO DE LA CASA, MARCOSNODEL",
+   "MESA DE BLA, MARCOSNODEI, Cagar",
+   "MESA DE BLA, RECAUDANDO...",
+   "RECAUDANDO... FOTOS"
+  ],
+  "cara": [
+   "expresión del jugador en la facecam si se ve, 1-3 palabras, o cadena vacía",
+   "expresión seria",
+   "jugador hablando",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "ya... Sí. Buenas tardes. ¿Qué tal? ¿Cómo estamos? ¿Te vengo a robar? ¿Puedo? Va aquí a... No, tío. Aquí tienes basurilla. Aquí más basurilla. Lo único que tenía yo creo que era el dinero. Sí, tenía basurilla. Lo demás era... Lo bueno era el dinero. Bueno.",
+  "accion": 0,
+  "accion_max": 17.0,
+  "voz": 4,
+  "juego": 1,
+  "escena": 2,
+  "reaccion": 1,
+  "habla": 4
+ },
+ {
+  "ini": 2070.0,
+  "fin": 2100.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario en Rob Run",
+   "jugador revisa inventario en una habitación",
+   "jugador revisa inventario y bolsa de dinero",
+   "Personaje camina por una oficina, revisa un tablero de planificación.",
+   "jugador revisa inventario en una caravana",
+   "Jugador selecciona opción en menú de caravana",
+   "jugador revisa inventario en una habitación",
+   "Jugador interactúa con puerta en un establecimiento",
+   "Personaje camina por una habitación en una caravana.",
+   "jugador revisa inventario en una habitación"
+  ],
+  "texto_pantalla": [
+   "CONTENEDOR PEQUEÑO, BOLSAS, EQUIPAMIENTO",
+   "FOTOS",
+   "FOTOS, Cerrar",
+   "FOTOS, PUERTA, MARCOSNODEL",
+   "FOTOS, Puerta, MarcosNodel",
+   "MESA DE NOCHE PEQUEÑA, BOLSAS, EQUIPAMIENTO",
+   "PUERTA, FOTOS, LETTRES, Abrir",
+   "TABLERO DE PLANIFICACIÓN"
+  ],
+  "cara": [
+   "expresión seria",
+   "neutral",
+   "serio",
+   "sonriente"
+  ],
+  "dicho": "Ahora tengo aquí a dos... Que no sé. Oye. Tío, ¿en serio?",
+  "accion": 3,
+  "accion_max": 28.0,
+  "voz": 0,
+  "juego": 0,
+  "escena": 0,
+  "reaccion": 0,
+  "habla": 0
+ },
+ {
+  "ini": 2100.0,
+  "fin": 2130.0,
+  "situacion": "exploracion",
+  "interes": 5,
+  "visto": [
+   "jugador camina por un edificio con armas y munición disponibles",
+   "jugador revisa inventario en una habitación",
+   "Personaje camina por un pasillo en un establecimiento.",
+   "El jugador ha sido eliminado en el juego Rob Run.",
+   "jugador revisa inventario en una joyería",
+   "Personaje camina por una habitación con espejos y objetos",
+   "Personaje en habitación, explorando el entorno.",
+   "jugador revisa inventario en una cocina",
+   "jugador revisa su inventario en Rob Run",
+   "jugador navega por una ciudad costera con coche"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FUKUBOO TENSA MALTEÑO CARGA BOLSAS EQUIPAMIENTO",
+   "¡FALLO! Te han eliminado. Has predicho el contenido de la bolsa y el equipamiento."
+  ],
+  "cara": [
+   "expresión seria",
+   "jugador sonríe",
+   "neutral",
+   "serio",
+   "sonriente",
+   "triste"
+  ],
+  "dicho": "No huelen bien, ¿eh? No huelen bien. Qué casualidad que no llevaba nada. No vienen a atacarme. Llevo algo y no ven qué es lo que llevo. O sí, sí lo ven. Y entonces vienen a atacarme. Encima vienen y se cuelan justo cuando les he raideado, ¿eh? ¡Qué casualidad! Bueno, ahora vamos a vender una poquilla basura. Ahora vendemos más, que tengo muchísima para vender. Tengo ahí como para un millón y medio.",
+  "accion": 0,
+  "accion_max": 15.0,
+  "voz": 6,
+  "juego": 3,
+  "escena": 6,
+  "reaccion": 8,
+  "habla": 8
+ },
+ {
+  "ini": 2130.0,
+  "fin": 2160.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador navega en coche por la playa",
+   "jugador revisa inventario con dinero y armas",
+   "Jugador revisa inventario en un garaje.",
+   "jugador interactúa con menú de intercambio en la caravana",
+   "jugador selecciona un coche en el inventario",
+   "jugador navega por el desierto en coche",
+   "jugador navega en coche por la playa",
+   "jugador revisa inventario en una playa",
+   "jugador navega por una playa con coches y edificios en el fondo.",
+   "jugador interactúa con inventario en un vehículo"
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS MARCOSNODE",
+   "FOTOS MARCOSNODEL",
+   "FOTOS MARCOSNODEL +$10.000 +$1.000",
+   "Intercambio",
+   "RECAUDANDO... $10.000"
+  ],
+  "cara": [
+   "concentrado",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Vámonos de aquí con esto. 380 .000. Vámonos. Otros 326 .000. Ahora sí, había tiros por ahí arriba. Me voy pitando de aquí. Me voy pitando. Vámonos. 291. Uy, casi. Esta vez no hemos pasado los 300. Pero tengo más. Tengo más para vender.",
+  "accion": 0,
+  "accion_max": 14.0,
+  "voz": 1,
+  "juego": 0,
+  "escena": 8,
+  "reaccion": 2,
+  "habla": 3
+ },
+ {
+  "ini": 2160.0,
+  "fin": 2190.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador revisa su inventario en el menú.",
+   "jugador navega por una playa con coches y estructuras",
+   "jugador navega por el mapa en Rob Run.",
+   "jugador navega en coche por ciudad",
+   "jugador navega en coche por una carretera costera",
+   "jugador navega en coche por ciudad costera",
+   "jugador navega por una ciudad en coche",
+   "Pantalla de compra de fichas en Rob Run"
+  ],
+  "texto_pantalla": [
+   "COMPRAR FICHAS",
+   "FOTOS",
+   "FOTOS MARCOSNODEL",
+   "FUKUBOO TENSA, MALTERO, BOLSAS, EQUIPAMIENTO",
+   "¡TELLAMANG9 ESTÁ EN BUSCA Y CAPTURA!"
+  ],
+  "cara": [
+   "concentrado",
+   "hablando",
+   "jugador concentrado",
+   "serio",
+   "sonriente",
+   "sorprendido"
+  ],
+  "dicho": "Vámonos. 231. Uy, otra vez que no pasamos de los 300. Bueno, pero me voy a ir a donde Lenny a apostarlo todo. Hasta luego. ¡Una persona que lo va cheating! ¡Hala, hala, hala! Esto es insólito, ¿eh? ¡Un legit! Tío, esto no se ve nunca, ¿eh? Esto hay que aprovecharlo porque esto no se ve. A ver, intercambiamos dos y",
+  "accion": 0,
+  "accion_max": 18.0,
+  "voz": 9,
+  "juego": 9,
+  "escena": 7,
+  "reaccion": 3,
+  "habla": 6
+ },
+ {
+  "ini": 2190.0,
+  "fin": 2220.0,
+  "situacion": "menu",
+  "interes": 1,
+  "visto": [
+   "Jugador en menú de apuestas en ruleta",
+   "Jugador en menú de apuestas en un casino",
+   "Jugador en menú de apuestas de ruleta",
+   "Jugador en menú de juego, vista de ruleta",
+   "Jugador en menú de apuestas en ruleta",
+   "Jugador en menú de apuestas en un casino virtual",
+   "jugador intercambiando fichas y dinero en el inventario",
+   "Jugador revisa su inventario en Rob Run."
+  ],
+  "texto_pantalla": [
+   "Apostar Total: $792,000",
+   "Apostar total $863.000",
+   "Apostas total $863.000",
+   "Apuesta total $782,000",
+   "Apuesta total $865.000",
+   "Apuesta total: $454,000",
+   "Apuesta total: $865.000",
+   "FOTOS",
+   "INTERCAMBIAR, FICHAS, DINERO, CRUPIER, BOLSAS, FOTOS, EQUIPAMIENTO",
+   "MESA DE BLANQUEO, BOLSAS, EQUIPAMIENTO"
+  ],
+  "cara": [
+   "Neutral",
+   "expresión seria",
+   "feliz",
+   "jugador concentrado",
+   "jugador sonríe",
+   "neutral"
+  ],
+  "dicho": "apostamos todo al impar. Quita, va a salir impar. Quita, no quiero mirar ni lo que ha salido. Todo al impar. Venga. Eh... al 3, pues ya está listísimo, tengo que hablar por encima porque la música tiene copyright, ¿sabes? entonces, aunque le quites la música al juego, pues tiene copyright igualmente y la música sigue estando ahí 400 .000, vámonos bueno, pues hemos acabado con buena fortuna casi 2 millones,",
+  "accion": 0,
+  "accion_max": 11.0,
+  "voz": 7,
+  "juego": 6,
+  "escena": 2,
+  "reaccion": 7,
+  "habla": 7
+ },
+ {
+  "ini": 2220.0,
+  "fin": 2250.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario y bolsa en Rob Run",
+   "jugador revisa inventario en un coche",
+   "jugador revisa su inventario en un establecimiento",
+   "jugador revisa inventario en una cocina",
+   "Personaje caminando por un interior industrial con armas y contenedores.",
+   "Jugador en menú de Rob Run, seleccionando opciones.",
+   "Personaje caminando por una sala industrial con armas y equipo.",
+   "Personaje interactúa con objeto en el suelo",
+   "jugador interactúa con un coche en un entorno desértico",
+   "Pantalla de rendición ante la policía en Rob Run."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS | Pulsar",
+   "FOTOS, Subir, Marcosnodel, FUKUBRO, ISA",
+   "MESA DE BLANQUEO, ALMACENAMIENTO, BOLSAS, EQUIPAMIENTO",
+   "PUERTA, FOTOS, MARCOSNODEL, PUERTA, ENVIS",
+   "RENDIRSE ANTE LOS FEDERALES",
+   "texto importante visible (objetivos, avisos, nombres de zona) o cadena vacía"
+  ],
+  "cara": [
+   "expresión del jugador en la facecam si se ve, 1-3 palabras, o cadena vacía",
+   "expresión seria",
+   "jugador sonríe",
+   "neutral",
+   "serio"
+  ],
+  "dicho": "¿qué puedo vender por aquí para llegar a 2 millones? ¡Ole! Ahora sí. 2 .120 .000. Bueno, hemos sacado 2 millones y me queda todavía esta estantería entera por procesar, que no voy a procesar. Esto por procesar también hay que vender, que no voy a procesar ni vender. Lo único que voy a hacer va a ser ver mi ficha policial y nos vamos a la mierda de este server. Vamos a ver qué tal se nos ha dado la cosa. Ha sido una buena estrategia la de ir",
+  "accion": 0,
+  "accion_max": 9.0,
+  "voz": 6,
+  "juego": 5,
+  "escena": 9,
+  "reaccion": 3,
+  "habla": 9
+ },
+ {
+  "ini": 2250.0,
+  "fin": 2278.04,
+  "situacion": "menu",
+  "interes": 5,
+  "visto": [
+   "Pantalla de inicio del juego Rob Run",
+   "Jugador en un juicio virtual, sentencia judicial en pantalla.",
+   "Jugador en menú de sentencia judicial",
+   "jugador en una esquina, pantalla en blanco con texto en el centro",
+   "El jugador ha completado el objetivo del juego.",
+   "Pantalla de fin de partida con agradecimientos y redes sociales.",
+   "Pantalla de agradecimiento y redes sociales",
+   "Pantalla de menú principal del juego"
+  ],
+  "texto_pantalla": [
+   "FOTOS MARCOSNODE",
+   "ROB RUN",
+   "SENTENCIA JUDICIAL",
+   "¡SACABAO! ¡Gracias por pasarte!",
+   "¡SACABAO! ¡Gracias por pasarte! Gracias por pasarte! @Ma",
+   "¡SACABAO! ¡Gracias por pasarte! Gracias por pasarte! @Ma Defotos"
+  ],
+  "cara": [
+   "expresión del jugador en la facecam si se ve, 1-3 palabras, o cadena vacía",
+   "expresión seria",
+   "facecam",
+   "facecam del jugador",
+   "serio"
+  ],
+  "dicho": "solo recogiendo cargas, solo haciendo laboratorio y demás. Tampoco hemos matado a mucha gente, hemos muerto solo por cheaters prácticamente. 4 millones 8 años de condena. Podría haber estado mejor si no hubiera muerto por tantos cheaters, pero oye, ¿qué se le va a hacer?",
+  "accion": 0,
+  "accion_max": 11.0,
+  "voz": 4,
+  "juego": 3,
+  "escena": 9,
+  "reaccion": 9,
+  "habla": 3
+ }
+]

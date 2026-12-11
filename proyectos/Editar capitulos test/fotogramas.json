@@ -1,0 +1,4556 @@
+[
+ {
+  "t": 0.0,
+  "archivo": "f_000001.jpg",
+  "cambio": 0.0,
+  "mov_cara": 0.0
+ },
+ {
+  "t": 3.0,
+  "archivo": "f_000002.jpg",
+  "cambio": 32.73,
+  "mov_cara": 2.28
+ },
+ {
+  "t": 6.0,
+  "archivo": "f_000003.jpg",
+  "cambio": 51.32,
+  "mov_cara": 6.89
+ },
+ {
+  "t": 9.0,
+  "archivo": "f_000004.jpg",
+  "cambio": 84.14,
+  "mov_cara": 8.15
+ },
+ {
+  "t": 12.0,
+  "archivo": "f_000005.jpg",
+  "cambio": 29.19,
+  "mov_cara": 6.16
+ },
+ {
+  "t": 15.0,
+  "archivo": "f_000006.jpg",
+  "cambio": 38.31,
+  "mov_cara": 17.9
+ },
+ {
+  "t": 18.0,
+  "archivo": "f_000007.jpg",
+  "cambio": 35.78,
+  "mov_cara": 11.94
+ },
+ {
+  "t": 21.0,
+  "archivo": "f_000008.jpg",
+  "cambio": 35.94,
+  "mov_cara": 4.82
+ },
+ {
+  "t": 24.0,
+  "archivo": "f_000009.jpg",
+  "cambio": 43.99,
+  "mov_cara": 6.94
+ },
+ {
+  "t": 27.0,
+  "archivo": "f_000010.jpg",
+  "cambio": 35.65,
+  "mov_cara": 75.18
+ },
+ {
+  "t": 30.0,
+  "archivo": "f_000011.jpg",
+  "cambio": 58.48,
+  "mov_cara": 80.49
+ },
+ {
+  "t": 33.0,
+  "archivo": "f_000012.jpg",
+  "cambio": 26.54,
+  "mov_cara": 3.53
+ },
+ {
+  "t": 36.0,
+  "archivo": "f_000013.jpg",
+  "cambio": 40.89,
+  "mov_cara": 4.27
+ },
+ {
+  "t": 39.0,
+  "archivo": "f_000014.jpg",
+  "cambio": 25.18,
+  "mov_cara": 2.71
+ },
+ {
+  "t": 42.0,
+  "archivo": "f_000015.jpg",
+  "cambio": 50.05,
+  "mov_cara": 4.55
+ },
+ {
+  "t": 45.0,
+  "archivo": "f_000016.jpg",
+  "cambio": 26.89,
+  "mov_cara": 2.0
+ },
+ {
+  "t": 48.0,
+  "archivo": "f_000017.jpg",
+  "cambio": 25.46,
+  "mov_cara": 2.48
+ },
+ {
+  "t": 51.0,
+  "archivo": "f_000018.jpg",
+  "cambio": 30.34,
+  "mov_cara": 2.81
+ },
+ {
+  "t": 54.0,
+  "archivo": "f_000019.jpg",
+  "cambio": 42.98,
+  "mov_cara": 3.57
+ },
+ {
+  "t": 57.0,
+  "archivo": "f_000020.jpg",
+  "cambio": 35.99,
+  "mov_cara": 2.25
+ },
+ {
+  "t": 60.0,
+  "archivo": "f_000021.jpg",
+  "cambio": 76.42,
+  "mov_cara": 4.82
+ },
+ {
+  "t": 63.0,
+  "archivo": "f_000022.jpg",
+  "cambio": 16.81,
+  "mov_cara": 3.29
+ },
+ {
+  "t": 66.0,
+  "archivo": "f_000023.jpg",
+  "cambio": 33.81,
+  "mov_cara": 3.32
+ },
+ {
+  "t": 69.0,
+  "archivo": "f_000024.jpg",
+  "cambio": 38.35,
+  "mov_cara": 4.12
+ },
+ {
+  "t": 72.0,
+  "archivo": "f_000025.jpg",
+  "cambio": 22.09,
+  "mov_cara": 3.09
+ },
+ {
+  "t": 75.0,
+  "archivo": "f_000026.jpg",
+  "cambio": 29.55,
+  "mov_cara": 4.89
+ },
+ {
+  "t": 78.0,
+  "archivo": "f_000027.jpg",
+  "cambio": 29.43,
+  "mov_cara": 3.61
+ },
+ {
+  "t": 81.0,
+  "archivo": "f_000028.jpg",
+  "cambio": 23.09,
+  "mov_cara": 3.59
+ },
+ {
+  "t": 84.0,
+  "archivo": "f_000029.jpg",
+  "cambio": 25.98,
+  "mov_cara": 3.65
+ },
+ {
+  "t": 87.0,
+  "archivo": "f_000030.jpg",
+  "cambio": 43.28,
+  "mov_cara": 2.85
+ },
+ {
+  "t": 90.0,
+  "archivo": "f_000031.jpg",
+  "cambio": 44.87,
+  "mov_cara": 8.13
+ },
+ {
+  "t": 93.0,
+  "archivo": "f_000032.jpg",
+  "cambio": 55.06,
+  "mov_cara": 4.01
+ },
+ {
+  "t": 96.0,
+  "archivo": "f_000033.jpg",
+  "cambio": 54.15,
+  "mov_cara": 3.32
+ },
+ {
+  "t": 99.0,
+  "archivo": "f_000034.jpg",
+  "cambio": 90.0,
+  "mov_cara": 11.76
+ },
+ {
+  "t": 102.0,
+  "archivo": "f_000035.jpg",
+  "cambio": 52.54,
+  "mov_cara": 8.08
+ },
+ {
+  "t": 105.0,
+  "archivo": "f_000036.jpg",
+  "cambio": 29.59,
+  "mov_cara": 11.11
+ },
+ {
+  "t": 108.0,
+  "archivo": "f_000037.jpg",
+  "cambio": 33.32,
+  "mov_cara": 8.91
+ },
+ {
+  "t": 111.0,
+  "archivo": "f_000038.jpg",
+  "cambio": 18.61,
+  "mov_cara": 3.8
+ },
+ {
+  "t": 114.0,
+  "archivo": "f_000039.jpg",
+  "cambio": 37.96,
+  "mov_cara": 4.22
+ },
+ {
+  "t": 117.0,
+  "archivo": "f_000040.jpg",
+  "cambio": 24.52,
+  "mov_cara": 3.31
+ },
+ {
+  "t": 120.0,
+  "archivo": "f_000041.jpg",
+  "cambio": 22.04,
+  "mov_cara": 2.64
+ },
+ {
+  "t": 123.0,
+  "archivo": "f_000042.jpg",
+  "cambio": 47.28,
+  "mov_cara": 2.03
+ },
+ {
+  "t": 126.0,
+  "archivo": "f_000043.jpg",
+  "cambio": 58.12,
+  "mov_cara": 2.29
+ },
+ {
+  "t": 129.0,
+  "archivo": "f_000044.jpg",
+  "cambio": 34.25,
+  "mov_cara": 3.24
+ },
+ {
+  "t": 132.0,
+  "archivo": "f_000045.jpg",
+  "cambio": 34.86,
+  "mov_cara": 3.72
+ },
+ {
+  "t": 135.0,
+  "archivo": "f_000046.jpg",
+  "cambio": 56.61,
+  "mov_cara": 5.2
+ },
+ {
+  "t": 138.0,
+  "archivo": "f_000047.jpg",
+  "cambio": 42.9,
+  "mov_cara": 2.33
+ },
+ {
+  "t": 141.0,
+  "archivo": "f_000048.jpg",
+  "cambio": 37.98,
+  "mov_cara": 2.05
+ },
+ {
+  "t": 144.0,
+  "archivo": "f_000049.jpg",
+  "cambio": 36.08,
+  "mov_cara": 1.71
+ },
+ {
+  "t": 147.0,
+  "archivo": "f_000050.jpg",
+  "cambio": 37.63,
+  "mov_cara": 1.56
+ },
+ {
+  "t": 150.0,
+  "archivo": "f_000051.jpg",
+  "cambio": 48.65,
+  "mov_cara": 1.92
+ },
+ {
+  "t": 153.0,
+  "archivo": "f_000052.jpg",
+  "cambio": 41.86,
+  "mov_cara": 2.58
+ },
+ {
+  "t": 156.0,
+  "archivo": "f_000053.jpg",
+  "cambio": 32.08,
+  "mov_cara": 5.75
+ },
+ {
+  "t": 159.0,
+  "archivo": "f_000054.jpg",
+  "cambio": 79.95,
+  "mov_cara": 4.92
+ },
+ {
+  "t": 162.0,
+  "archivo": "f_000055.jpg",
+  "cambio": 13.05,
+  "mov_cara": 3.22
+ },
+ {
+  "t": 165.0,
+  "archivo": "f_000056.jpg",
+  "cambio": 38.48,
+  "mov_cara": 2.29
+ },
+ {
+  "t": 168.0,
+  "archivo": "f_000057.jpg",
+  "cambio": 59.59,
+  "mov_cara": 1.72
+ },
+ {
+  "t": 171.0,
+  "archivo": "f_000058.jpg",
+  "cambio": 51.66,
+  "mov_cara": 2.72
+ },
+ {
+  "t": 174.0,
+  "archivo": "f_000059.jpg",
+  "cambio": 42.68,
+  "mov_cara": 6.8
+ },
+ {
+  "t": 177.0,
+  "archivo": "f_000060.jpg",
+  "cambio": 61.61,
+  "mov_cara": 8.41
+ },
+ {
+  "t": 180.0,
+  "archivo": "f_000061.jpg",
+  "cambio": 41.53,
+  "mov_cara": 3.37
+ },
+ {
+  "t": 183.0,
+  "archivo": "f_000062.jpg",
+  "cambio": 36.89,
+  "mov_cara": 3.39
+ },
+ {
+  "t": 186.0,
+  "archivo": "f_000063.jpg",
+  "cambio": 29.88,
+  "mov_cara": 1.54
+ },
+ {
+  "t": 189.0,
+  "archivo": "f_000064.jpg",
+  "cambio": 28.34,
+  "mov_cara": 1.52
+ },
+ {
+  "t": 192.0,
+  "archivo": "f_000065.jpg",
+  "cambio": 20.61,
+  "mov_cara": 1.78
+ },
+ {
+  "t": 195.0,
+  "archivo": "f_000066.jpg",
+  "cambio": 17.09,
+  "mov_cara": 12.75
+ },
+ {
+  "t": 198.0,
+  "archivo": "f_000067.jpg",
+  "cambio": 7.2,
+  "mov_cara": 12.61
+ },
+ {
+  "t": 201.0,
+  "archivo": "f_000068.jpg",
+  "cambio": 9.87,
+  "mov_cara": 1.41
+ },
+ {
+  "t": 204.0,
+  "archivo": "f_000069.jpg",
+  "cambio": 1.24,
+  "mov_cara": 0.96
+ },
+ {
+  "t": 207.0,
+  "archivo": "f_000070.jpg",
+  "cambio": 29.9,
+  "mov_cara": 3.11
+ },
+ {
+  "t": 210.0,
+  "archivo": "f_000071.jpg",
+  "cambio": 26.84,
+  "mov_cara": 2.85
+ },
+ {
+  "t": 213.0,
+  "archivo": "f_000072.jpg",
+  "cambio": 36.82,
+  "mov_cara": 2.73
+ },
+ {
+  "t": 216.0,
+  "archivo": "f_000073.jpg",
+  "cambio": 24.76,
+  "mov_cara": 1.39
+ },
+ {
+  "t": 219.0,
+  "archivo": "f_000074.jpg",
+  "cambio": 26.48,
+  "mov_cara": 1.86
+ },
+ {
+  "t": 222.0,
+  "archivo": "f_000075.jpg",
+  "cambio": 46.08,
+  "mov_cara": 2.14
+ },
+ {
+  "t": 225.0,
+  "archivo": "f_000076.jpg",
+  "cambio": 38.38,
+  "mov_cara": 3.35
+ },
+ {
+  "t": 228.0,
+  "archivo": "f_000077.jpg",
+  "cambio": 44.04,
+  "mov_cara": 3.76
+ },
+ {
+  "t": 231.0,
+  "archivo": "f_000078.jpg",
+  "cambio": 39.22,
+  "mov_cara": 2.67
+ },
+ {
+  "t": 234.0,
+  "archivo": "f_000079.jpg",
+  "cambio": 48.01,
+  "mov_cara": 2.21
+ },
+ {
+  "t": 237.0,
+  "archivo": "f_000080.jpg",
+  "cambio": 40.17,
+  "mov_cara": 3.63
+ },
+ {
+  "t": 240.0,
+  "archivo": "f_000081.jpg",
+  "cambio": 41.01,
+  "mov_cara": 4.91
+ },
+ {
+  "t": 243.0,
+  "archivo": "f_000082.jpg",
+  "cambio": 60.28,
+  "mov_cara": 3.27
+ },
+ {
+  "t": 246.0,
+  "archivo": "f_000083.jpg",
+  "cambio": 37.12,
+  "mov_cara": 2.69
+ },
+ {
+  "t": 249.0,
+  "archivo": "f_000084.jpg",
+  "cambio": 8.12,
+  "mov_cara": 2.3
+ },
+ {
+  "t": 252.0,
+  "archivo": "f_000085.jpg",
+  "cambio": 55.9,
+  "mov_cara": 2.84
+ },
+ {
+  "t": 255.0,
+  "archivo": "f_000086.jpg",
+  "cambio": 53.31,
+  "mov_cara": 3.65
+ },
+ {
+  "t": 258.0,
+  "archivo": "f_000087.jpg",
+  "cambio": 33.3,
+  "mov_cara": 2.33
+ },
+ {
+  "t": 261.0,
+  "archivo": "f_000088.jpg",
+  "cambio": 18.68,
+  "mov_cara": 3.36
+ },
+ {
+  "t": 264.0,
+  "archivo": "f_000089.jpg",
+  "cambio": 15.14,
+  "mov_cara": 3.09
+ },
+ {
+  "t": 267.0,
+  "archivo": "f_000090.jpg",
+  "cambio": 11.46,
+  "mov_cara": 1.71
+ },
+ {
+  "t": 270.0,
+  "archivo": "f_000091.jpg",
+  "cambio": 39.82,
+  "mov_cara": 8.7
+ },
+ {
+  "t": 273.0,
+  "archivo": "f_000092.jpg",
+  "cambio": 39.89,
+  "mov_cara": 8.47
+ },
+ {
+  "t": 276.0,
+  "archivo": "f_000093.jpg",
+  "cambio": 42.74,
+  "mov_cara": 1.85
+ },
+ {
+  "t": 279.0,
+  "archivo": "f_000094.jpg",
+  "cambio": 63.86,
+  "mov_cara": 2.92
+ },
+ {
+  "t": 282.0,
+  "archivo": "f_000095.jpg",
+  "cambio": 45.49,
+  "mov_cara": 3.45
+ },
+ {
+  "t": 285.0,
+  "archivo": "f_000096.jpg",
+  "cambio": 38.6,
+  "mov_cara": 2.66
+ },
+ {
+  "t": 288.0,
+  "archivo": "f_000097.jpg",
+  "cambio": 34.66,
+  "mov_cara": 2.54
+ },
+ {
+  "t": 291.0,
+  "archivo": "f_000098.jpg",
+  "cambio": 48.72,
+  "mov_cara": 2.41
+ },
+ {
+  "t": 294.0,
+  "archivo": "f_000099.jpg",
+  "cambio": 47.01,
+  "mov_cara": 4.54
+ },
+ {
+  "t": 297.0,
+  "archivo": "f_000100.jpg",
+  "cambio": 38.7,
+  "mov_cara": 3.92
+ },
+ {
+  "t": 300.0,
+  "archivo": "f_000101.jpg",
+  "cambio": 37.51,
+  "mov_cara": 4.29
+ },
+ {
+  "t": 303.0,
+  "archivo": "f_000102.jpg",
+  "cambio": 56.03,
+  "mov_cara": 4.06
+ },
+ {
+  "t": 306.0,
+  "archivo": "f_000103.jpg",
+  "cambio": 34.65,
+  "mov_cara": 2.16
+ },
+ {
+  "t": 309.0,
+  "archivo": "f_000104.jpg",
+  "cambio": 27.11,
+  "mov_cara": 5.93
+ },
+ {
+  "t": 312.0,
+  "archivo": "f_000105.jpg",
+  "cambio": 22.14,
+  "mov_cara": 6.53
+ },
+ {
+  "t": 315.0,
+  "archivo": "f_000106.jpg",
+  "cambio": 84.66,
+  "mov_cara": 5.35
+ },
+ {
+  "t": 318.0,
+  "archivo": "f_000107.jpg",
+  "cambio": 23.29,
+  "mov_cara": 5.06
+ },
+ {
+  "t": 321.0,
+  "archivo": "f_000108.jpg",
+  "cambio": 32.48,
+  "mov_cara": 5.61
+ },
+ {
+  "t": 324.0,
+  "archivo": "f_000109.jpg",
+  "cambio": 24.15,
+  "mov_cara": 1.96
+ },
+ {
+  "t": 327.0,
+  "archivo": "f_000110.jpg",
+  "cambio": 47.77,
+  "mov_cara": 3.54
+ },
+ {
+  "t": 330.0,
+  "archivo": "f_000111.jpg",
+  "cambio": 70.82,
+  "mov_cara": 4.17
+ },
+ {
+  "t": 333.0,
+  "archivo": "f_000112.jpg",
+  "cambio": 28.83,
+  "mov_cara": 1.53
+ },
+ {
+  "t": 336.0,
+  "archivo": "f_000113.jpg",
+  "cambio": 40.33,
+  "mov_cara": 2.53
+ },
+ {
+  "t": 339.0,
+  "archivo": "f_000114.jpg",
+  "cambio": 40.82,
+  "mov_cara": 2.27
+ },
+ {
+  "t": 342.0,
+  "archivo": "f_000115.jpg",
+  "cambio": 36.13,
+  "mov_cara": 2.4
+ },
+ {
+  "t": 345.0,
+  "archivo": "f_000116.jpg",
+  "cambio": 67.99,
+  "mov_cara": 5.6
+ },
+ {
+  "t": 348.0,
+  "archivo": "f_000117.jpg",
+  "cambio": 39.06,
+  "mov_cara": 4.69
+ },
+ {
+  "t": 351.0,
+  "archivo": "f_000118.jpg",
+  "cambio": 102.41,
+  "mov_cara": 6.07
+ },
+ {
+  "t": 354.0,
+  "archivo": "f_000119.jpg",
+  "cambio": 116.23,
+  "mov_cara": 8.22
+ },
+ {
+  "t": 357.0,
+  "archivo": "f_000120.jpg",
+  "cambio": 0.88,
+  "mov_cara": 2.18
+ },
+ {
+  "t": 360.0,
+  "archivo": "f_000121.jpg",
+  "cambio": 2.76,
+  "mov_cara": 3.04
+ },
+ {
+  "t": 363.0,
+  "archivo": "f_000122.jpg",
+  "cambio": 24.25,
+  "mov_cara": 4.28
+ },
+ {
+  "t": 366.0,
+  "archivo": "f_000123.jpg",
+  "cambio": 23.84,
+  "mov_cara": 4.27
+ },
+ {
+  "t": 369.0,
+  "archivo": "f_000124.jpg",
+  "cambio": 37.68,
+  "mov_cara": 7.24
+ },
+ {
+  "t": 372.0,
+  "archivo": "f_000125.jpg",
+  "cambio": 59.29,
+  "mov_cara": 5.99
+ },
+ {
+  "t": 375.0,
+  "archivo": "f_000126.jpg",
+  "cambio": 74.64,
+  "mov_cara": 3.26
+ },
+ {
+  "t": 378.0,
+  "archivo": "f_000127.jpg",
+  "cambio": 110.29,
+  "mov_cara": 9.49
+ },
+ {
+  "t": 381.0,
+  "archivo": "f_000128.jpg",
+  "cambio": 25.7,
+  "mov_cara": 3.0
+ },
+ {
+  "t": 384.0,
+  "archivo": "f_000129.jpg",
+  "cambio": 23.05,
+  "mov_cara": 4.66
+ },
+ {
+  "t": 387.0,
+  "archivo": "f_000130.jpg",
+  "cambio": 67.02,
+  "mov_cara": 5.48
+ },
+ {
+  "t": 390.0,
+  "archivo": "f_000131.jpg",
+  "cambio": 33.14,
+  "mov_cara": 4.97
+ },
+ {
+  "t": 393.0,
+  "archivo": "f_000132.jpg",
+  "cambio": 38.77,
+  "mov_cara": 3.73
+ },
+ {
+  "t": 396.0,
+  "archivo": "f_000133.jpg",
+  "cambio": 43.53,
+  "mov_cara": 4.76
+ },
+ {
+  "t": 399.0,
+  "archivo": "f_000134.jpg",
+  "cambio": 46.82,
+  "mov_cara": 3.17
+ },
+ {
+  "t": 402.0,
+  "archivo": "f_000135.jpg",
+  "cambio": 41.98,
+  "mov_cara": 2.39
+ },
+ {
+  "t": 405.0,
+  "archivo": "f_000136.jpg",
+  "cambio": 27.05,
+  "mov_cara": 3.64
+ },
+ {
+  "t": 408.0,
+  "archivo": "f_000137.jpg",
+  "cambio": 43.53,
+  "mov_cara": 4.48
+ },
+ {
+  "t": 411.0,
+  "archivo": "f_000138.jpg",
+  "cambio": 35.25,
+  "mov_cara": 2.53
+ },
+ {
+  "t": 414.0,
+  "archivo": "f_000139.jpg",
+  "cambio": 27.65,
+  "mov_cara": 2.57
+ },
+ {
+  "t": 417.0,
+  "archivo": "f_000140.jpg",
+  "cambio": 36.21,
+  "mov_cara": 4.34
+ },
+ {
+  "t": 420.0,
+  "archivo": "f_000141.jpg",
+  "cambio": 31.94,
+  "mov_cara": 2.35
+ },
+ {
+  "t": 423.0,
+  "archivo": "f_000142.jpg",
+  "cambio": 41.27,
+  "mov_cara": 5.4
+ },
+ {
+  "t": 426.0,
+  "archivo": "f_000143.jpg",
+  "cambio": 32.44,
+  "mov_cara": 3.23
+ },
+ {
+  "t": 429.0,
+  "archivo": "f_000144.jpg",
+  "cambio": 86.7,
+  "mov_cara": 5.22
+ },
+ {
+  "t": 432.0,
+  "archivo": "f_000145.jpg",
+  "cambio": 35.47,
+  "mov_cara": 2.2
+ },
+ {
+  "t": 435.0,
+  "archivo": "f_000146.jpg",
+  "cambio": 46.68,
+  "mov_cara": 2.24
+ },
+ {
+  "t": 438.0,
+  "archivo": "f_000147.jpg",
+  "cambio": 26.07,
+  "mov_cara": 2.88
+ },
+ {
+  "t": 441.0,
+  "archivo": "f_000148.jpg",
+  "cambio": 1.1,
+  "mov_cara": 5.45
+ },
+ {
+  "t": 444.0,
+  "archivo": "f_000149.jpg",
+  "cambio": 30.28,
+  "mov_cara": 3.93
+ },
+ {
+  "t": 447.0,
+  "archivo": "f_000150.jpg",
+  "cambio": 70.97,
+  "mov_cara": 4.28
+ },
+ {
+  "t": 450.0,
+  "archivo": "f_000151.jpg",
+  "cambio": 30.0,
+  "mov_cara": 3.23
+ },
+ {
+  "t": 453.0,
+  "archivo": "f_000152.jpg",
+  "cambio": 42.48,
+  "mov_cara": 1.68
+ },
+ {
+  "t": 456.0,
+  "archivo": "f_000153.jpg",
+  "cambio": 40.7,
+  "mov_cara": 3.03
+ },
+ {
+  "t": 459.0,
+  "archivo": "f_000154.jpg",
+  "cambio": 61.16,
+  "mov_cara": 4.05
+ },
+ {
+  "t": 462.0,
+  "archivo": "f_000155.jpg",
+  "cambio": 52.33,
+  "mov_cara": 5.33
+ },
+ {
+  "t": 465.0,
+  "archivo": "f_000156.jpg",
+  "cambio": 88.98,
+  "mov_cara": 4.89
+ },
+ {
+  "t": 468.0,
+  "archivo": "f_000157.jpg",
+  "cambio": 20.07,
+  "mov_cara": 5.36
+ },
+ {
+  "t": 471.0,
+  "archivo": "f_000158.jpg",
+  "cambio": 52.57,
+  "mov_cara": 6.76
+ },
+ {
+  "t": 474.0,
+  "archivo": "f_000159.jpg",
+  "cambio": 56.49,
+  "mov_cara": 5.97
+ },
+ {
+  "t": 477.0,
+  "archivo": "f_000160.jpg",
+  "cambio": 49.53,
+  "mov_cara": 3.77
+ },
+ {
+  "t": 480.0,
+  "archivo": "f_000161.jpg",
+  "cambio": 52.05,
+  "mov_cara": 1.89
+ },
+ {
+  "t": 483.0,
+  "archivo": "f_000162.jpg",
+  "cambio": 56.38,
+  "mov_cara": 4.18
+ },
+ {
+  "t": 486.0,
+  "archivo": "f_000163.jpg",
+  "cambio": 77.31,
+  "mov_cara": 8.82
+ },
+ {
+  "t": 489.0,
+  "archivo": "f_000164.jpg",
+  "cambio": 4.78,
+  "mov_cara": 6.6
+ },
+ {
+  "t": 492.0,
+  "archivo": "f_000165.jpg",
+  "cambio": 28.35,
+  "mov_cara": 4.22
+ },
+ {
+  "t": 495.0,
+  "archivo": "f_000166.jpg",
+  "cambio": 50.88,
+  "mov_cara": 2.6
+ },
+ {
+  "t": 498.0,
+  "archivo": "f_000167.jpg",
+  "cambio": 99.27,
+  "mov_cara": 6.16
+ },
+ {
+  "t": 501.0,
+  "archivo": "f_000168.jpg",
+  "cambio": 87.77,
+  "mov_cara": 5.36
+ },
+ {
+  "t": 504.0,
+  "archivo": "f_000169.jpg",
+  "cambio": 51.3,
+  "mov_cara": 2.65
+ },
+ {
+  "t": 507.0,
+  "archivo": "f_000170.jpg",
+  "cambio": 30.75,
+  "mov_cara": 4.6
+ },
+ {
+  "t": 510.0,
+  "archivo": "f_000171.jpg",
+  "cambio": 30.0,
+  "mov_cara": 6.82
+ },
+ {
+  "t": 513.0,
+  "archivo": "f_000172.jpg",
+  "cambio": 51.07,
+  "mov_cara": 5.83
+ },
+ {
+  "t": 516.0,
+  "archivo": "f_000173.jpg",
+  "cambio": 40.5,
+  "mov_cara": 4.18
+ },
+ {
+  "t": 519.0,
+  "archivo": "f_000174.jpg",
+  "cambio": 44.07,
+  "mov_cara": 4.11
+ },
+ {
+  "t": 522.0,
+  "archivo": "f_000175.jpg",
+  "cambio": 75.53,
+  "mov_cara": 3.35
+ },
+ {
+  "t": 525.0,
+  "archivo": "f_000176.jpg",
+  "cambio": 59.57,
+  "mov_cara": 3.75
+ },
+ {
+  "t": 528.0,
+  "archivo": "f_000177.jpg",
+  "cambio": 39.94,
+  "mov_cara": 3.81
+ },
+ {
+  "t": 531.0,
+  "archivo": "f_000178.jpg",
+  "cambio": 49.26,
+  "mov_cara": 4.43
+ },
+ {
+  "t": 534.0,
+  "archivo": "f_000179.jpg",
+  "cambio": 46.58,
+  "mov_cara": 2.9
+ },
+ {
+  "t": 537.0,
+  "archivo": "f_000180.jpg",
+  "cambio": 42.68,
+  "mov_cara": 3.18
+ },
+ {
+  "t": 540.0,
+  "archivo": "f_000181.jpg",
+  "cambio": 45.28,
+  "mov_cara": 4.9
+ },
+ {
+  "t": 543.0,
+  "archivo": "f_000182.jpg",
+  "cambio": 62.76,
+  "mov_cara": 5.45
+ },
+ {
+  "t": 546.0,
+  "archivo": "f_000183.jpg",
+  "cambio": 95.25,
+  "mov_cara": 6.39
+ },
+ {
+  "t": 549.0,
+  "archivo": "f_000184.jpg",
+  "cambio": 32.89,
+  "mov_cara": 8.21
+ },
+ {
+  "t": 552.0,
+  "archivo": "f_000185.jpg",
+  "cambio": 38.28,
+  "mov_cara": 6.1
+ },
+ {
+  "t": 555.0,
+  "archivo": "f_000186.jpg",
+  "cambio": 37.28,
+  "mov_cara": 2.12
+ },
+ {
+  "t": 558.0,
+  "archivo": "f_000187.jpg",
+  "cambio": 23.03,
+  "mov_cara": 4.15
+ },
+ {
+  "t": 561.0,
+  "archivo": "f_000188.jpg",
+  "cambio": 21.7,
+  "mov_cara": 6.88
+ },
+ {
+  "t": 564.0,
+  "archivo": "f_000189.jpg",
+  "cambio": 0.75,
+  "mov_cara": 3.98
+ },
+ {
+  "t": 567.0,
+  "archivo": "f_000190.jpg",
+  "cambio": 18.62,
+  "mov_cara": 2.5
+ },
+ {
+  "t": 570.0,
+  "archivo": "f_000191.jpg",
+  "cambio": 26.06,
+  "mov_cara": 1.87
+ },
+ {
+  "t": 573.0,
+  "archivo": "f_000192.jpg",
+  "cambio": 27.96,
+  "mov_cara": 3.76
+ },
+ {
+  "t": 576.0,
+  "archivo": "f_000193.jpg",
+  "cambio": 72.0,
+  "mov_cara": 5.03
+ },
+ {
+  "t": 579.0,
+  "archivo": "f_000194.jpg",
+  "cambio": 29.27,
+  "mov_cara": 3.2
+ },
+ {
+  "t": 582.0,
+  "archivo": "f_000195.jpg",
+  "cambio": 31.33,
+  "mov_cara": 1.58
+ },
+ {
+  "t": 585.0,
+  "archivo": "f_000196.jpg",
+  "cambio": 29.57,
+  "mov_cara": 4.08
+ },
+ {
+  "t": 588.0,
+  "archivo": "f_000197.jpg",
+  "cambio": 56.99,
+  "mov_cara": 2.94
+ },
+ {
+  "t": 591.0,
+  "archivo": "f_000198.jpg",
+  "cambio": 19.96,
+  "mov_cara": 1.06
+ },
+ {
+  "t": 594.0,
+  "archivo": "f_000199.jpg",
+  "cambio": 66.37,
+  "mov_cara": 5.75
+ },
+ {
+  "t": 597.0,
+  "archivo": "f_000200.jpg",
+  "cambio": 55.52,
+  "mov_cara": 5.84
+ },
+ {
+  "t": 600.0,
+  "archivo": "f_000201.jpg",
+  "cambio": 41.21,
+  "mov_cara": 2.99
+ },
+ {
+  "t": 603.0,
+  "archivo": "f_000202.jpg",
+  "cambio": 40.8,
+  "mov_cara": 4.0
+ },
+ {
+  "t": 606.0,
+  "archivo": "f_000203.jpg",
+  "cambio": 19.94,
+  "mov_cara": 3.39
+ },
+ {
+  "t": 609.0,
+  "archivo": "f_000204.jpg",
+  "cambio": 49.69,
+  "mov_cara": 2.04
+ },
+ {
+  "t": 612.0,
+  "archivo": "f_000205.jpg",
+  "cambio": 2.68,
+  "mov_cara": 3.58
+ },
+ {
+  "t": 615.0,
+  "archivo": "f_000206.jpg",
+  "cambio": 39.57,
+  "mov_cara": 4.62
+ },
+ {
+  "t": 618.0,
+  "archivo": "f_000207.jpg",
+  "cambio": 49.32,
+  "mov_cara": 2.26
+ },
+ {
+  "t": 621.0,
+  "archivo": "f_000208.jpg",
+  "cambio": 6.16,
+  "mov_cara": 1.75
+ },
+ {
+  "t": 624.0,
+  "archivo": "f_000209.jpg",
+  "cambio": 53.4,
+  "mov_cara": 4.15
+ },
+ {
+  "t": 627.0,
+  "archivo": "f_000210.jpg",
+  "cambio": 32.8,
+  "mov_cara": 2.89
+ },
+ {
+  "t": 630.0,
+  "archivo": "f_000211.jpg",
+  "cambio": 36.24,
+  "mov_cara": 3.91
+ },
+ {
+  "t": 633.0,
+  "archivo": "f_000212.jpg",
+  "cambio": 29.12,
+  "mov_cara": 2.61
+ },
+ {
+  "t": 636.0,
+  "archivo": "f_000213.jpg",
+  "cambio": 49.62,
+  "mov_cara": 4.45
+ },
+ {
+  "t": 639.0,
+  "archivo": "f_000214.jpg",
+  "cambio": 33.42,
+  "mov_cara": 1.85
+ },
+ {
+  "t": 642.0,
+  "archivo": "f_000215.jpg",
+  "cambio": 42.55,
+  "mov_cara": 2.65
+ },
+ {
+  "t": 645.0,
+  "archivo": "f_000216.jpg",
+  "cambio": 59.75,
+  "mov_cara": 2.25
+ },
+ {
+  "t": 648.0,
+  "archivo": "f_000217.jpg",
+  "cambio": 7.03,
+  "mov_cara": 2.22
+ },
+ {
+  "t": 651.0,
+  "archivo": "f_000218.jpg",
+  "cambio": 50.07,
+  "mov_cara": 3.08
+ },
+ {
+  "t": 654.0,
+  "archivo": "f_000219.jpg",
+  "cambio": 43.79,
+  "mov_cara": 2.37
+ },
+ {
+  "t": 657.0,
+  "archivo": "f_000220.jpg",
+  "cambio": 37.35,
+  "mov_cara": 3.64
+ },
+ {
+  "t": 660.0,
+  "archivo": "f_000221.jpg",
+  "cambio": 7.19,
+  "mov_cara": 5.41
+ },
+ {
+  "t": 663.0,
+  "archivo": "f_000222.jpg",
+  "cambio": 28.72,
+  "mov_cara": 4.95
+ },
+ {
+  "t": 666.0,
+  "archivo": "f_000223.jpg",
+  "cambio": 40.21,
+  "mov_cara": 2.44
+ },
+ {
+  "t": 669.0,
+  "archivo": "f_000224.jpg",
+  "cambio": 18.59,
+  "mov_cara": 3.57
+ },
+ {
+  "t": 672.0,
+  "archivo": "f_000225.jpg",
+  "cambio": 44.7,
+  "mov_cara": 3.81
+ },
+ {
+  "t": 675.0,
+  "archivo": "f_000226.jpg",
+  "cambio": 34.2,
+  "mov_cara": 3.05
+ },
+ {
+  "t": 678.0,
+  "archivo": "f_000227.jpg",
+  "cambio": 62.52,
+  "mov_cara": 3.81
+ },
+ {
+  "t": 681.0,
+  "archivo": "f_000228.jpg",
+  "cambio": 34.47,
+  "mov_cara": 2.4
+ },
+ {
+  "t": 684.0,
+  "archivo": "f_000229.jpg",
+  "cambio": 39.17,
+  "mov_cara": 3.19
+ },
+ {
+  "t": 687.0,
+  "archivo": "f_000230.jpg",
+  "cambio": 27.47,
+  "mov_cara": 3.28
+ },
+ {
+  "t": 690.0,
+  "archivo": "f_000231.jpg",
+  "cambio": 62.35,
+  "mov_cara": 8.37
+ },
+ {
+  "t": 693.0,
+  "archivo": "f_000232.jpg",
+  "cambio": 36.78,
+  "mov_cara": 4.03
+ },
+ {
+  "t": 696.0,
+  "archivo": "f_000233.jpg",
+  "cambio": 40.74,
+  "mov_cara": 4.57
+ },
+ {
+  "t": 699.0,
+  "archivo": "f_000234.jpg",
+  "cambio": 26.41,
+  "mov_cara": 1.82
+ },
+ {
+  "t": 702.0,
+  "archivo": "f_000235.jpg",
+  "cambio": 35.22,
+  "mov_cara": 3.61
+ },
+ {
+  "t": 705.0,
+  "archivo": "f_000236.jpg",
+  "cambio": 54.28,
+  "mov_cara": 4.22
+ },
+ {
+  "t": 708.0,
+  "archivo": "f_000237.jpg",
+  "cambio": 37.16,
+  "mov_cara": 2.12
+ },
+ {
+  "t": 711.0,
+  "archivo": "f_000238.jpg",
+  "cambio": 39.58,
+  "mov_cara": 3.42
+ },
+ {
+  "t": 714.0,
+  "archivo": "f_000239.jpg",
+  "cambio": 44.33,
+  "mov_cara": 2.99
+ },
+ {
+  "t": 717.0,
+  "archivo": "f_000240.jpg",
+  "cambio": 18.6,
+  "mov_cara": 1.38
+ },
+ {
+  "t": 720.0,
+  "archivo": "f_000241.jpg",
+  "cambio": 54.66,
+  "mov_cara": 1.73
+ },
+ {
+  "t": 723.0,
+  "archivo": "f_000242.jpg",
+  "cambio": 52.93,
+  "mov_cara": 7.91
+ },
+ {
+  "t": 726.0,
+  "archivo": "f_000243.jpg",
+  "cambio": 54.79,
+  "mov_cara": 10.49
+ },
+ {
+  "t": 729.0,
+  "archivo": "f_000244.jpg",
+  "cambio": 59.19,
+  "mov_cara": 5.43
+ },
+ {
+  "t": 732.0,
+  "archivo": "f_000245.jpg",
+  "cambio": 96.84,
+  "mov_cara": 4.5
+ },
+ {
+  "t": 735.0,
+  "archivo": "f_000246.jpg",
+  "cambio": 22.04,
+  "mov_cara": 1.47
+ },
+ {
+  "t": 738.0,
+  "archivo": "f_000247.jpg",
+  "cambio": 22.22,
+  "mov_cara": 4.98
+ },
+ {
+  "t": 741.0,
+  "archivo": "f_000248.jpg",
+  "cambio": 19.01,
+  "mov_cara": 2.36
+ },
+ {
+  "t": 744.0,
+  "archivo": "f_000249.jpg",
+  "cambio": 18.26,
+  "mov_cara": 3.53
+ },
+ {
+  "t": 747.0,
+  "archivo": "f_000250.jpg",
+  "cambio": 28.93,
+  "mov_cara": 2.1
+ },
+ {
+  "t": 750.0,
+  "archivo": "f_000251.jpg",
+  "cambio": 28.72,
+  "mov_cara": 1.79
+ },
+ {
+  "t": 753.0,
+  "archivo": "f_000252.jpg",
+  "cambio": 29.01,
+  "mov_cara": 2.92
+ },
+ {
+  "t": 756.0,
+  "archivo": "f_000253.jpg",
+  "cambio": 22.4,
+  "mov_cara": 2.82
+ },
+ {
+  "t": 759.0,
+  "archivo": "f_000254.jpg",
+  "cambio": 2.95,
+  "mov_cara": 3.71
+ },
+ {
+  "t": 762.0,
+  "archivo": "f_000255.jpg",
+  "cambio": 26.99,
+  "mov_cara": 1.61
+ },
+ {
+  "t": 765.0,
+  "archivo": "f_000256.jpg",
+  "cambio": 29.72,
+  "mov_cara": 3.09
+ },
+ {
+  "t": 768.0,
+  "archivo": "f_000257.jpg",
+  "cambio": 47.09,
+  "mov_cara": 5.36
+ },
+ {
+  "t": 771.0,
+  "archivo": "f_000258.jpg",
+  "cambio": 45.91,
+  "mov_cara": 6.03
+ },
+ {
+  "t": 774.0,
+  "archivo": "f_000259.jpg",
+  "cambio": 4.24,
+  "mov_cara": 1.92
+ },
+ {
+  "t": 777.0,
+  "archivo": "f_000260.jpg",
+  "cambio": 30.51,
+  "mov_cara": 3.85
+ },
+ {
+  "t": 780.0,
+  "archivo": "f_000261.jpg",
+  "cambio": 46.53,
+  "mov_cara": 3.43
+ },
+ {
+  "t": 783.0,
+  "archivo": "f_000262.jpg",
+  "cambio": 40.33,
+  "mov_cara": 6.78
+ },
+ {
+  "t": 786.0,
+  "archivo": "f_000263.jpg",
+  "cambio": 27.69,
+  "mov_cara": 6.84
+ },
+ {
+  "t": 789.0,
+  "archivo": "f_000264.jpg",
+  "cambio": 15.15,
+  "mov_cara": 6.69
+ },
+ {
+  "t": 792.0,
+  "archivo": "f_000265.jpg",
+  "cambio": 20.18,
+  "mov_cara": 3.33
+ },
+ {
+  "t": 795.0,
+  "archivo": "f_000266.jpg",
+  "cambio": 36.49,
+  "mov_cara": 6.1
+ },
+ {
+  "t": 798.0,
+  "archivo": "f_000267.jpg",
+  "cambio": 28.02,
+  "mov_cara": 4.37
+ },
+ {
+  "t": 801.0,
+  "archivo": "f_000268.jpg",
+  "cambio": 28.86,
+  "mov_cara": 2.0
+ },
+ {
+  "t": 804.0,
+  "archivo": "f_000269.jpg",
+  "cambio": 50.86,
+  "mov_cara": 2.99
+ },
+ {
+  "t": 807.0,
+  "archivo": "f_000270.jpg",
+  "cambio": 49.71,
+  "mov_cara": 3.66
+ },
+ {
+  "t": 810.0,
+  "archivo": "f_000271.jpg",
+  "cambio": 49.19,
+  "mov_cara": 2.73
+ },
+ {
+  "t": 813.0,
+  "archivo": "f_000272.jpg",
+  "cambio": 22.52,
+  "mov_cara": 3.97
+ },
+ {
+  "t": 816.0,
+  "archivo": "f_000273.jpg",
+  "cambio": 16.43,
+  "mov_cara": 3.36
+ },
+ {
+  "t": 819.0,
+  "archivo": "f_000274.jpg",
+  "cambio": 26.38,
+  "mov_cara": 5.27
+ },
+ {
+  "t": 822.0,
+  "archivo": "f_000275.jpg",
+  "cambio": 27.36,
+  "mov_cara": 5.39
+ },
+ {
+  "t": 825.0,
+  "archivo": "f_000276.jpg",
+  "cambio": 49.37,
+  "mov_cara": 6.05
+ },
+ {
+  "t": 828.0,
+  "archivo": "f_000277.jpg",
+  "cambio": 53.67,
+  "mov_cara": 3.71
+ },
+ {
+  "t": 831.0,
+  "archivo": "f_000278.jpg",
+  "cambio": 58.13,
+  "mov_cara": 4.15
+ },
+ {
+  "t": 834.0,
+  "archivo": "f_000279.jpg",
+  "cambio": 57.29,
+  "mov_cara": 4.78
+ },
+ {
+  "t": 837.0,
+  "archivo": "f_000280.jpg",
+  "cambio": 66.25,
+  "mov_cara": 2.87
+ },
+ {
+  "t": 840.0,
+  "archivo": "f_000281.jpg",
+  "cambio": 49.65,
+  "mov_cara": 1.92
+ },
+ {
+  "t": 843.0,
+  "archivo": "f_000282.jpg",
+  "cambio": 68.54,
+  "mov_cara": 3.22
+ },
+ {
+  "t": 846.0,
+  "archivo": "f_000283.jpg",
+  "cambio": 33.47,
+  "mov_cara": 3.32
+ },
+ {
+  "t": 849.0,
+  "archivo": "f_000284.jpg",
+  "cambio": 31.0,
+  "mov_cara": 2.15
+ },
+ {
+  "t": 852.0,
+  "archivo": "f_000285.jpg",
+  "cambio": 25.8,
+  "mov_cara": 2.35
+ },
+ {
+  "t": 855.0,
+  "archivo": "f_000286.jpg",
+  "cambio": 90.31,
+  "mov_cara": 3.54
+ },
+ {
+  "t": 858.0,
+  "archivo": "f_000287.jpg",
+  "cambio": 18.39,
+  "mov_cara": 1.62
+ },
+ {
+  "t": 861.0,
+  "archivo": "f_000288.jpg",
+  "cambio": 22.19,
+  "mov_cara": 2.72
+ },
+ {
+  "t": 864.0,
+  "archivo": "f_000289.jpg",
+  "cambio": 22.13,
+  "mov_cara": 2.7
+ },
+ {
+  "t": 867.0,
+  "archivo": "f_000290.jpg",
+  "cambio": 16.39,
+  "mov_cara": 2.43
+ },
+ {
+  "t": 870.0,
+  "archivo": "f_000291.jpg",
+  "cambio": 24.54,
+  "mov_cara": 4.58
+ },
+ {
+  "t": 873.0,
+  "archivo": "f_000292.jpg",
+  "cambio": 20.64,
+  "mov_cara": 3.49
+ },
+ {
+  "t": 876.0,
+  "archivo": "f_000293.jpg",
+  "cambio": 65.89,
+  "mov_cara": 5.96
+ },
+ {
+  "t": 879.0,
+  "archivo": "f_000294.jpg",
+  "cambio": 36.84,
+  "mov_cara": 4.29
+ },
+ {
+  "t": 882.0,
+  "archivo": "f_000295.jpg",
+  "cambio": 33.68,
+  "mov_cara": 3.5
+ },
+ {
+  "t": 885.0,
+  "archivo": "f_000296.jpg",
+  "cambio": 40.49,
+  "mov_cara": 5.31
+ },
+ {
+  "t": 888.0,
+  "archivo": "f_000297.jpg",
+  "cambio": 40.35,
+  "mov_cara": 1.49
+ },
+ {
+  "t": 891.0,
+  "archivo": "f_000298.jpg",
+  "cambio": 27.13,
+  "mov_cara": 3.96
+ },
+ {
+  "t": 894.0,
+  "archivo": "f_000299.jpg",
+  "cambio": 24.77,
+  "mov_cara": 3.82
+ },
+ {
+  "t": 897.0,
+  "archivo": "f_000300.jpg",
+  "cambio": 45.44,
+  "mov_cara": 2.84
+ },
+ {
+  "t": 900.0,
+  "archivo": "f_000301.jpg",
+  "cambio": 53.62,
+  "mov_cara": 7.48
+ },
+ {
+  "t": 903.0,
+  "archivo": "f_000302.jpg",
+  "cambio": 54.09,
+  "mov_cara": 4.05
+ },
+ {
+  "t": 906.0,
+  "archivo": "f_000303.jpg",
+  "cambio": 44.97,
+  "mov_cara": 5.92
+ },
+ {
+  "t": 909.0,
+  "archivo": "f_000304.jpg",
+  "cambio": 69.92,
+  "mov_cara": 3.92
+ },
+ {
+  "t": 912.0,
+  "archivo": "f_000305.jpg",
+  "cambio": 103.2,
+  "mov_cara": 6.74
+ },
+ {
+  "t": 915.0,
+  "archivo": "f_000306.jpg",
+  "cambio": 28.94,
+  "mov_cara": 3.37
+ },
+ {
+  "t": 918.0,
+  "archivo": "f_000307.jpg",
+  "cambio": 63.39,
+  "mov_cara": 4.38
+ },
+ {
+  "t": 921.0,
+  "archivo": "f_000308.jpg",
+  "cambio": 37.78,
+  "mov_cara": 4.82
+ },
+ {
+  "t": 924.0,
+  "archivo": "f_000309.jpg",
+  "cambio": 46.06,
+  "mov_cara": 5.33
+ },
+ {
+  "t": 927.0,
+  "archivo": "f_000310.jpg",
+  "cambio": 49.99,
+  "mov_cara": 3.12
+ },
+ {
+  "t": 930.0,
+  "archivo": "f_000311.jpg",
+  "cambio": 67.65,
+  "mov_cara": 3.52
+ },
+ {
+  "t": 933.0,
+  "archivo": "f_000312.jpg",
+  "cambio": 81.05,
+  "mov_cara": 3.48
+ },
+ {
+  "t": 936.0,
+  "archivo": "f_000313.jpg",
+  "cambio": 45.86,
+  "mov_cara": 1.81
+ },
+ {
+  "t": 939.0,
+  "archivo": "f_000314.jpg",
+  "cambio": 47.0,
+  "mov_cara": 2.46
+ },
+ {
+  "t": 942.0,
+  "archivo": "f_000315.jpg",
+  "cambio": 44.03,
+  "mov_cara": 9.33
+ },
+ {
+  "t": 945.0,
+  "archivo": "f_000316.jpg",
+  "cambio": 2.1,
+  "mov_cara": 7.63
+ },
+ {
+  "t": 948.0,
+  "archivo": "f_000317.jpg",
+  "cambio": 48.98,
+  "mov_cara": 6.67
+ },
+ {
+  "t": 951.0,
+  "archivo": "f_000318.jpg",
+  "cambio": 47.67,
+  "mov_cara": 1.84
+ },
+ {
+  "t": 954.0,
+  "archivo": "f_000319.jpg",
+  "cambio": 28.7,
+  "mov_cara": 1.86
+ },
+ {
+  "t": 957.0,
+  "archivo": "f_000320.jpg",
+  "cambio": 43.93,
+  "mov_cara": 1.32
+ },
+ {
+  "t": 960.0,
+  "archivo": "f_000321.jpg",
+  "cambio": 67.77,
+  "mov_cara": 2.51
+ },
+ {
+  "t": 963.0,
+  "archivo": "f_000322.jpg",
+  "cambio": 47.11,
+  "mov_cara": 6.25
+ },
+ {
+  "t": 966.0,
+  "archivo": "f_000323.jpg",
+  "cambio": 28.22,
+  "mov_cara": 3.99
+ },
+ {
+  "t": 969.0,
+  "archivo": "f_000324.jpg",
+  "cambio": 24.17,
+  "mov_cara": 3.15
+ },
+ {
+  "t": 972.0,
+  "archivo": "f_000325.jpg",
+  "cambio": 60.41,
+  "mov_cara": 5.31
+ },
+ {
+  "t": 975.0,
+  "archivo": "f_000326.jpg",
+  "cambio": 28.68,
+  "mov_cara": 9.36
+ },
+ {
+  "t": 978.0,
+  "archivo": "f_000327.jpg",
+  "cambio": 61.03,
+  "mov_cara": 10.19
+ },
+ {
+  "t": 981.0,
+  "archivo": "f_000328.jpg",
+  "cambio": 45.8,
+  "mov_cara": 4.12
+ },
+ {
+  "t": 984.0,
+  "archivo": "f_000329.jpg",
+  "cambio": 81.68,
+  "mov_cara": 5.0
+ },
+ {
+  "t": 987.0,
+  "archivo": "f_000330.jpg",
+  "cambio": 29.16,
+  "mov_cara": 3.03
+ },
+ {
+  "t": 990.0,
+  "archivo": "f_000331.jpg",
+  "cambio": 42.81,
+  "mov_cara": 4.64
+ },
+ {
+  "t": 993.0,
+  "archivo": "f_000332.jpg",
+  "cambio": 45.03,
+  "mov_cara": 3.6
+ },
+ {
+  "t": 996.0,
+  "archivo": "f_000333.jpg",
+  "cambio": 47.58,
+  "mov_cara": 5.65
+ },
+ {
+  "t": 999.0,
+  "archivo": "f_000334.jpg",
+  "cambio": 26.27,
+  "mov_cara": 2.32
+ },
+ {
+  "t": 1002.0,
+  "archivo": "f_000335.jpg",
+  "cambio": 75.26,
+  "mov_cara": 5.07
+ },
+ {
+  "t": 1005.0,
+  "archivo": "f_000336.jpg",
+  "cambio": 19.92,
+  "mov_cara": 4.34
+ },
+ {
+  "t": 1008.0,
+  "archivo": "f_000337.jpg",
+  "cambio": 19.24,
+  "mov_cara": 4.43
+ },
+ {
+  "t": 1011.0,
+  "archivo": "f_000338.jpg",
+  "cambio": 6.71,
+  "mov_cara": 3.54
+ },
+ {
+  "t": 1014.0,
+  "archivo": "f_000339.jpg",
+  "cambio": 0.73,
+  "mov_cara": 2.44
+ },
+ {
+  "t": 1017.0,
+  "archivo": "f_000340.jpg",
+  "cambio": 45.26,
+  "mov_cara": 3.75
+ },
+ {
+  "t": 1020.0,
+  "archivo": "f_000341.jpg",
+  "cambio": 27.09,
+  "mov_cara": 3.02
+ },
+ {
+  "t": 1023.0,
+  "archivo": "f_000342.jpg",
+  "cambio": 23.23,
+  "mov_cara": 3.44
+ },
+ {
+  "t": 1026.0,
+  "archivo": "f_000343.jpg",
+  "cambio": 51.6,
+  "mov_cara": 4.47
+ },
+ {
+  "t": 1029.0,
+  "archivo": "f_000344.jpg",
+  "cambio": 40.3,
+  "mov_cara": 3.24
+ },
+ {
+  "t": 1032.0,
+  "archivo": "f_000345.jpg",
+  "cambio": 66.5,
+  "mov_cara": 3.79
+ },
+ {
+  "t": 1035.0,
+  "archivo": "f_000346.jpg",
+  "cambio": 51.49,
+  "mov_cara": 5.99
+ },
+ {
+  "t": 1038.0,
+  "archivo": "f_000347.jpg",
+  "cambio": 41.96,
+  "mov_cara": 3.55
+ },
+ {
+  "t": 1041.0,
+  "archivo": "f_000348.jpg",
+  "cambio": 30.73,
+  "mov_cara": 6.02
+ },
+ {
+  "t": 1044.0,
+  "archivo": "f_000349.jpg",
+  "cambio": 46.4,
+  "mov_cara": 18.83
+ },
+ {
+  "t": 1047.0,
+  "archivo": "f_000350.jpg",
+  "cambio": 7.32,
+  "mov_cara": 2.11
+ },
+ {
+  "t": 1050.0,
+  "archivo": "f_000351.jpg",
+  "cambio": 113.55,
+  "mov_cara": 17.2
+ },
+ {
+  "t": 1053.0,
+  "archivo": "f_000352.jpg",
+  "cambio": 31.59,
+  "mov_cara": 6.09
+ },
+ {
+  "t": 1056.0,
+  "archivo": "f_000353.jpg",
+  "cambio": 20.74,
+  "mov_cara": 5.16
+ },
+ {
+  "t": 1059.0,
+  "archivo": "f_000354.jpg",
+  "cambio": 21.1,
+  "mov_cara": 3.93
+ },
+ {
+  "t": 1062.0,
+  "archivo": "f_000355.jpg",
+  "cambio": 56.73,
+  "mov_cara": 5.27
+ },
+ {
+  "t": 1065.0,
+  "archivo": "f_000356.jpg",
+  "cambio": 29.43,
+  "mov_cara": 5.58
+ },
+ {
+  "t": 1068.0,
+  "archivo": "f_000357.jpg",
+  "cambio": 46.18,
+  "mov_cara": 2.6
+ },
+ {
+  "t": 1071.0,
+  "archivo": "f_000358.jpg",
+  "cambio": 93.12,
+  "mov_cara": 20.73
+ },
+ {
+  "t": 1074.0,
+  "archivo": "f_000359.jpg",
+  "cambio": 42.92,
+  "mov_cara": 3.34
+ },
+ {
+  "t": 1077.0,
+  "archivo": "f_000360.jpg",
+  "cambio": 29.09,
+  "mov_cara": 2.44
+ },
+ {
+  "t": 1080.0,
+  "archivo": "f_000361.jpg",
+  "cambio": 38.78,
+  "mov_cara": 4.54
+ },
+ {
+  "t": 1083.0,
+  "archivo": "f_000362.jpg",
+  "cambio": 85.54,
+  "mov_cara": 4.62
+ },
+ {
+  "t": 1086.0,
+  "archivo": "f_000363.jpg",
+  "cambio": 101.77,
+  "mov_cara": 3.99
+ },
+ {
+  "t": 1089.0,
+  "archivo": "f_000364.jpg",
+  "cambio": 82.47,
+  "mov_cara": 3.58
+ },
+ {
+  "t": 1092.0,
+  "archivo": "f_000365.jpg",
+  "cambio": 53.68,
+  "mov_cara": 3.42
+ },
+ {
+  "t": 1095.0,
+  "archivo": "f_000366.jpg",
+  "cambio": 69.66,
+  "mov_cara": 4.71
+ },
+ {
+  "t": 1098.0,
+  "archivo": "f_000367.jpg",
+  "cambio": 56.62,
+  "mov_cara": 3.42
+ },
+ {
+  "t": 1101.0,
+  "archivo": "f_000368.jpg",
+  "cambio": 38.43,
+  "mov_cara": 4.78
+ },
+ {
+  "t": 1104.0,
+  "archivo": "f_000369.jpg",
+  "cambio": 83.43,
+  "mov_cara": 7.74
+ },
+ {
+  "t": 1107.0,
+  "archivo": "f_000370.jpg",
+  "cambio": 63.28,
+  "mov_cara": 5.87
+ },
+ {
+  "t": 1110.0,
+  "archivo": "f_000371.jpg",
+  "cambio": 32.98,
+  "mov_cara": 1.59
+ },
+ {
+  "t": 1113.0,
+  "archivo": "f_000372.jpg",
+  "cambio": 32.07,
+  "mov_cara": 1.79
+ },
+ {
+  "t": 1116.0,
+  "archivo": "f_000373.jpg",
+  "cambio": 42.15,
+  "mov_cara": 3.96
+ },
+ {
+  "t": 1119.0,
+  "archivo": "f_000374.jpg",
+  "cambio": 40.04,
+  "mov_cara": 5.85
+ },
+ {
+  "t": 1122.0,
+  "archivo": "f_000375.jpg",
+  "cambio": 36.84,
+  "mov_cara": 3.97
+ },
+ {
+  "t": 1125.0,
+  "archivo": "f_000376.jpg",
+  "cambio": 31.37,
+  "mov_cara": 2.01
+ },
+ {
+  "t": 1128.0,
+  "archivo": "f_000377.jpg",
+  "cambio": 43.05,
+  "mov_cara": 4.54
+ },
+ {
+  "t": 1131.0,
+  "archivo": "f_000378.jpg",
+  "cambio": 58.94,
+  "mov_cara": 3.26
+ },
+ {
+  "t": 1134.0,
+  "archivo": "f_000379.jpg",
+  "cambio": 63.9,
+  "mov_cara": 4.0
+ },
+ {
+  "t": 1137.0,
+  "archivo": "f_000380.jpg",
+  "cambio": 52.84,
+  "mov_cara": 7.26
+ },
+ {
+  "t": 1140.0,
+  "archivo": "f_000381.jpg",
+  "cambio": 0.43,
+  "mov_cara": 5.12
+ },
+ {
+  "t": 1143.0,
+  "archivo": "f_000382.jpg",
+  "cambio": 45.26,
+  "mov_cara": 7.2
+ },
+ {
+  "t": 1146.0,
+  "archivo": "f_000383.jpg",
+  "cambio": 35.75,
+  "mov_cara": 2.42
+ },
+ {
+  "t": 1149.0,
+  "archivo": "f_000384.jpg",
+  "cambio": 80.04,
+  "mov_cara": 3.48
+ },
+ {
+  "t": 1152.0,
+  "archivo": "f_000385.jpg",
+  "cambio": 81.25,
+  "mov_cara": 5.62
+ },
+ {
+  "t": 1155.0,
+  "archivo": "f_000386.jpg",
+  "cambio": 64.16,
+  "mov_cara": 3.45
+ },
+ {
+  "t": 1158.0,
+  "archivo": "f_000387.jpg",
+  "cambio": 45.49,
+  "mov_cara": 1.78
+ },
+ {
+  "t": 1161.0,
+  "archivo": "f_000388.jpg",
+  "cambio": 67.19,
+  "mov_cara": 5.31
+ },
+ {
+  "t": 1164.0,
+  "archivo": "f_000389.jpg",
+  "cambio": 13.45,
+  "mov_cara": 2.07
+ },
+ {
+  "t": 1167.0,
+  "archivo": "f_000390.jpg",
+  "cambio": 23.71,
+  "mov_cara": 2.32
+ },
+ {
+  "t": 1170.0,
+  "archivo": "f_000391.jpg",
+  "cambio": 26.1,
+  "mov_cara": 3.54
+ },
+ {
+  "t": 1173.0,
+  "archivo": "f_000392.jpg",
+  "cambio": 18.72,
+  "mov_cara": 2.75
+ },
+ {
+  "t": 1176.0,
+  "archivo": "f_000393.jpg",
+  "cambio": 20.76,
+  "mov_cara": 4.1
+ },
+ {
+  "t": 1179.0,
+  "archivo": "f_000394.jpg",
+  "cambio": 21.68,
+  "mov_cara": 2.73
+ },
+ {
+  "t": 1182.0,
+  "archivo": "f_000395.jpg",
+  "cambio": 25.61,
+  "mov_cara": 3.04
+ },
+ {
+  "t": 1185.0,
+  "archivo": "f_000396.jpg",
+  "cambio": 20.75,
+  "mov_cara": 4.34
+ },
+ {
+  "t": 1188.0,
+  "archivo": "f_000397.jpg",
+  "cambio": 37.63,
+  "mov_cara": 2.66
+ },
+ {
+  "t": 1191.0,
+  "archivo": "f_000398.jpg",
+  "cambio": 38.85,
+  "mov_cara": 2.04
+ },
+ {
+  "t": 1194.0,
+  "archivo": "f_000399.jpg",
+  "cambio": 35.89,
+  "mov_cara": 2.24
+ },
+ {
+  "t": 1197.0,
+  "archivo": "f_000400.jpg",
+  "cambio": 30.04,
+  "mov_cara": 2.95
+ },
+ {
+  "t": 1200.0,
+  "archivo": "f_000401.jpg",
+  "cambio": 20.4,
+  "mov_cara": 4.06
+ },
+ {
+  "t": 1203.0,
+  "archivo": "f_000402.jpg",
+  "cambio": 18.74,
+  "mov_cara": 2.1
+ },
+ {
+  "t": 1206.0,
+  "archivo": "f_000403.jpg",
+  "cambio": 14.15,
+  "mov_cara": 11.12
+ },
+ {
+  "t": 1209.0,
+  "archivo": "f_000404.jpg",
+  "cambio": 31.62,
+  "mov_cara": 9.52
+ },
+ {
+  "t": 1212.0,
+  "archivo": "f_000405.jpg",
+  "cambio": 23.67,
+  "mov_cara": 6.44
+ },
+ {
+  "t": 1215.0,
+  "archivo": "f_000406.jpg",
+  "cambio": 1.58,
+  "mov_cara": 12.43
+ },
+ {
+  "t": 1218.0,
+  "archivo": "f_000407.jpg",
+  "cambio": 3.05,
+  "mov_cara": 14.65
+ },
+ {
+  "t": 1221.0,
+  "archivo": "f_000408.jpg",
+  "cambio": 0.92,
+  "mov_cara": 3.63
+ },
+ {
+  "t": 1224.0,
+  "archivo": "f_000409.jpg",
+  "cambio": 1.07,
+  "mov_cara": 4.2
+ },
+ {
+  "t": 1227.0,
+  "archivo": "f_000410.jpg",
+  "cambio": 49.13,
+  "mov_cara": 7.08
+ },
+ {
+  "t": 1230.0,
+  "archivo": "f_000411.jpg",
+  "cambio": 24.27,
+  "mov_cara": 1.94
+ },
+ {
+  "t": 1233.0,
+  "archivo": "f_000412.jpg",
+  "cambio": 29.95,
+  "mov_cara": 1.82
+ },
+ {
+  "t": 1236.0,
+  "archivo": "f_000413.jpg",
+  "cambio": 27.87,
+  "mov_cara": 2.51
+ },
+ {
+  "t": 1239.0,
+  "archivo": "f_000414.jpg",
+  "cambio": 35.96,
+  "mov_cara": 3.42
+ },
+ {
+  "t": 1242.0,
+  "archivo": "f_000415.jpg",
+  "cambio": 28.66,
+  "mov_cara": 3.63
+ },
+ {
+  "t": 1245.0,
+  "archivo": "f_000416.jpg",
+  "cambio": 34.47,
+  "mov_cara": 2.82
+ },
+ {
+  "t": 1248.0,
+  "archivo": "f_000417.jpg",
+  "cambio": 36.83,
+  "mov_cara": 3.91
+ },
+ {
+  "t": 1251.0,
+  "archivo": "f_000418.jpg",
+  "cambio": 37.45,
+  "mov_cara": 2.35
+ },
+ {
+  "t": 1254.0,
+  "archivo": "f_000419.jpg",
+  "cambio": 40.41,
+  "mov_cara": 3.89
+ },
+ {
+  "t": 1257.0,
+  "archivo": "f_000420.jpg",
+  "cambio": 39.23,
+  "mov_cara": 1.81
+ },
+ {
+  "t": 1260.0,
+  "archivo": "f_000421.jpg",
+  "cambio": 59.84,
+  "mov_cara": 7.11
+ },
+ {
+  "t": 1263.0,
+  "archivo": "f_000422.jpg",
+  "cambio": 2.73,
+  "mov_cara": 4.03
+ },
+ {
+  "t": 1266.0,
+  "archivo": "f_000423.jpg",
+  "cambio": 69.15,
+  "mov_cara": 4.1
+ },
+ {
+  "t": 1269.0,
+  "archivo": "f_000424.jpg",
+  "cambio": 25.1,
+  "mov_cara": 2.57
+ },
+ {
+  "t": 1272.0,
+  "archivo": "f_000425.jpg",
+  "cambio": 33.06,
+  "mov_cara": 3.52
+ },
+ {
+  "t": 1275.0,
+  "archivo": "f_000426.jpg",
+  "cambio": 38.59,
+  "mov_cara": 2.54
+ },
+ {
+  "t": 1278.0,
+  "archivo": "f_000427.jpg",
+  "cambio": 25.16,
+  "mov_cara": 3.08
+ },
+ {
+  "t": 1281.0,
+  "archivo": "f_000428.jpg",
+  "cambio": 35.47,
+  "mov_cara": 3.59
+ },
+ {
+  "t": 1284.0,
+  "archivo": "f_000429.jpg",
+  "cambio": 18.63,
+  "mov_cara": 2.62
+ },
+ {
+  "t": 1287.0,
+  "archivo": "f_000430.jpg",
+  "cambio": 27.66,
+  "mov_cara": 4.83
+ },
+ {
+  "t": 1290.0,
+  "archivo": "f_000431.jpg",
+  "cambio": 33.84,
+  "mov_cara": 3.62
+ },
+ {
+  "t": 1293.0,
+  "archivo": "f_000432.jpg",
+  "cambio": 30.38,
+  "mov_cara": 3.86
+ },
+ {
+  "t": 1296.0,
+  "archivo": "f_000433.jpg",
+  "cambio": 35.11,
+  "mov_cara": 4.19
+ },
+ {
+  "t": 1299.0,
+  "archivo": "f_000434.jpg",
+  "cambio": 39.01,
+  "mov_cara": 3.82
+ },
+ {
+  "t": 1302.0,
+  "archivo": "f_000435.jpg",
+  "cambio": 4.21,
+  "mov_cara": 2.96
+ },
+ {
+  "t": 1305.0,
+  "archivo": "f_000436.jpg",
+  "cambio": 10.96,
+  "mov_cara": 3.4
+ },
+ {
+  "t": 1308.0,
+  "archivo": "f_000437.jpg",
+  "cambio": 5.28,
+  "mov_cara": 1.32
+ },
+ {
+  "t": 1311.0,
+  "archivo": "f_000438.jpg",
+  "cambio": 10.06,
+  "mov_cara": 3.01
+ },
+ {
+  "t": 1314.0,
+  "archivo": "f_000439.jpg",
+  "cambio": 38.21,
+  "mov_cara": 3.42
+ },
+ {
+  "t": 1317.0,
+  "archivo": "f_000440.jpg",
+  "cambio": 51.5,
+  "mov_cara": 3.67
+ },
+ {
+  "t": 1320.0,
+  "archivo": "f_000441.jpg",
+  "cambio": 46.96,
+  "mov_cara": 5.3
+ },
+ {
+  "t": 1323.0,
+  "archivo": "f_000442.jpg",
+  "cambio": 44.87,
+  "mov_cara": 5.42
+ },
+ {
+  "t": 1326.0,
+  "archivo": "f_000443.jpg",
+  "cambio": 44.65,
+  "mov_cara": 11.93
+ },
+ {
+  "t": 1329.0,
+  "archivo": "f_000444.jpg",
+  "cambio": 73.07,
+  "mov_cara": 11.57
+ },
+ {
+  "t": 1332.0,
+  "archivo": "f_000445.jpg",
+  "cambio": 75.68,
+  "mov_cara": 11.68
+ },
+ {
+  "t": 1335.0,
+  "archivo": "f_000446.jpg",
+  "cambio": 69.31,
+  "mov_cara": 4.04
+ },
+ {
+  "t": 1338.0,
+  "archivo": "f_000447.jpg",
+  "cambio": 79.64,
+  "mov_cara": 5.71
+ },
+ {
+  "t": 1341.0,
+  "archivo": "f_000448.jpg",
+  "cambio": 48.25,
+  "mov_cara": 2.66
+ },
+ {
+  "t": 1344.0,
+  "archivo": "f_000449.jpg",
+  "cambio": 46.87,
+  "mov_cara": 2.45
+ },
+ {
+  "t": 1347.0,
+  "archivo": "f_000450.jpg",
+  "cambio": 37.32,
+  "mov_cara": 2.59
+ },
+ {
+  "t": 1350.0,
+  "archivo": "f_000451.jpg",
+  "cambio": 37.66,
+  "mov_cara": 2.47
+ },
+ {
+  "t": 1353.0,
+  "archivo": "f_000452.jpg",
+  "cambio": 33.89,
+  "mov_cara": 2.42
+ },
+ {
+  "t": 1356.0,
+  "archivo": "f_000453.jpg",
+  "cambio": 36.92,
+  "mov_cara": 3.84
+ },
+ {
+  "t": 1359.0,
+  "archivo": "f_000454.jpg",
+  "cambio": 46.61,
+  "mov_cara": 4.29
+ },
+ {
+  "t": 1362.0,
+  "archivo": "f_000455.jpg",
+  "cambio": 49.88,
+  "mov_cara": 6.73
+ },
+ {
+  "t": 1365.0,
+  "archivo": "f_000456.jpg",
+  "cambio": 55.92,
+  "mov_cara": 5.8
+ },
+ {
+  "t": 1368.0,
+  "archivo": "f_000457.jpg",
+  "cambio": 34.62,
+  "mov_cara": 3.76
+ },
+ {
+  "t": 1371.0,
+  "archivo": "f_000458.jpg",
+  "cambio": 43.12,
+  "mov_cara": 3.96
+ },
+ {
+  "t": 1374.0,
+  "archivo": "f_000459.jpg",
+  "cambio": 31.55,
+  "mov_cara": 1.43
+ },
+ {
+  "t": 1377.0,
+  "archivo": "f_000460.jpg",
+  "cambio": 41.06,
+  "mov_cara": 4.41
+ },
+ {
+  "t": 1380.0,
+  "archivo": "f_000461.jpg",
+  "cambio": 40.23,
+  "mov_cara": 4.38
+ },
+ {
+  "t": 1383.0,
+  "archivo": "f_000462.jpg",
+  "cambio": 36.38,
+  "mov_cara": 3.65
+ },
+ {
+  "t": 1386.0,
+  "archivo": "f_000463.jpg",
+  "cambio": 59.14,
+  "mov_cara": 10.93
+ },
+ {
+  "t": 1389.0,
+  "archivo": "f_000464.jpg",
+  "cambio": 24.93,
+  "mov_cara": 8.5
+ },
+ {
+  "t": 1392.0,
+  "archivo": "f_000465.jpg",
+  "cambio": 26.58,
+  "mov_cara": 6.25
+ },
+ {
+  "t": 1395.0,
+  "archivo": "f_000466.jpg",
+  "cambio": 61.31,
+  "mov_cara": 6.1
+ },
+ {
+  "t": 1398.0,
+  "archivo": "f_000467.jpg",
+  "cambio": 51.2,
+  "mov_cara": 4.7
+ },
+ {
+  "t": 1401.0,
+  "archivo": "f_000468.jpg",
+  "cambio": 43.25,
+  "mov_cara": 2.7
+ },
+ {
+  "t": 1404.0,
+  "archivo": "f_000469.jpg",
+  "cambio": 45.58,
+  "mov_cara": 3.64
+ },
+ {
+  "t": 1407.0,
+  "archivo": "f_000470.jpg",
+  "cambio": 25.61,
+  "mov_cara": 3.01
+ },
+ {
+  "t": 1410.0,
+  "archivo": "f_000471.jpg",
+  "cambio": 53.18,
+  "mov_cara": 4.36
+ },
+ {
+  "t": 1413.0,
+  "archivo": "f_000472.jpg",
+  "cambio": 57.94,
+  "mov_cara": 2.87
+ },
+ {
+  "t": 1416.0,
+  "archivo": "f_000473.jpg",
+  "cambio": 45.06,
+  "mov_cara": 5.47
+ },
+ {
+  "t": 1419.0,
+  "archivo": "f_000474.jpg",
+  "cambio": 37.61,
+  "mov_cara": 3.03
+ },
+ {
+  "t": 1422.0,
+  "archivo": "f_000475.jpg",
+  "cambio": 40.1,
+  "mov_cara": 3.68
+ },
+ {
+  "t": 1425.0,
+  "archivo": "f_000476.jpg",
+  "cambio": 42.82,
+  "mov_cara": 4.46
+ },
+ {
+  "t": 1428.0,
+  "archivo": "f_000477.jpg",
+  "cambio": 42.59,
+  "mov_cara": 4.24
+ },
+ {
+  "t": 1431.0,
+  "archivo": "f_000478.jpg",
+  "cambio": 41.83,
+  "mov_cara": 6.36
+ },
+ {
+  "t": 1434.0,
+  "archivo": "f_000479.jpg",
+  "cambio": 41.58,
+  "mov_cara": 4.63
+ },
+ {
+  "t": 1437.0,
+  "archivo": "f_000480.jpg",
+  "cambio": 34.75,
+  "mov_cara": 1.59
+ },
+ {
+  "t": 1440.0,
+  "archivo": "f_000481.jpg",
+  "cambio": 50.9,
+  "mov_cara": 3.81
+ },
+ {
+  "t": 1443.0,
+  "archivo": "f_000482.jpg",
+  "cambio": 50.0,
+  "mov_cara": 2.86
+ },
+ {
+  "t": 1446.0,
+  "archivo": "f_000483.jpg",
+  "cambio": 42.09,
+  "mov_cara": 2.6
+ },
+ {
+  "t": 1449.0,
+  "archivo": "f_000484.jpg",
+  "cambio": 49.27,
+  "mov_cara": 2.89
+ },
+ {
+  "t": 1452.0,
+  "archivo": "f_000485.jpg",
+  "cambio": 48.13,
+  "mov_cara": 2.25
+ },
+ {
+  "t": 1455.0,
+  "archivo": "f_000486.jpg",
+  "cambio": 16.84,
+  "mov_cara": 2.36
+ },
+ {
+  "t": 1458.0,
+  "archivo": "f_000487.jpg",
+  "cambio": 36.98,
+  "mov_cara": 3.74
+ },
+ {
+  "t": 1461.0,
+  "archivo": "f_000488.jpg",
+  "cambio": 35.55,
+  "mov_cara": 2.53
+ },
+ {
+  "t": 1464.0,
+  "archivo": "f_000489.jpg",
+  "cambio": 11.85,
+  "mov_cara": 5.54
+ },
+ {
+  "t": 1467.0,
+  "archivo": "f_000490.jpg",
+  "cambio": 0.9,
+  "mov_cara": 3.53
+ },
+ {
+  "t": 1470.0,
+  "archivo": "f_000491.jpg",
+  "cambio": 4.46,
+  "mov_cara": 2.76
+ },
+ {
+  "t": 1473.0,
+  "archivo": "f_000492.jpg",
+  "cambio": 45.92,
+  "mov_cara": 4.06
+ },
+ {
+  "t": 1476.0,
+  "archivo": "f_000493.jpg",
+  "cambio": 50.58,
+  "mov_cara": 3.12
+ },
+ {
+  "t": 1479.0,
+  "archivo": "f_000494.jpg",
+  "cambio": 42.82,
+  "mov_cara": 3.27
+ },
+ {
+  "t": 1482.0,
+  "archivo": "f_000495.jpg",
+  "cambio": 53.76,
+  "mov_cara": 2.27
+ },
+ {
+  "t": 1485.0,
+  "archivo": "f_000496.jpg",
+  "cambio": 53.07,
+  "mov_cara": 2.57
+ },
+ {
+  "t": 1488.0,
+  "archivo": "f_000497.jpg",
+  "cambio": 30.81,
+  "mov_cara": 2.11
+ },
+ {
+  "t": 1491.0,
+  "archivo": "f_000498.jpg",
+  "cambio": 35.24,
+  "mov_cara": 2.64
+ },
+ {
+  "t": 1494.0,
+  "archivo": "f_000499.jpg",
+  "cambio": 44.3,
+  "mov_cara": 3.28
+ },
+ {
+  "t": 1497.0,
+  "archivo": "f_000500.jpg",
+  "cambio": 39.84,
+  "mov_cara": 4.02
+ },
+ {
+  "t": 1500.0,
+  "archivo": "f_000501.jpg",
+  "cambio": 50.22,
+  "mov_cara": 15.91
+ },
+ {
+  "t": 1503.0,
+  "archivo": "f_000502.jpg",
+  "cambio": 47.98,
+  "mov_cara": 17.22
+ },
+ {
+  "t": 1506.0,
+  "archivo": "f_000503.jpg",
+  "cambio": 26.53,
+  "mov_cara": 9.14
+ },
+ {
+  "t": 1509.0,
+  "archivo": "f_000504.jpg",
+  "cambio": 45.1,
+  "mov_cara": 7.32
+ },
+ {
+  "t": 1512.0,
+  "archivo": "f_000505.jpg",
+  "cambio": 62.16,
+  "mov_cara": 6.58
+ },
+ {
+  "t": 1515.0,
+  "archivo": "f_000506.jpg",
+  "cambio": 16.77,
+  "mov_cara": 4.79
+ },
+ {
+  "t": 1518.0,
+  "archivo": "f_000507.jpg",
+  "cambio": 31.13,
+  "mov_cara": 2.4
+ },
+ {
+  "t": 1521.0,
+  "archivo": "f_000508.jpg",
+  "cambio": 21.51,
+  "mov_cara": 3.18
+ },
+ {
+  "t": 1524.0,
+  "archivo": "f_000509.jpg",
+  "cambio": 48.33,
+  "mov_cara": 4.82
+ },
+ {
+  "t": 1527.0,
+  "archivo": "f_000510.jpg",
+  "cambio": 63.64,
+  "mov_cara": 4.34
+ },
+ {
+  "t": 1530.0,
+  "archivo": "f_000511.jpg",
+  "cambio": 54.56,
+  "mov_cara": 5.4
+ },
+ {
+  "t": 1533.0,
+  "archivo": "f_000512.jpg",
+  "cambio": 57.01,
+  "mov_cara": 4.86
+ },
+ {
+  "t": 1536.0,
+  "archivo": "f_000513.jpg",
+  "cambio": 52.47,
+  "mov_cara": 3.67
+ },
+ {
+  "t": 1539.0,
+  "archivo": "f_000514.jpg",
+  "cambio": 32.96,
+  "mov_cara": 2.03
+ },
+ {
+  "t": 1542.0,
+  "archivo": "f_000515.jpg",
+  "cambio": 33.58,
+  "mov_cara": 3.65
+ },
+ {
+  "t": 1545.0,
+  "archivo": "f_000516.jpg",
+  "cambio": 72.47,
+  "mov_cara": 6.23
+ },
+ {
+  "t": 1548.0,
+  "archivo": "f_000517.jpg",
+  "cambio": 32.7,
+  "mov_cara": 2.58
+ },
+ {
+  "t": 1551.0,
+  "archivo": "f_000518.jpg",
+  "cambio": 32.08,
+  "mov_cara": 6.04
+ },
+ {
+  "t": 1554.0,
+  "archivo": "f_000519.jpg",
+  "cambio": 32.11,
+  "mov_cara": 4.07
+ },
+ {
+  "t": 1557.0,
+  "archivo": "f_000520.jpg",
+  "cambio": 69.13,
+  "mov_cara": 6.75
+ },
+ {
+  "t": 1560.0,
+  "archivo": "f_000521.jpg",
+  "cambio": 35.14,
+  "mov_cara": 4.26
+ },
+ {
+  "t": 1563.0,
+  "archivo": "f_000522.jpg",
+  "cambio": 65.96,
+  "mov_cara": 5.97
+ },
+ {
+  "t": 1566.0,
+  "archivo": "f_000523.jpg",
+  "cambio": 11.38,
+  "mov_cara": 2.85
+ },
+ {
+  "t": 1569.0,
+  "archivo": "f_000524.jpg",
+  "cambio": 112.81,
+  "mov_cara": 5.15
+ },
+ {
+  "t": 1572.0,
+  "archivo": "f_000525.jpg",
+  "cambio": 38.12,
+  "mov_cara": 6.61
+ },
+ {
+  "t": 1575.0,
+  "archivo": "f_000526.jpg",
+  "cambio": 0.71,
+  "mov_cara": 6.02
+ },
+ {
+  "t": 1578.0,
+  "archivo": "f_000527.jpg",
+  "cambio": 35.0,
+  "mov_cara": 4.73
+ },
+ {
+  "t": 1581.0,
+  "archivo": "f_000528.jpg",
+  "cambio": 54.14,
+  "mov_cara": 4.83
+ },
+ {
+  "t": 1584.0,
+  "archivo": "f_000529.jpg",
+  "cambio": 39.83,
+  "mov_cara": 3.09
+ },
+ {
+  "t": 1587.0,
+  "archivo": "f_000530.jpg",
+  "cambio": 43.54,
+  "mov_cara": 5.8
+ },
+ {
+  "t": 1590.0,
+  "archivo": "f_000531.jpg",
+  "cambio": 29.34,
+  "mov_cara": 3.99
+ },
+ {
+  "t": 1593.0,
+  "archivo": "f_000532.jpg",
+  "cambio": 25.26,
+  "mov_cara": 4.46
+ },
+ {
+  "t": 1596.0,
+  "archivo": "f_000533.jpg",
+  "cambio": 21.13,
+  "mov_cara": 2.22
+ },
+ {
+  "t": 1599.0,
+  "archivo": "f_000534.jpg",
+  "cambio": 44.34,
+  "mov_cara": 1.95
+ },
+ {
+  "t": 1602.0,
+  "archivo": "f_000535.jpg",
+  "cambio": 10.08,
+  "mov_cara": 3.49
+ },
+ {
+  "t": 1605.0,
+  "archivo": "f_000536.jpg",
+  "cambio": 53.52,
+  "mov_cara": 3.76
+ },
+ {
+  "t": 1608.0,
+  "archivo": "f_000537.jpg",
+  "cambio": 35.91,
+  "mov_cara": 3.23
+ },
+ {
+  "t": 1611.0,
+  "archivo": "f_000538.jpg",
+  "cambio": 29.4,
+  "mov_cara": 1.67
+ },
+ {
+  "t": 1614.0,
+  "archivo": "f_000539.jpg",
+  "cambio": 30.48,
+  "mov_cara": 4.02
+ },
+ {
+  "t": 1617.0,
+  "archivo": "f_000540.jpg",
+  "cambio": 30.94,
+  "mov_cara": 2.45
+ },
+ {
+  "t": 1620.0,
+  "archivo": "f_000541.jpg",
+  "cambio": 53.36,
+  "mov_cara": 2.92
+ },
+ {
+  "t": 1623.0,
+  "archivo": "f_000542.jpg",
+  "cambio": 50.34,
+  "mov_cara": 4.14
+ },
+ {
+  "t": 1626.0,
+  "archivo": "f_000543.jpg",
+  "cambio": 24.6,
+  "mov_cara": 1.89
+ },
+ {
+  "t": 1629.0,
+  "archivo": "f_000544.jpg",
+  "cambio": 27.09,
+  "mov_cara": 4.15
+ },
+ {
+  "t": 1632.0,
+  "archivo": "f_000545.jpg",
+  "cambio": 28.07,
+  "mov_cara": 3.14
+ },
+ {
+  "t": 1635.0,
+  "archivo": "f_000546.jpg",
+  "cambio": 20.03,
+  "mov_cara": 7.71
+ },
+ {
+  "t": 1638.0,
+  "archivo": "f_000547.jpg",
+  "cambio": 9.39,
+  "mov_cara": 6.45
+ },
+ {
+  "t": 1641.0,
+  "archivo": "f_000548.jpg",
+  "cambio": 27.19,
+  "mov_cara": 4.59
+ },
+ {
+  "t": 1644.0,
+  "archivo": "f_000549.jpg",
+  "cambio": 28.71,
+  "mov_cara": 3.84
+ },
+ {
+  "t": 1647.0,
+  "archivo": "f_000550.jpg",
+  "cambio": 20.59,
+  "mov_cara": 2.35
+ },
+ {
+  "t": 1650.0,
+  "archivo": "f_000551.jpg",
+  "cambio": 44.43,
+  "mov_cara": 9.19
+ },
+ {
+  "t": 1653.0,
+  "archivo": "f_000552.jpg",
+  "cambio": 78.23,
+  "mov_cara": 10.64
+ },
+ {
+  "t": 1656.0,
+  "archivo": "f_000553.jpg",
+  "cambio": 65.55,
+  "mov_cara": 5.45
+ },
+ {
+  "t": 1659.0,
+  "archivo": "f_000554.jpg",
+  "cambio": 57.06,
+  "mov_cara": 3.09
+ },
+ {
+  "t": 1662.0,
+  "archivo": "f_000555.jpg",
+  "cambio": 30.02,
+  "mov_cara": 5.62
+ },
+ {
+  "t": 1665.0,
+  "archivo": "f_000556.jpg",
+  "cambio": 3.13,
+  "mov_cara": 5.47
+ },
+ {
+  "t": 1668.0,
+  "archivo": "f_000557.jpg",
+  "cambio": 26.47,
+  "mov_cara": 3.97
+ },
+ {
+  "t": 1671.0,
+  "archivo": "f_000558.jpg",
+  "cambio": 45.42,
+  "mov_cara": 4.99
+ },
+ {
+  "t": 1674.0,
+  "archivo": "f_000559.jpg",
+  "cambio": 47.13,
+  "mov_cara": 3.8
+ },
+ {
+  "t": 1677.0,
+  "archivo": "f_000560.jpg",
+  "cambio": 47.29,
+  "mov_cara": 5.51
+ },
+ {
+  "t": 1680.0,
+  "archivo": "f_000561.jpg",
+  "cambio": 63.71,
+  "mov_cara": 7.42
+ },
+ {
+  "t": 1683.0,
+  "archivo": "f_000562.jpg",
+  "cambio": 72.01,
+  "mov_cara": 5.53
+ },
+ {
+  "t": 1686.0,
+  "archivo": "f_000563.jpg",
+  "cambio": 31.21,
+  "mov_cara": 4.5
+ },
+ {
+  "t": 1689.0,
+  "archivo": "f_000564.jpg",
+  "cambio": 19.75,
+  "mov_cara": 7.57
+ },
+ {
+  "t": 1692.0,
+  "archivo": "f_000565.jpg",
+  "cambio": 41.79,
+  "mov_cara": 8.87
+ },
+ {
+  "t": 1695.0,
+  "archivo": "f_000566.jpg",
+  "cambio": 28.69,
+  "mov_cara": 3.88
+ },
+ {
+  "t": 1698.0,
+  "archivo": "f_000567.jpg",
+  "cambio": 40.16,
+  "mov_cara": 5.85
+ },
+ {
+  "t": 1701.0,
+  "archivo": "f_000568.jpg",
+  "cambio": 43.89,
+  "mov_cara": 5.55
+ },
+ {
+  "t": 1704.0,
+  "archivo": "f_000569.jpg",
+  "cambio": 40.1,
+  "mov_cara": 12.0
+ },
+ {
+  "t": 1707.0,
+  "archivo": "f_000570.jpg",
+  "cambio": 21.84,
+  "mov_cara": 13.14
+ },
+ {
+  "t": 1710.0,
+  "archivo": "f_000571.jpg",
+  "cambio": 41.98,
+  "mov_cara": 9.88
+ },
+ {
+  "t": 1713.0,
+  "archivo": "f_000572.jpg",
+  "cambio": 25.46,
+  "mov_cara": 5.74
+ },
+ {
+  "t": 1716.0,
+  "archivo": "f_000573.jpg",
+  "cambio": 41.21,
+  "mov_cara": 7.37
+ },
+ {
+  "t": 1719.0,
+  "archivo": "f_000574.jpg",
+  "cambio": 43.61,
+  "mov_cara": 2.06
+ },
+ {
+  "t": 1722.0,
+  "archivo": "f_000575.jpg",
+  "cambio": 32.32,
+  "mov_cara": 2.81
+ },
+ {
+  "t": 1725.0,
+  "archivo": "f_000576.jpg",
+  "cambio": 52.44,
+  "mov_cara": 4.57
+ },
+ {
+  "t": 1728.0,
+  "archivo": "f_000577.jpg",
+  "cambio": 49.32,
+  "mov_cara": 6.83
+ },
+ {
+  "t": 1731.0,
+  "archivo": "f_000578.jpg",
+  "cambio": 22.83,
+  "mov_cara": 9.47
+ },
+ {
+  "t": 1734.0,
+  "archivo": "f_000579.jpg",
+  "cambio": 54.01,
+  "mov_cara": 9.02
+ },
+ {
+  "t": 1737.0,
+  "archivo": "f_000580.jpg",
+  "cambio": 63.21,
+  "mov_cara": 3.07
+ },
+ {
+  "t": 1740.0,
+  "archivo": "f_000581.jpg",
+  "cambio": 63.02,
+  "mov_cara": 6.91
+ },
+ {
+  "t": 1743.0,
+  "archivo": "f_000582.jpg",
+  "cambio": 52.73,
+  "mov_cara": 4.63
+ },
+ {
+  "t": 1746.0,
+  "archivo": "f_000583.jpg",
+  "cambio": 55.59,
+  "mov_cara": 3.26
+ },
+ {
+  "t": 1749.0,
+  "archivo": "f_000584.jpg",
+  "cambio": 36.32,
+  "mov_cara": 8.84
+ },
+ {
+  "t": 1752.0,
+  "archivo": "f_000585.jpg",
+  "cambio": 21.76,
+  "mov_cara": 4.84
+ },
+ {
+  "t": 1755.0,
+  "archivo": "f_000586.jpg",
+  "cambio": 26.96,
+  "mov_cara": 6.31
+ },
+ {
+  "t": 1758.0,
+  "archivo": "f_000587.jpg",
+  "cambio": 82.24,
+  "mov_cara": 6.99
+ },
+ {
+  "t": 1761.0,
+  "archivo": "f_000588.jpg",
+  "cambio": 58.1,
+  "mov_cara": 5.12
+ },
+ {
+  "t": 1764.0,
+  "archivo": "f_000589.jpg",
+  "cambio": 32.71,
+  "mov_cara": 4.4
+ },
+ {
+  "t": 1767.0,
+  "archivo": "f_000590.jpg",
+  "cambio": 32.77,
+  "mov_cara": 4.91
+ },
+ {
+  "t": 1770.0,
+  "archivo": "f_000591.jpg",
+  "cambio": 45.75,
+  "mov_cara": 4.15
+ },
+ {
+  "t": 1773.0,
+  "archivo": "f_000592.jpg",
+  "cambio": 81.74,
+  "mov_cara": 6.33
+ },
+ {
+  "t": 1776.0,
+  "archivo": "f_000593.jpg",
+  "cambio": 100.37,
+  "mov_cara": 5.82
+ },
+ {
+  "t": 1779.0,
+  "archivo": "f_000594.jpg",
+  "cambio": 39.49,
+  "mov_cara": 3.89
+ },
+ {
+  "t": 1782.0,
+  "archivo": "f_000595.jpg",
+  "cambio": 28.79,
+  "mov_cara": 3.31
+ },
+ {
+  "t": 1785.0,
+  "archivo": "f_000596.jpg",
+  "cambio": 41.29,
+  "mov_cara": 5.33
+ },
+ {
+  "t": 1788.0,
+  "archivo": "f_000597.jpg",
+  "cambio": 19.73,
+  "mov_cara": 1.59
+ },
+ {
+  "t": 1791.0,
+  "archivo": "f_000598.jpg",
+  "cambio": 33.52,
+  "mov_cara": 3.26
+ },
+ {
+  "t": 1794.0,
+  "archivo": "f_000599.jpg",
+  "cambio": 28.87,
+  "mov_cara": 4.88
+ },
+ {
+  "t": 1797.0,
+  "archivo": "f_000600.jpg",
+  "cambio": 39.72,
+  "mov_cara": 5.01
+ },
+ {
+  "t": 1800.0,
+  "archivo": "f_000601.jpg",
+  "cambio": 45.0,
+  "mov_cara": 7.65
+ },
+ {
+  "t": 1803.0,
+  "archivo": "f_000602.jpg",
+  "cambio": 46.33,
+  "mov_cara": 6.82
+ },
+ {
+  "t": 1806.0,
+  "archivo": "f_000603.jpg",
+  "cambio": 33.98,
+  "mov_cara": 3.99
+ },
+ {
+  "t": 1809.0,
+  "archivo": "f_000604.jpg",
+  "cambio": 4.19,
+  "mov_cara": 4.01
+ },
+ {
+  "t": 1812.0,
+  "archivo": "f_000605.jpg",
+  "cambio": 30.6,
+  "mov_cara": 3.83
+ },
+ {
+  "t": 1815.0,
+  "archivo": "f_000606.jpg",
+  "cambio": 46.96,
+  "mov_cara": 3.93
+ },
+ {
+  "t": 1818.0,
+  "archivo": "f_000607.jpg",
+  "cambio": 13.43,
+  "mov_cara": 10.51
+ },
+ {
+  "t": 1821.0,
+  "archivo": "f_000608.jpg",
+  "cambio": 1.82,
+  "mov_cara": 8.94
+ },
+ {
+  "t": 1824.0,
+  "archivo": "f_000609.jpg",
+  "cambio": 72.42,
+  "mov_cara": 8.01
+ },
+ {
+  "t": 1827.0,
+  "archivo": "f_000610.jpg",
+  "cambio": 83.75,
+  "mov_cara": 8.04
+ },
+ {
+  "t": 1830.0,
+  "archivo": "f_000611.jpg",
+  "cambio": 22.78,
+  "mov_cara": 1.53
+ },
+ {
+  "t": 1833.0,
+  "archivo": "f_000612.jpg",
+  "cambio": 22.39,
+  "mov_cara": 8.45
+ },
+ {
+  "t": 1836.0,
+  "archivo": "f_000613.jpg",
+  "cambio": 7.32,
+  "mov_cara": 7.53
+ },
+ {
+  "t": 1839.0,
+  "archivo": "f_000614.jpg",
+  "cambio": 7.22,
+  "mov_cara": 2.7
+ },
+ {
+  "t": 1842.0,
+  "archivo": "f_000615.jpg",
+  "cambio": 26.09,
+  "mov_cara": 4.48
+ },
+ {
+  "t": 1845.0,
+  "archivo": "f_000616.jpg",
+  "cambio": 30.75,
+  "mov_cara": 6.14
+ },
+ {
+  "t": 1848.0,
+  "archivo": "f_000617.jpg",
+  "cambio": 40.48,
+  "mov_cara": 5.47
+ },
+ {
+  "t": 1851.0,
+  "archivo": "f_000618.jpg",
+  "cambio": 90.41,
+  "mov_cara": 7.36
+ },
+ {
+  "t": 1854.0,
+  "archivo": "f_000619.jpg",
+  "cambio": 49.45,
+  "mov_cara": 7.14
+ },
+ {
+  "t": 1857.0,
+  "archivo": "f_000620.jpg",
+  "cambio": 21.65,
+  "mov_cara": 4.23
+ },
+ {
+  "t": 1860.0,
+  "archivo": "f_000621.jpg",
+  "cambio": 28.97,
+  "mov_cara": 5.19
+ },
+ {
+  "t": 1863.0,
+  "archivo": "f_000622.jpg",
+  "cambio": 30.24,
+  "mov_cara": 2.53
+ },
+ {
+  "t": 1866.0,
+  "archivo": "f_000623.jpg",
+  "cambio": 31.22,
+  "mov_cara": 2.94
+ },
+ {
+  "t": 1869.0,
+  "archivo": "f_000624.jpg",
+  "cambio": 30.51,
+  "mov_cara": 3.03
+ },
+ {
+  "t": 1872.0,
+  "archivo": "f_000625.jpg",
+  "cambio": 47.04,
+  "mov_cara": 3.91
+ },
+ {
+  "t": 1875.0,
+  "archivo": "f_000626.jpg",
+  "cambio": 54.85,
+  "mov_cara": 7.52
+ },
+ {
+  "t": 1878.0,
+  "archivo": "f_000627.jpg",
+  "cambio": 51.87,
+  "mov_cara": 5.15
+ },
+ {
+  "t": 1881.0,
+  "archivo": "f_000628.jpg",
+  "cambio": 49.27,
+  "mov_cara": 5.36
+ },
+ {
+  "t": 1884.0,
+  "archivo": "f_000629.jpg",
+  "cambio": 43.49,
+  "mov_cara": 4.04
+ },
+ {
+  "t": 1887.0,
+  "archivo": "f_000630.jpg",
+  "cambio": 54.99,
+  "mov_cara": 4.74
+ },
+ {
+  "t": 1890.0,
+  "archivo": "f_000631.jpg",
+  "cambio": 47.96,
+  "mov_cara": 3.76
+ },
+ {
+  "t": 1893.0,
+  "archivo": "f_000632.jpg",
+  "cambio": 35.31,
+  "mov_cara": 4.22
+ },
+ {
+  "t": 1896.0,
+  "archivo": "f_000633.jpg",
+  "cambio": 31.91,
+  "mov_cara": 3.12
+ },
+ {
+  "t": 1899.0,
+  "archivo": "f_000634.jpg",
+  "cambio": 32.03,
+  "mov_cara": 1.54
+ },
+ {
+  "t": 1902.0,
+  "archivo": "f_000635.jpg",
+  "cambio": 31.19,
+  "mov_cara": 5.14
+ },
+ {
+  "t": 1905.0,
+  "archivo": "f_000636.jpg",
+  "cambio": 41.44,
+  "mov_cara": 5.16
+ },
+ {
+  "t": 1908.0,
+  "archivo": "f_000637.jpg",
+  "cambio": 47.51,
+  "mov_cara": 2.54
+ },
+ {
+  "t": 1911.0,
+  "archivo": "f_000638.jpg",
+  "cambio": 46.16,
+  "mov_cara": 2.58
+ },
+ {
+  "t": 1914.0,
+  "archivo": "f_000639.jpg",
+  "cambio": 36.12,
+  "mov_cara": 1.99
+ },
+ {
+  "t": 1917.0,
+  "archivo": "f_000640.jpg",
+  "cambio": 40.14,
+  "mov_cara": 2.87
+ },
+ {
+  "t": 1920.0,
+  "archivo": "f_000641.jpg",
+  "cambio": 15.51,
+  "mov_cara": 3.59
+ },
+ {
+  "t": 1923.0,
+  "archivo": "f_000642.jpg",
+  "cambio": 42.21,
+  "mov_cara": 4.63
+ },
+ {
+  "t": 1926.0,
+  "archivo": "f_000643.jpg",
+  "cambio": 50.33,
+  "mov_cara": 3.26
+ },
+ {
+  "t": 1929.0,
+  "archivo": "f_000644.jpg",
+  "cambio": 35.97,
+  "mov_cara": 3.78
+ },
+ {
+  "t": 1932.0,
+  "archivo": "f_000645.jpg",
+  "cambio": 51.7,
+  "mov_cara": 3.72
+ },
+ {
+  "t": 1935.0,
+  "archivo": "f_000646.jpg",
+  "cambio": 35.44,
+  "mov_cara": 5.08
+ },
+ {
+  "t": 1938.0,
+  "archivo": "f_000647.jpg",
+  "cambio": 22.23,
+  "mov_cara": 4.36
+ },
+ {
+  "t": 1941.0,
+  "archivo": "f_000648.jpg",
+  "cambio": 70.53,
+  "mov_cara": 113.92
+ },
+ {
+  "t": 1944.0,
+  "archivo": "f_000649.jpg",
+  "cambio": 65.88,
+  "mov_cara": 111.06
+ },
+ {
+  "t": 1947.0,
+  "archivo": "f_000650.jpg",
+  "cambio": 37.34,
+  "mov_cara": 3.17
+ },
+ {
+  "t": 1950.0,
+  "archivo": "f_000651.jpg",
+  "cambio": 31.36,
+  "mov_cara": 1.97
+ },
+ {
+  "t": 1953.0,
+  "archivo": "f_000652.jpg",
+  "cambio": 19.67,
+  "mov_cara": 2.47
+ },
+ {
+  "t": 1956.0,
+  "archivo": "f_000653.jpg",
+  "cambio": 40.07,
+  "mov_cara": 1.82
+ },
+ {
+  "t": 1959.0,
+  "archivo": "f_000654.jpg",
+  "cambio": 73.04,
+  "mov_cara": 3.12
+ },
+ {
+  "t": 1962.0,
+  "archivo": "f_000655.jpg",
+  "cambio": 3.74,
+  "mov_cara": 1.66
+ },
+ {
+  "t": 1965.0,
+  "archivo": "f_000656.jpg",
+  "cambio": 69.58,
+  "mov_cara": 2.61
+ },
+ {
+  "t": 1968.0,
+  "archivo": "f_000657.jpg",
+  "cambio": 34.88,
+  "mov_cara": 2.87
+ },
+ {
+  "t": 1971.0,
+  "archivo": "f_000658.jpg",
+  "cambio": 47.68,
+  "mov_cara": 4.8
+ },
+ {
+  "t": 1974.0,
+  "archivo": "f_000659.jpg",
+  "cambio": 47.2,
+  "mov_cara": 1.86
+ },
+ {
+  "t": 1977.0,
+  "archivo": "f_000660.jpg",
+  "cambio": 48.81,
+  "mov_cara": 2.67
+ },
+ {
+  "t": 1980.0,
+  "archivo": "f_000661.jpg",
+  "cambio": 31.97,
+  "mov_cara": 3.41
+ },
+ {
+  "t": 1983.0,
+  "archivo": "f_000662.jpg",
+  "cambio": 65.8,
+  "mov_cara": 4.25
+ },
+ {
+  "t": 1986.0,
+  "archivo": "f_000663.jpg",
+  "cambio": 6.96,
+  "mov_cara": 4.0
+ },
+ {
+  "t": 1989.0,
+  "archivo": "f_000664.jpg",
+  "cambio": 63.3,
+  "mov_cara": 4.35
+ },
+ {
+  "t": 1992.0,
+  "archivo": "f_000665.jpg",
+  "cambio": 36.74,
+  "mov_cara": 6.39
+ },
+ {
+  "t": 1995.0,
+  "archivo": "f_000666.jpg",
+  "cambio": 29.36,
+  "mov_cara": 2.97
+ },
+ {
+  "t": 1998.0,
+  "archivo": "f_000667.jpg",
+  "cambio": 55.21,
+  "mov_cara": 2.36
+ },
+ {
+  "t": 2001.0,
+  "archivo": "f_000668.jpg",
+  "cambio": 50.59,
+  "mov_cara": 3.01
+ },
+ {
+  "t": 2004.0,
+  "archivo": "f_000669.jpg",
+  "cambio": 67.97,
+  "mov_cara": 3.97
+ },
+ {
+  "t": 2007.0,
+  "archivo": "f_000670.jpg",
+  "cambio": 58.19,
+  "mov_cara": 2.8
+ },
+ {
+  "t": 2010.0,
+  "archivo": "f_000671.jpg",
+  "cambio": 56.03,
+  "mov_cara": 7.66
+ },
+ {
+  "t": 2013.0,
+  "archivo": "f_000672.jpg",
+  "cambio": 48.1,
+  "mov_cara": 7.26
+ },
+ {
+  "t": 2016.0,
+  "archivo": "f_000673.jpg",
+  "cambio": 57.56,
+  "mov_cara": 2.77
+ },
+ {
+  "t": 2019.0,
+  "archivo": "f_000674.jpg",
+  "cambio": 43.51,
+  "mov_cara": 2.61
+ },
+ {
+  "t": 2022.0,
+  "archivo": "f_000675.jpg",
+  "cambio": 75.05,
+  "mov_cara": 2.29
+ },
+ {
+  "t": 2025.0,
+  "archivo": "f_000676.jpg",
+  "cambio": 26.09,
+  "mov_cara": 2.1
+ },
+ {
+  "t": 2028.0,
+  "archivo": "f_000677.jpg",
+  "cambio": 56.49,
+  "mov_cara": 3.85
+ },
+ {
+  "t": 2031.0,
+  "archivo": "f_000678.jpg",
+  "cambio": 61.47,
+  "mov_cara": 2.22
+ },
+ {
+  "t": 2034.0,
+  "archivo": "f_000679.jpg",
+  "cambio": 25.88,
+  "mov_cara": 3.37
+ },
+ {
+  "t": 2037.0,
+  "archivo": "f_000680.jpg",
+  "cambio": 42.81,
+  "mov_cara": 2.76
+ },
+ {
+  "t": 2040.0,
+  "archivo": "f_000681.jpg",
+  "cambio": 59.22,
+  "mov_cara": 3.08
+ },
+ {
+  "t": 2043.0,
+  "archivo": "f_000682.jpg",
+  "cambio": 40.7,
+  "mov_cara": 3.53
+ },
+ {
+  "t": 2046.0,
+  "archivo": "f_000683.jpg",
+  "cambio": 49.08,
+  "mov_cara": 4.92
+ },
+ {
+  "t": 2049.0,
+  "archivo": "f_000684.jpg",
+  "cambio": 39.95,
+  "mov_cara": 3.49
+ },
+ {
+  "t": 2052.0,
+  "archivo": "f_000685.jpg",
+  "cambio": 42.83,
+  "mov_cara": 2.73
+ },
+ {
+  "t": 2055.0,
+  "archivo": "f_000686.jpg",
+  "cambio": 37.32,
+  "mov_cara": 2.92
+ },
+ {
+  "t": 2058.0,
+  "archivo": "f_000687.jpg",
+  "cambio": 55.18,
+  "mov_cara": 1.38
+ },
+ {
+  "t": 2061.0,
+  "archivo": "f_000688.jpg",
+  "cambio": 34.76,
+  "mov_cara": 3.42
+ },
+ {
+  "t": 2064.0,
+  "archivo": "f_000689.jpg",
+  "cambio": 2.76,
+  "mov_cara": 2.14
+ },
+ {
+  "t": 2067.0,
+  "archivo": "f_000690.jpg",
+  "cambio": 1.61,
+  "mov_cara": 2.0
+ },
+ {
+  "t": 2070.0,
+  "archivo": "f_000691.jpg",
+  "cambio": 2.38,
+  "mov_cara": 1.18
+ },
+ {
+  "t": 2073.0,
+  "archivo": "f_000692.jpg",
+  "cambio": 47.77,
+  "mov_cara": 1.63
+ },
+ {
+  "t": 2076.0,
+  "archivo": "f_000693.jpg",
+  "cambio": 29.91,
+  "mov_cara": 2.14
+ },
+ {
+  "t": 2079.0,
+  "archivo": "f_000694.jpg",
+  "cambio": 29.64,
+  "mov_cara": 3.51
+ },
+ {
+  "t": 2082.0,
+  "archivo": "f_000695.jpg",
+  "cambio": 37.45,
+  "mov_cara": 1.37
+ },
+ {
+  "t": 2085.0,
+  "archivo": "f_000696.jpg",
+  "cambio": 37.8,
+  "mov_cara": 3.6
+ },
+ {
+  "t": 2088.0,
+  "archivo": "f_000697.jpg",
+  "cambio": 26.06,
+  "mov_cara": 3.83
+ },
+ {
+  "t": 2091.0,
+  "archivo": "f_000698.jpg",
+  "cambio": 33.86,
+  "mov_cara": 1.85
+ },
+ {
+  "t": 2094.0,
+  "archivo": "f_000699.jpg",
+  "cambio": 32.11,
+  "mov_cara": 1.88
+ },
+ {
+  "t": 2097.0,
+  "archivo": "f_000700.jpg",
+  "cambio": 30.37,
+  "mov_cara": 2.45
+ },
+ {
+  "t": 2100.0,
+  "archivo": "f_000701.jpg",
+  "cambio": 76.7,
+  "mov_cara": 3.57
+ },
+ {
+  "t": 2103.0,
+  "archivo": "f_000702.jpg",
+  "cambio": 31.64,
+  "mov_cara": 5.8
+ },
+ {
+  "t": 2106.0,
+  "archivo": "f_000703.jpg",
+  "cambio": 74.77,
+  "mov_cara": 12.62
+ },
+ {
+  "t": 2109.0,
+  "archivo": "f_000704.jpg",
+  "cambio": 18.98,
+  "mov_cara": 12.92
+ },
+ {
+  "t": 2112.0,
+  "archivo": "f_000705.jpg",
+  "cambio": 55.3,
+  "mov_cara": 4.7
+ },
+ {
+  "t": 2115.0,
+  "archivo": "f_000706.jpg",
+  "cambio": 34.03,
+  "mov_cara": 5.49
+ },
+ {
+  "t": 2118.0,
+  "archivo": "f_000707.jpg",
+  "cambio": 38.37,
+  "mov_cara": 5.8
+ },
+ {
+  "t": 2121.0,
+  "archivo": "f_000708.jpg",
+  "cambio": 35.07,
+  "mov_cara": 4.47
+ },
+ {
+  "t": 2124.0,
+  "archivo": "f_000709.jpg",
+  "cambio": 52.95,
+  "mov_cara": 8.28
+ },
+ {
+  "t": 2127.0,
+  "archivo": "f_000710.jpg",
+  "cambio": 55.94,
+  "mov_cara": 3.43
+ },
+ {
+  "t": 2130.0,
+  "archivo": "f_000711.jpg",
+  "cambio": 57.09,
+  "mov_cara": 4.32
+ },
+ {
+  "t": 2133.0,
+  "archivo": "f_000712.jpg",
+  "cambio": 97.91,
+  "mov_cara": 5.51
+ },
+ {
+  "t": 2136.0,
+  "archivo": "f_000713.jpg",
+  "cambio": 31.42,
+  "mov_cara": 3.25
+ },
+ {
+  "t": 2139.0,
+  "archivo": "f_000714.jpg",
+  "cambio": 56.02,
+  "mov_cara": 4.93
+ },
+ {
+  "t": 2142.0,
+  "archivo": "f_000715.jpg",
+  "cambio": 50.2,
+  "mov_cara": 3.21
+ },
+ {
+  "t": 2145.0,
+  "archivo": "f_000716.jpg",
+  "cambio": 53.97,
+  "mov_cara": 3.91
+ },
+ {
+  "t": 2148.0,
+  "archivo": "f_000717.jpg",
+  "cambio": 62.56,
+  "mov_cara": 3.89
+ },
+ {
+  "t": 2151.0,
+  "archivo": "f_000718.jpg",
+  "cambio": 65.43,
+  "mov_cara": 2.86
+ },
+ {
+  "t": 2154.0,
+  "archivo": "f_000719.jpg",
+  "cambio": 46.97,
+  "mov_cara": 3.76
+ },
+ {
+  "t": 2157.0,
+  "archivo": "f_000720.jpg",
+  "cambio": 76.1,
+  "mov_cara": 3.75
+ },
+ {
+  "t": 2160.0,
+  "archivo": "f_000721.jpg",
+  "cambio": 59.79,
+  "mov_cara": 2.75
+ },
+ {
+  "t": 2163.0,
+  "archivo": "f_000722.jpg",
+  "cambio": 75.86,
+  "mov_cara": 4.05
+ },
+ {
+  "t": 2166.0,
+  "archivo": "f_000723.jpg",
+  "cambio": 40.04,
+  "mov_cara": 3.72
+ },
+ {
+  "t": 2169.0,
+  "archivo": "f_000724.jpg",
+  "cambio": 37.29,
+  "mov_cara": 3.26
+ },
+ {
+  "t": 2172.0,
+  "archivo": "f_000725.jpg",
+  "cambio": 31.85,
+  "mov_cara": 2.49
+ },
+ {
+  "t": 2175.0,
+  "archivo": "f_000726.jpg",
+  "cambio": 38.3,
+  "mov_cara": 6.19
+ },
+ {
+  "t": 2178.0,
+  "archivo": "f_000727.jpg",
+  "cambio": 25.03,
+  "mov_cara": 3.77
+ },
+ {
+  "t": 2181.0,
+  "archivo": "f_000728.jpg",
+  "cambio": 16.92,
+  "mov_cara": 2.85
+ },
+ {
+  "t": 2184.0,
+  "archivo": "f_000729.jpg",
+  "cambio": 31.35,
+  "mov_cara": 2.66
+ },
+ {
+  "t": 2187.0,
+  "archivo": "f_000730.jpg",
+  "cambio": 86.36,
+  "mov_cara": 4.24
+ },
+ {
+  "t": 2190.0,
+  "archivo": "f_000731.jpg",
+  "cambio": 53.78,
+  "mov_cara": 5.48
+ },
+ {
+  "t": 2193.0,
+  "archivo": "f_000732.jpg",
+  "cambio": 24.43,
+  "mov_cara": 5.42
+ },
+ {
+  "t": 2196.0,
+  "archivo": "f_000733.jpg",
+  "cambio": 9.42,
+  "mov_cara": 4.21
+ },
+ {
+  "t": 2199.0,
+  "archivo": "f_000734.jpg",
+  "cambio": 37.67,
+  "mov_cara": 7.74
+ },
+ {
+  "t": 2202.0,
+  "archivo": "f_000735.jpg",
+  "cambio": 6.93,
+  "mov_cara": 6.78
+ },
+ {
+  "t": 2205.0,
+  "archivo": "f_000736.jpg",
+  "cambio": 37.13,
+  "mov_cara": 6.76
+ },
+ {
+  "t": 2208.0,
+  "archivo": "f_000737.jpg",
+  "cambio": 14.17,
+  "mov_cara": 9.47
+ },
+ {
+  "t": 2211.0,
+  "archivo": "f_000738.jpg",
+  "cambio": 0.6,
+  "mov_cara": 4.43
+ },
+ {
+  "t": 2214.0,
+  "archivo": "f_000739.jpg",
+  "cambio": 43.07,
+  "mov_cara": 4.63
+ },
+ {
+  "t": 2217.0,
+  "archivo": "f_000740.jpg",
+  "cambio": 26.94,
+  "mov_cara": 4.17
+ },
+ {
+  "t": 2220.0,
+  "archivo": "f_000741.jpg",
+  "cambio": 23.48,
+  "mov_cara": 3.08
+ },
+ {
+  "t": 2223.0,
+  "archivo": "f_000742.jpg",
+  "cambio": 33.86,
+  "mov_cara": 2.9
+ },
+ {
+  "t": 2226.0,
+  "archivo": "f_000743.jpg",
+  "cambio": 37.05,
+  "mov_cara": 3.83
+ },
+ {
+  "t": 2229.0,
+  "archivo": "f_000744.jpg",
+  "cambio": 34.92,
+  "mov_cara": 4.3
+ },
+ {
+  "t": 2232.0,
+  "archivo": "f_000745.jpg",
+  "cambio": 36.1,
+  "mov_cara": 5.96
+ },
+ {
+  "t": 2235.0,
+  "archivo": "f_000746.jpg",
+  "cambio": 42.75,
+  "mov_cara": 1.66
+ },
+ {
+  "t": 2238.0,
+  "archivo": "f_000747.jpg",
+  "cambio": 34.8,
+  "mov_cara": 3.58
+ },
+ {
+  "t": 2241.0,
+  "archivo": "f_000748.jpg",
+  "cambio": 39.99,
+  "mov_cara": 3.82
+ },
+ {
+  "t": 2244.0,
+  "archivo": "f_000749.jpg",
+  "cambio": 80.15,
+  "mov_cara": 3.65
+ },
+ {
+  "t": 2247.0,
+  "archivo": "f_000750.jpg",
+  "cambio": 107.31,
+  "mov_cara": 5.38
+ },
+ {
+  "t": 2250.0,
+  "archivo": "f_000751.jpg",
+  "cambio": 75.54,
+  "mov_cara": 5.86
+ },
+ {
+  "t": 2253.0,
+  "archivo": "f_000752.jpg",
+  "cambio": 70.9,
+  "mov_cara": 4.62
+ },
+ {
+  "t": 2256.0,
+  "archivo": "f_000753.jpg",
+  "cambio": 3.31,
+  "mov_cara": 2.05
+ },
+ {
+  "t": 2259.0,
+  "archivo": "f_000754.jpg",
+  "cambio": 0.29,
+  "mov_cara": 3.51
+ },
+ {
+  "t": 2262.0,
+  "archivo": "f_000755.jpg",
+  "cambio": 103.54,
+  "mov_cara": 5.93
+ },
+ {
+  "t": 2265.0,
+  "archivo": "f_000756.jpg",
+  "cambio": 16.16,
+  "mov_cara": 44.8
+ },
+ {
+  "t": 2268.0,
+  "archivo": "f_000757.jpg",
+  "cambio": 2.07,
+  "mov_cara": 0.03
+ },
+ {
+  "t": 2271.0,
+  "archivo": "f_000758.jpg",
+  "cambio": 0.9,
+  "mov_cara": 0.0
+ },
+ {
+  "t": 2274.0,
+  "archivo": "f_000759.jpg",
+  "cambio": 36.86,
+  "mov_cara": 20.78
+ }
+]

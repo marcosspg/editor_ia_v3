@@ -344,9 +344,13 @@ def api_proyecto():
     if (trabajo / "diario.json").exists():  # lo que pasa en cada momento (sin necesidad de proyecto)
         for b in cargar_json(trabajo / "diario.json"):
             diario.append([b["ini"], b["fin"], b.get("situacion", ""), b.get("interes", 1), b.get("accion", 0),
-                           " / ".join(b.get("visto", [])), b.get("dicho", ""), " / ".join(b.get("texto_pantalla", []))])
+                           " / ".join(b.get("visto", [])), b.get("dicho", ""), " / ".join(b.get("texto_pantalla", [])),
+                           ", ".join(f"{k} {v} s" for k, v in sorted(b.get("sonidos", {}).items(), key=lambda x: -x[1]))])
+    from editor import capitulos as caps
     return jsonify({
         "proyecto": p,
+        "capitulos": caps.cargar(trabajo),
+        "hay_capitulos_anterior": (trabajo / "capitulos_anterior.json").exists(),
         "diario": diario,
         "hay_ia": (trabajo / "proyecto_ia.json").exists(),
         "hay_anterior": (trabajo / "proyecto_anterior.json").exists(),
@@ -368,7 +372,46 @@ def api_proyecto_guardar():
         p = proy.guardar(cfg, {**actual, "regiones": cuerpo["regiones"]}, origen="usuario")
     except (KeyError, TypeError, ValueError) as e:
         return jsonify({"error": f"Proyecto no válido: {e}"}), 400
+    from editor import capitulos as caps
+    caps.escribir_texto(cfg)  # los tiempos de los capítulos en el montaje cambian con él
     return jsonify({"ok": True, "proyecto": p})
+
+
+# ---------------------------------------------------------------- Capítulos (los de YouTube; no cortan nada)
+@app.post("/api/capitulos")
+def api_capitulos_guardar():
+    from editor import capitulos as caps
+    cuerpo = request.get_json(force=True) or {}
+    cfg = config_proceso()
+    actual = caps.cargar(cfg["trabajo"]["ruta"]) or {}
+    try:
+        d = caps.guardar(cfg, {**actual, "base": cuerpo.get("base"), "capitulos": cuerpo.get("capitulos", [])}, origen="usuario")
+    except (KeyError, TypeError, ValueError) as e:
+        return jsonify({"error": f"Capítulos no válidos: {e}"}), 400
+    return jsonify({"ok": True, "capitulos": d, "texto": caps.texto_youtube(cfg, d)})
+
+
+@app.post("/api/capitulos/restaurar")
+def api_capitulos_restaurar():
+    """Vuelve a los capítulos retocados a mano que había antes de la última generación."""
+    from editor import capitulos as caps
+    from editor.util import cargar_json
+    cfg = config_proceso()
+    origen = cfg["trabajo"]["ruta"] / "capitulos_anterior.json"
+    if not origen.exists():
+        return jsonify({"error": "No hay capítulos anteriores"}), 404
+    d = caps.guardar(cfg, cargar_json(origen), origen="usuario")
+    return jsonify({"ok": True, "capitulos": d})
+
+
+@app.post("/api/capitulos/generar")
+def api_capitulos_generar():
+    if EJEC.activa():
+        return jsonify({"error": "Ya hay una ejecución en marcha"}), 409
+    base = (request.get_json(force=True) or {}).get("base")
+    args = [str(CONFIG)] + (["--base", base] if base in ("montaje", "sesion") else [])
+    EJEC.lanzar(args, programa=["-m", "editor.capitulos"], tipo="capitulos")
+    return jsonify({"ok": True})
 
 
 @app.post("/api/proyecto/restaurar")

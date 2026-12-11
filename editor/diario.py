@@ -4,6 +4,7 @@ from pathlib import Path
 
 import numpy as np
 
+from .describir import secuencias
 from .util import cargar_json, guardar_json, hms, info_entrada
 
 
@@ -23,18 +24,19 @@ def crear_diario(cfg: dict) -> None:
 
     transcripcion = cargar_json(trabajo / "transcripcion.json")
     audio = cargar_json(trabajo / "audio.json")
-    fotos = {f["archivo"]: f for f in cargar_json(trabajo / "fotogramas.json")}
-    por_archivo = {}  # si un fotograma se describió varias veces (reintentos), vale la última
+    fotos = sorted(cargar_json(trabajo / "fotogramas.json"), key=lambda f: f["t"])
+    # Descripciones por secuencias (describir.py): solo las de las secuencias actuales
+    validas = {x["id"] for x in secuencias(cfg, fotos)}
+    por_id = {}
     if (trabajo / "descripciones.jsonl").exists():
         for linea in (trabajo / "descripciones.jsonl").read_text(encoding="utf-8").splitlines():
             if linea.strip():
                 d = json.loads(linea)
-                if d.get("archivo") not in fotos:
-                    continue  # de una extracción anterior
-                d.update({k: fotos[d["archivo"]].get(k, 0) for k in ("cambio", "mov_cara")})
-                d["t"] = fotos[d["archivo"]]["t"]
-                por_archivo[d["archivo"]] = d
-    descripciones = sorted(por_archivo.values(), key=lambda d: d["t"])
+                if d.get("id") in validas:
+                    por_id[d["id"]] = d  # si se describió varias veces (reintentos), vale la última
+    descripciones = sorted(por_id.values(), key=lambda d: d["t"])
+    sonidos = cargar_json(trabajo / "sonidos.json")["categorias"] if (trabajo / "sonidos.json").exists() else {}
+    umbral_son = float(cfg.get("sonidos", {}).get("umbral", 0.3)) * 100
     palabras = [w for s in transcripcion for w in s["palabras"]]
     if "juego_exceso_db" not in audio:
         raise SystemExit("audio.json es de una versión anterior. Repite desde el paso de audio: --desde audio")
@@ -47,7 +49,9 @@ def crear_diario(cfg: dict) -> None:
         ini, fin = i * bloque, min((i + 1) * bloque, duracion)
         if fin - ini < 1:
             continue
-        dentro = [d for d in descripciones if ini <= d["t"] < fin]
+        # Cada secuencia cuenta en el bloque donde cae su punto medio
+        dentro = [d for d in descripciones if ini <= (d["t"] + d.get("t_fin", d["t"])) / 2 < fin]
+        en_fotos = [f for f in fotos if ini <= f["t"] < fin]
         texto = " ".join(w["p"] for w in palabras if ini <= w["ini"] < fin)
         mic = audio["micro_db"][int(ini):int(fin) + 1] or [-100]
         jue = audio["juego_db"][int(ini):int(fin) + 1] or [-100]
@@ -69,10 +73,13 @@ def crear_diario(cfg: dict) -> None:
             # Segundos del bloque con acción en el juego (disparos, golpes, explosiones) y la más fuerte
             "accion": sum(e >= umbral for e in exc),
             "accion_max": round(max(exc, default=0), 0),
+            # Segundos del bloque en que suena cada tipo de sonido del juego (sonidos.py)
+            "sonidos": {cat: seg for cat, v in sonidos.items()
+                        if (seg := sum(x >= umbral_son for x in v[int(ini):int(fin)]))},
             "_mic": float(np.percentile(mic, 90)),
             "_jue": float(np.max(jue)),
-            "_esc": max((d.get("cambio", 0) for d in dentro), default=0),
-            "_mov": max((d.get("mov_cara", 0) for d in dentro), default=0),
+            "_esc": max((f.get("cambio", 0) for f in en_fotos), default=0),
+            "_mov": max((f.get("mov_cara", 0) for f in en_fotos), default=0),
             "_palabras": len(texto.split()),
         })
 
@@ -93,6 +100,8 @@ def linea_diario(b: dict) -> str:
     partes = [f"[{hms(b['ini'])}-{hms(b['fin'])}] {b['situacion']} int={b['interes']} "
               f"ACCION={b.get('accion', 0)}s/{int(b['fin'] - b['ini'])}s fuerza={int(b.get('accion_max', 0))} "
               f"voz={b['voz']} juego={b['juego']} escena={b['escena']} reac={b['reaccion']}"]
+    if b.get("sonidos"):
+        partes.append("OYE: " + ", ".join(f"{k} {v}s" for k, v in sorted(b["sonidos"].items(), key=lambda x: -x[1])))
     if b["visto"]:
         partes.append("VE: " + " / ".join(b["visto"]))
     if b["texto_pantalla"]:

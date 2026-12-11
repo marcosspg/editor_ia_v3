@@ -1,0 +1,123 @@
+{
+ "version": 1,
+ "base": "sesion",
+ "editado": false,
+ "generado": "2026-12-07 15:23:51",
+ "guardado": "2026-12-07 15:23:51",
+ "capitulos": [
+  {
+   "id": "C001",
+   "inicio": 0.0,
+   "titulo": "Arrancamos con pocos amigos (cheaters)",
+   "resumen": "Avance de la sesión y objetivo inicial: hacernos ricos sin morir a manos de cheaters y policías."
+  },
+  {
+   "id": "C002",
+   "inicio": 60.0,
+   "titulo": "Vendemos y nos preparamos",
+   "resumen": "Pasamos por el perista y el mercado negro para vender cosas y desbloquear armas."
+  },
+  {
+   "id": "C003",
+   "inicio": 119.52,
+   "titulo": "Primeros saqueos y cargas",
+   "resumen": "Looteamos cajas fuertes y armarios, y recogemos cargas y objetos por la ciudad."
+  },
+  {
+   "id": "C004",
+   "inicio": 300.0,
+   "titulo": "Escapamos con 200.000 $",
+   "resumen": "Salimos de la ciudad con buen botín y desbloqueamos la mesa de colecciones en la base del desierto."
+  },
+  {
+   "id": "C005",
+   "inicio": 388.98,
+   "titulo": "Más loot y primera carga vendida",
+   "resumen": "Abrimos cajas fuertes, nos compramos una estantería y vendemos nuestra primera carga."
+  },
+  {
+   "id": "C006",
+   "inicio": 510.0,
+   "titulo": "Cargas de farmacia y radios",
+   "resumen": "Vamos a por la carga de la farmacia, vendemos y pillamos tres radios entre policías y robos."
+  },
+  {
+   "id": "C007",
+   "inicio": 690.0,
+   "titulo": "Montamos el laboratorio",
+   "resumen": "Abrimos cajas de joyas y bebidas, y con 200.000 $ construimos el laboratorio en la base."
+  },
+  {
+   "id": "C008",
+   "inicio": 837.68,
+   "titulo": "Nos persiguen y la policía nos salva",
+   "resumen": "Un jugador nos acosa por la calle hasta que interviene un policía."
+  },
+  {
+   "id": "C009",
+   "inicio": 899.79,
+   "titulo": "Compramos la furgoneta",
+   "resumen": "Desbloqueamos la furgoneta para llevar cuatro cargas y vendemos de dos en dos."
+  },
+  {
+   "id": "C010",
+   "inicio": 960.0,
+   "titulo": "Nos arrestan sin alarma",
+   "resumen": "Looteamos oficinas con llave morada y la policía nos arresta sin que haya sonado la alarma."
+  },
+  {
+   "id": "C011",
+   "inicio": 1080.0,
+   "titulo": "Morimos a manos de un campero",
+   "resumen": "Salimos con tres cargas pero un jugador nos mata y perdemos 200.000 $."
+  },
+  {
+   "id": "C012",
+   "inicio": 1200.0,
+   "titulo": "Nos siguen y nos matan (cheaters?)",
+   "resumen": "Un criminal parece saber siempre dónde estamos y nos elimina; nos quejamos de los cheats."
+  },
+  {
+   "id": "C013",
+   "inicio": 1379.89,
+   "titulo": "Un inmortal y vendemos por 1,6 millones",
+   "resumen": "Un jugador aparentemente inmortal nos fastidia, pero conseguimos vender y llegar a 1,6 millones."
+  },
+  {
+   "id": "C014",
+   "inicio": 1559.83,
+   "titulo": "Pasamos a Tier 2 y cambiamos de base",
+   "resumen": "Nos mudamos a una nueva parcela y empezamos a buscar a quién raidear."
+  },
+  {
+   "id": "C015",
+   "inicio": 1650.0,
+   "titulo": "Peleas imposibles y carga valiosa",
+   "resumen": "Nos quejamos de que cualquier pelea atrae a todos, y completamos un evento de carga valiosa."
+  },
+  {
+   "id": "C016",
+   "inicio": 1800.0,
+   "titulo": "Solo nos salen bidones",
+   "resumen": "Gestionamos la base, mejoramos equipo y nos eliminan unos spinbots."
+  },
+  {
+   "id": "C017",
+   "inicio": 1950.0,
+   "titulo": "Raideamos una base",
+   "resumen": "Con decodificadores y fusibles entramos en la base de un jugador y le robamos."
+  },
+  {
+   "id": "C018",
+   "inicio": 2130.0,
+   "titulo": "Vendemos y apostamos todo en la ruleta",
+   "resumen": "Vendemos varias veces y lo apostamos todo a impar en el casino de Lenny."
+  },
+  {
+   "id": "C019",
+   "inicio": 2206.92,
+   "titulo": "Resultado final: 2 millones y condena",
+   "resumen": "Procesamos lo que queda, sacamos 2,1 millones y vemos la ficha policial con 8 años de condena."
+  }
+ ]
+}

@@ -5,3 +5,5 @@ flask>=3.0
 # Whisper en GPU (Windows): librerías CUDA 12 para CTranslate2
 nvidia-cublas-cu12
 nvidia-cudnn-cu12==9.*
+# Clasificador de sonidos del juego (paso «sonidos»; opcional). torch con CUDA: ver pytorch.org
+transformers

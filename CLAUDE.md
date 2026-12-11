@@ -39,8 +39,9 @@ el botón Renderizar).
 | transcribir | editor/transcribir.py | transcripcion.json (faster-whisper, marcas por palabra) |
 | audio | editor/audio.py | audio.json (dBFS por segundo + `juego_exceso_db`: dB que el impulso más fuerte de cada segundo destaca sobre el fondo = acción: disparos, golpes) |
 | fotogramas | editor/fotogramas.py | fotogramas/ + fotogramas.json (cambio de escena, mov_cara) |
-| describir | editor/describir.py | descripciones.jsonl (Ollama visión, reanudable) |
-| diario | editor/diario.py | diario.json/.txt (bloques de 30 s, métricas 0-9 por percentil) |
+| describir | editor/describir.py | descripciones.jsonl (Ollama visión, reanudable): por SECUENCIAS de ~`[vision] secuencia_s` (también se parten en un cambio de escena fuerte), `imagenes` fotogramas repartidos en una sola petición. El id de cada secuencia depende de sus fotogramas y la config; las que no coinciden se descartan |
+| sonidos | editor/sonidos.py | sonidos.json: probabilidad 0-100 por segundo de cada categoría (disparos, sirena, coche…) con AST de AudioSet (`transformers`, GPU), ventanas de 2 s cada 1 s (vale la menor de las dos que cubren un segundo). Sin `transformers`, avisa y sigue |
+| diario | editor/diario.py | diario.json/.txt (bloques de 30 s, métricas 0-9 por percentil; `sonidos` = s por categoría ≥ `[sonidos] umbral` -> «OYE:») |
 | pasada1 | editor/montaje.py | pasada1/tramo_*.json + analisis.json (capítulos + momentos candidatos M001…, según las instrucciones; `sin_recorte` = no quitar tiempos muertos) |
 | pasada2 | editor/montaje.py | seleccion.json (la IA elige IDs; bucle de corrección de duración + ajuste automático) |
 | cortes | editor/ajustar.py | proyecto.json (+ cortes.json, montaje_resumen.txt, montaje.edl): amplía a frases enteras y quita tiempos muertos (sin voz ni acción > `tiempo_muerto_s`) |
@@ -50,6 +51,10 @@ el botón Renderizar).
 - Proveedor de montaje por defecto: `claude_code`, que llama a `claude -p` (CLI de Claude Code) y gasta la suscripción
   del usuario, no créditos de API. El usuario no quiere pagar la API aparte. Se quita `ANTHROPIC_API_KEY` del entorno
   del subproceso para que no se facture a la API.
+- describir y sonidos cuentan como hechos si ya existe diario.json (análisis viejos: no se rehacen solos; ↻ desde ellos).
+- Por qué secuencias: describir cada fotograma suelto (1 cada 1,5 s en directo) era lento, el interés = máximo del
+  bloque se disparaba con un solo fotograma mal visto y una imagen fija no distingue apuntar de disparar.
+  describir y sonidos probados con Ollama y transformers simulados; falta medir tiempos y calidad reales.
 - Se probó de punta a punta con un vídeo sintético, con Whisper, Ollama y Claude simulados. Lo que falta por probar son los modelos reales.
 
 ## Proyectos
@@ -90,6 +95,26 @@ grabados; esto es otra forma de llegar al mismo `trabajo/`.
   la pestaña Momento. El prompt + ▶ Analizar crean el proyecto como siempre.
 - Probado: captura real con los dispositivos de este PC; preparar con datos sintéticos (2 vídeos OBS, reloj con 1,7 s
   de error -> sincronizado a 0 ms), Whisper y Ollama reales hasta el diario.
+
+## Capítulos de YouTube (`editor/capitulos.py`, pestaña Capítulos)
+Herramienta aparte de la edición: titula los tramos del vídeo cada vez que cambia el contexto (no cada X min, a alto
+nivel). No corta nada. `python -m editor.capitulos proyecto.toml [--base montaje|sesion]` (si falta el diario, ejecuta
+antes `editar.py --hasta diario`). Config `[capitulos] base, cantidad (0 = auto ≈ 2,2-3,2·√min), instrucciones`.
+- Base «montaje» (lo que se sube; cronología = regiones partidas por bloques del diario, con saltos del original para
+  detectar avances) o «sesion» (el diario). Si el texto no cabe en el modelo, agrupa tramos.
+- `trabajo/capitulos.json`: inicio de cada capítulo en tiempo ORIGINAL (global); el fin es el inicio del siguiente y el
+  primero va siempre a 0. Así siguen al contenido si se retoca el montaje (`montaje_de_global`/`global_de_montaje`,
+  iguales en app.js). `capitulos.txt` (formato YouTube: MM:SS, o H:MM:SS si dura ≥ 1 h) se reescribe al guardar el
+  proyecto o los capítulos. `capitulos_anterior.json` = los retocados a mano antes de regenerar.
+- Tras la IA: inicios a ≤5 s de un corte se pegan al corte; si no, fuera de la frase; se quitan los de < 10 s.
+- Interfaz: carril «📑 Capítulos» encima del vídeo (modo Edición); clic = ir, doble clic = título, arrastrar el borde
+  izquierdo = mover el inicio (se pega a cortes y frases; Alt no), C = nuevo en el cabezal, Supr en la pestaña =
+  quitar. Deshacer/rehacer comparten historia con las regiones. API: `POST /api/capitulos`, `/api/capitulos/generar`,
+  `/api/capitulos/restaurar`; `GET /api/proyecto` incluye `capitulos`.
+- Probado (Chrome por CDP, vídeo sintético, IA simulada con un `claude` falso): generar, arrastrar, renombrar, C,
+  Ctrl+Z/Y, guardar, recortar el montaje (los tiempos se recalculan) y restaurar.
+- En «Vídeo completo» con un montaje que no es cronológico (avance al principio), los capítulos del montaje no
+  pueden verse seguidos: se ven bien en «Solo lo incluido».
 
 ## Interfaz visual (`interfaz.py`, Flask)
 `python interfaz.py [config.toml]` → http://localhost:5000. Archivos: `interfaz.py` (API: config, info, fotograma,

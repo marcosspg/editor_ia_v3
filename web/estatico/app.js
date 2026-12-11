@@ -19,7 +19,8 @@ const App = (() => {
 
   const add = (padre, ...hijos) => padre.append(...hijos.flat().filter((h) => h !== null && h !== undefined && h !== false));
 
-  const ALTO = { regla: 24, v: 60, a: 46, d: 52 };  // alturas de la regla y las pistas (deben coincidir con el CSS)
+  const ALTO = { regla: 24, c: 30, v: 60, a: 46, d: 52 };  // alturas de la regla y las pistas (deben coincidir con el CSS)
+  const Y_PISTAS = ALTO.regla + ALTO.c;  // donde empiezan las pistas de vídeo y audio (encima van los capítulos)
 
   const st = {
     datos: {}, videos: [], externos: {}, pasos: [], zoom: 0, pxs: 1,
@@ -27,6 +28,8 @@ const App = (() => {
     modo: "fuentes", t: 0, tModo: { fuentes: 0, edicion: 0 },
     ed: { datos: null, regiones: [], vista: "completo", sel: null, hist: [], fut: [], sucio: false, cache: null, total: 0, arrastre: false },
     dir: { estado: null, disp: null, temp: null, ultimoT: null },
+    // Capítulos (YouTube): inicio de cada uno en tiempo ORIGINAL; base = "montaje" | "sesion" (a qué vídeo se refieren)
+    cap: { lista: [], base: null, sel: null, sucio: false, anterior: false, generado: "", clic: null },
   };
 
   // ------------------------------------------------------------ utilidades
@@ -64,8 +67,10 @@ const App = (() => {
   }
 
   function actualizarAviso() {
-    $("#aviso-cambios").classList.toggle("oculto", !(st.sucio || st.ed.sucio));
+    $("#aviso-cambios").classList.toggle("oculto", !hayCambios());
   }
+  const hayCambios = () => st.sucio || st.ed.sucio || st.cap.sucio;
+  function marcarCapSucio(v = true) { st.cap.sucio = v; actualizarAviso(); }
   function marcarSucio(v = true) { st.sucio = v; actualizarAviso(); }
   function marcarEdSucio(v = true) { st.ed.sucio = v; actualizarAviso(); }
 
@@ -112,7 +117,12 @@ const App = (() => {
       st.ed.datos = d;
       st.ed.regiones = d.proyecto ? structuredClone(d.proyecto.regiones) : [];
       st.ed.hist = []; st.ed.fut = []; st.ed.cache = null;
+      const c = d.capitulos;
+      Object.assign(st.cap, { lista: c ? structuredClone(c.capitulos) : [], base: c?.base || null, generado: c?.generado || "",
+        anterior: !!d.hay_capitulos_anterior });
+      if (!st.cap.lista.some((x) => x.id === st.cap.sel)) st.cap.sel = null;
       marcarEdSucio(false);
+      marcarCapSucio(false);
       if (elegirModo && hayAnalisis()) { if (enEdicion()) pintarTodo(); else cambiarModo("edicion"); return; }
     } catch (e) {
       st.ed.datos = null;
@@ -247,6 +257,8 @@ const App = (() => {
     et.textContent = !b ? "" : b.tipo === "a" ? `${hms(globalEn(st.t))}${mo ? " · " + (mo[5] || mo[2] || "") : ""}`.slice(0, 140)
       : b.tipo === "x" ? `EXCLUIDO · original ${hms(globalEn(st.t))}`
       : `Región ${b.i + 1}/${st.ed.regiones.length} · original ${hms(globalEn(st.t))}`;
+    const cx = b && capsVista().find((x) => st.t >= x.t0 && st.t < x.t1);
+    if (cx) et.textContent += ` · 📑 ${cx.n + 1}. ${cx.c.titulo}`;
   }
 
   // Mueve el cabezal. Si se está reproduciendo y lo mueve el usuario, la reproducción sigue desde ahí.
@@ -527,7 +539,7 @@ const App = (() => {
   }
 
   // ------------------------------------------------------------ modo Edición: dibujo
-  const altoEdicion = () => ALTO.regla + ALTO.v + 2 * ALTO.a + ALTO.d;
+  const altoEdicion = () => Y_PISTAS + ALTO.v + 2 * ALTO.a + ALTO.d;
   const duracionMontaje = () => st.ed.regiones.reduce((a, r) => a + (r.fin - r.inicio), 0);
   const colorGrupo = (g) => g == null ? "hsl(200 35% 38%)" : `hsl(${(g * 47) % 360} 42% 36%)`;
 
@@ -542,7 +554,9 @@ const App = (() => {
     const ent = sec("entrada");
     const cab = $("#cabeceras");
     cab.innerHTML = "";
+    const infoCap = !st.cap.lista.length || !capVisibles() ? "C = nuevo" : capBase() === "montaje" ? "del montaje" : "del vídeo completo";
     cab.append(
+      el("div", { class: "cabecera c" }, el("b", {}, "📑 Capítulos"), el("span", { class: "tenue" }, infoCap)),
       el("div", { class: "cabecera v" }, el("b", {}, "V1 · Vídeo"), el("span", { class: "tenue" }, "arrastra bordes y regiones")),
       el("div", { class: "cabecera" }, el("b", {}, "🎙 Micro"), el("span", { class: "tenue" }, `${ent.micro ?? ""} · barras = frases`)),
       el("div", { class: "cabecera" }, el("b", {}, "🎮 Juego"), el("span", { class: "tenue" }, `${ent.juego ?? ""} · naranja = acción`)),
@@ -561,12 +575,12 @@ const App = (() => {
           const loc = localizarGlobal(b.ini + ((k + 0.5) / nm) * b.dur);
           if (loc) minis.append(el("img", { loading: "lazy", src: `/api/fotograma?ruta=${encodeURIComponent(loc.v.ruta)}&t=${loc.t.toFixed(1)}&ancho=160` }));
         }
-        capa.append(el("div", { class: "fondo-a", style: `left:${left}px;width:${w}px;height:${ALTO.v}px` }, minis));
+        capa.append(el("div", { class: "fondo-a", style: `left:${left}px;top:${Y_PISTAS}px;width:${w}px;height:${ALTO.v}px` }, minis));
         continue;
       }
       if (b.tipo === "x") {
         capa.append(el("div", {
-          class: "hueco-x", style: `left:${left}px;width:${w}px;height:${alto - ALTO.regla}px`,
+          class: "hueco-x", style: `left:${left}px;top:${Y_PISTAS}px;width:${w}px;height:${alto - Y_PISTAS}px`,
           title: `Excluido: ${hms(b.dur)} (original ${hms(b.ini)} – ${hms(b.fin)})`,
         }, w > 60 ? el("button", { class: "incluir", "data-incluir": "1" }, "+ incluir") : null));
         continue;
@@ -589,10 +603,21 @@ const App = (() => {
       const asaF = el("i", { class: "asa asa-f" + (cortaFrase(r.fin) ? " corta" : ""), "data-lado": "f" });
       capa.append(el("div", {
         class: "reg" + (st.ed.sel === r.id ? " sel" : ""), "data-id": r.id,
-        style: `left:${left}px;width:${w}px;height:${alto - ALTO.regla}px`,
+        style: `left:${left}px;top:${Y_PISTAS}px;width:${w}px;height:${alto - Y_PISTAS}px`,
         title: `${b.i + 1}. ${r.descripcion || "Región"}\nOriginal ${hmsd(r.inicio)} – ${hmsd(r.fin)} (${(r.fin - r.inicio).toFixed(1)} s)` +
           (r.motivo ? `\n↳ ${r.motivo}` : ""),
       }, v, asaI, asaF));
+    }
+    const T = totalBase();
+    for (const x of capsVista()) {
+      const left = x.t0 * st.pxs, w = Math.max(2, (x.t1 - x.t0) * st.pxs);
+      capa.append(el("div", {
+        class: "cap" + (st.cap.sel === x.c.id ? " sel" : ""), "data-cap": x.c.id,
+        style: `left:${left}px;width:${w}px;top:${ALTO.regla}px;height:${ALTO.c}px;--c:${colorCapitulo(x.n)}`,
+        title: `${x.n + 1}. ${marcaYT(x.b0, T)} – ${marcaYT(x.b1, T)}  ${x.c.titulo}${x.c.resumen ? "\n" + x.c.resumen : ""}` +
+          "\nClic: ir al capítulo · doble clic: cambiar el título" + (x.n ? " · arrastra el borde izquierdo para mover su inicio" : ""),
+      }, el("span", { class: "cap-txt" }, el("b", {}, marcaYT(x.b0, T)), " ", x.c.titulo || "Sin título"),
+      x.n > 0 ? el("i", { class: "asa-cap" }) : null));
     }
     dibujarCanvas();
   }
@@ -628,7 +653,7 @@ const App = (() => {
     ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
     ctx.clearRect(0, 0, W, H);
     const sl = cuerpo.scrollLeft, pxs = st.pxs, t0 = sl / pxs, t1 = (sl + W) / pxs;
-    const yV = ALTO.regla, yM = yV + ALTO.v, yJ = yM + ALTO.a, yD = yJ + ALTO.a;
+    const yV = Y_PISTAS, yM = yV + ALTO.v, yJ = yM + ALTO.a, yD = yJ + ALTO.a;
 
     // Regla (tiempo del montaje)
     ctx.fillStyle = "#1f2026"; ctx.fillRect(0, 0, W, ALTO.regla);
@@ -639,9 +664,16 @@ const App = (() => {
       ctx.beginPath(); ctx.moveTo(x, 0); ctx.lineTo(x, ALTO.regla); ctx.stroke();
       ctx.fillText(hms(s), x + 3, 14);
     }
+    // Carril de los capítulos (los capítulos son elementos encima del canvas)
+    ctx.fillStyle = "#1b1c22"; ctx.fillRect(0, ALTO.regla, W, ALTO.c);
+    if (!capsVista().length) {
+      ctx.fillStyle = "#6b6e7a"; ctx.font = "11px Segoe UI, sans-serif";
+      ctx.fillText(st.cap.lista.length ? "Estos capítulos son de un montaje: crea el proyecto de edición para verlos"
+        : "Sin capítulos · pestaña Capítulos → ✨ Generar, o C para añadir uno en el cabezal", 8, ALTO.regla + 19);
+    }
     // Separadores de pistas
     ctx.fillStyle = "#2a2c34";
-    [yM, yJ, yD, H - 1].forEach((y) => ctx.fillRect(0, y - 1, W, 1));
+    [yV, yM, yJ, yD, H - 1].forEach((y) => ctx.fillRect(0, y - 1, W, 1));
 
     const au = st.ed.datos?.audio || {};
     const mic = au.micro_db || [], jue = au.juego_db || [], exc = au.juego_exceso_db || [];
@@ -759,6 +791,7 @@ const App = (() => {
       el("div", { class: "dato" }, el("span", {}, "Situación"), el("span", {}, m[2] || "?")),
       el("div", { class: "dato" }, el("span", {}, "Interés (visión)"), el("span", {}, "●".repeat(interes) + "○".repeat(5 - interes))),
       el("div", { class: "dato" }, el("span", {}, "Acción en el audio del juego"), el("span", {}, `${m[4]} s de ${Math.round(dur)} s`)),
+      m[8] ? el("div", { class: "dato" }, el("span", {}, "Se oye"), el("span", {}, m[8])) : null,
       el("h3", {}, "Lo que se ve"), el("div", { class: "ayuda" }, m[5] || "—"),
       m[7] ? el("div", { class: "ayuda" }, "En pantalla: " + m[7]) : null,
       el("h3", {}, "Lo que dices"), el("div", { class: "ayuda" }, m[6] ? `«${m[6]}»` : "—"));
@@ -778,27 +811,197 @@ const App = (() => {
   // ¿Un corte en g partiría una frase? (con un pequeño margen)
   const cortaFrase = (g) => { const f = fraseEn(g); return !!f && g > f[0] + 0.05 && g < f[1] - 0.05; };
 
+  // ------------------------------------------------------------ capítulos (los de YouTube: no cortan nada)
+  // Cada capítulo guarda su INICIO en tiempo original de la sesión y se muestra en el tiempo de su «base»: el montaje
+  // (lo que se sube) o el vídeo completo. Si se retoca el montaje, siguen a su contenido. Igual que editor/capitulos.py.
+  const capBase = () => st.cap.base || (hayProyecto() ? "montaje" : "sesion");
+  const capVisibles = () => !!st.ed.datos && (capBase() === "sesion" || hayProyecto());
+  const colorCapitulo = (n) => `hsl(${(n * 67 + 215) % 360} 42% 33%)`;
+  function montajeDeGlobal(g) {
+    let acc = 0, sig = null;
+    for (const r of st.ed.regiones) {
+      if (g >= r.inicio - 1e-3 && g < r.fin) return acc + Math.max(0, g - r.inicio);
+      if (r.inicio >= g && (!sig || r.inicio < sig[0])) sig = [r.inicio, acc];
+      acc += r.fin - r.inicio;
+    }
+    return sig ? sig[1] : acc;
+  }
+  function globalDeMontaje(m) {
+    let acc = 0;
+    for (const r of st.ed.regiones) {
+      const d = r.fin - r.inicio;
+      if (m < acc + d) return r.inicio + Math.max(0, m - acc);
+      acc += d;
+    }
+    return st.ed.regiones.at(-1)?.fin ?? 0;
+  }
+  const baseDeGlobal = (g) => (capBase() === "montaje" ? montajeDeGlobal(g) : g);
+  const globalDeBase = (b) => (capBase() === "montaje" ? globalDeMontaje(b) : b);
+  const totalBase = () => (capBase() === "montaje" ? duracionMontaje() : st.ed.datos?.duracion || totalFuentes());
+
+  // Tiempo original -> tiempo de la línea de tiempo (si no se ve en la vista actual, lo siguiente que se ve)
+  function tDeGlobal(g) {
+    let sig = null;
+    for (const b of bloques()) {
+      if (g >= b.ini && g < b.fin) return b.x0 + (g - b.ini);
+      if (b.ini >= g && (!sig || b.ini < sig.ini)) sig = b;
+    }
+    return sig ? sig.x0 : st.ed.total;
+  }
+  const tDeBase = (b) => (capBase() === "montaje" && st.ed.vista === "edicion" ? b : tDeGlobal(globalDeBase(b)));
+
+  // Los capítulos en orden, con su inicio/fin en su base (b0, b1) y en la línea de tiempo (t0, t1)
+  function capsVista() {
+    if (!capVisibles() || !st.cap.lista.length) return [];
+    bloques();
+    const L = st.cap.lista.map((c) => ({ c, b0: baseDeGlobal(c.inicio) })).sort((a, b) => a.b0 - b.b0);
+    L[0].b0 = 0;  // YouTube: el primero empieza en 00:00
+    const T = totalBase(), fin = capBase() === "montaje" ? tDeBase(T) : st.ed.total;
+    L.forEach((x, i) => { x.n = i; x.b1 = i + 1 < L.length ? L[i + 1].b0 : T; x.t0 = tDeBase(x.b0); });
+    L.forEach((x, i) => { x.t1 = i + 1 < L.length ? L[i + 1].t0 : fin; });
+    return L;
+  }
+
+  // Formato de YouTube: MM:SS si el vídeo dura menos de una hora; si no, H:MM:SS
+  function marcaYT(s, total) {
+    s = Math.max(0, Math.floor(s));
+    const p2 = (n) => String(n).padStart(2, "0");
+    return total >= 3600 ? `${Math.floor(s / 3600)}:${p2(Math.floor(s % 3600 / 60))}:${p2(s % 60)}` : `${p2(Math.floor(s / 60))}:${p2(s % 60)}`;
+  }
+  const textoCapitulos = () => { const T = totalBase(); return capsVista().map((x) => `${marcaYT(x.b0, T)} - ${x.c.titulo.trim() || "Sin título"}`).join("\n"); };
+  const durTxt = (d) => d >= 60 ? `${Math.floor(d / 60)} min ${Math.round(d % 60)} s` : `${Math.round(d)} s`;
+
+  function trasCambioCap(repintarInspector = true) {
+    marcarCapSucio();
+    pintarLinea();
+    if (repintarInspector) pintarInspector();
+    etiquetaVisor();
+  }
+
+  function enfocarTituloCapitulo(id) {
+    const inp = document.querySelector(`.cap-fila[data-id="${id}"] .cap-titulo`);
+    if (inp) { inp.focus(); inp.select(); inp.scrollIntoView({ block: "nearest" }); }
+  }
+
+  function seleccionarCapitulo(id, irAlInicio = false) {
+    const doble = st.cap.clic?.id === id && Date.now() - st.cap.clic.t < 450;
+    st.cap.clic = { id, t: Date.now() };
+    if (!enEdicion()) cambiarModo("edicion");
+    st.cap.sel = id;
+    st.pestana = "capitulos";
+    pintarLinea();
+    pintarInspector();
+    const x = capsVista().find((v) => v.c.id === id);
+    if (x && irAlInicio) irA(x.t0, true, true);
+    if (doble) enfocarTituloCapitulo(id);
+    else document.querySelector(`.cap-fila[data-id="${id}"]`)?.scrollIntoView({ block: "nearest" });
+  }
+
+  function anadirCapitulo() {
+    if (!enEdicion() || !capVisibles()) return tostada("Los capítulos se añaden en el modo Edición", true);
+    if (!st.cap.base) st.cap.base = capBase();
+    const g = globalEn(st.t), b = baseDeGlobal(g);
+    if (capsVista().some((x) => Math.abs(x.b0 - b) < 1)) return tostada("Ya empieza un capítulo aquí");
+    guardarHistoria();
+    const c = { id: nuevoId(), inicio: st.cap.lista.length ? g : globalDeBase(0), titulo: "Nuevo capítulo", resumen: "" };
+    st.cap.lista.push(c);
+    st.cap.sel = c.id;
+    st.pestana = "capitulos";
+    trasCambioCap();
+    enfocarTituloCapitulo(c.id);
+  }
+
+  function quitarCapitulo(id = st.cap.sel) {
+    const i = st.cap.lista.findIndex((c) => c.id === id);
+    if (i < 0) return tostada("Selecciona primero un capítulo");
+    guardarHistoria();
+    st.cap.lista.splice(i, 1);
+    st.cap.sel = null;
+    trasCambioCap();
+    tostada("Capítulo quitado: su tramo pasa al capítulo anterior");
+  }
+
+  // Mueve el inicio de un capítulo (tiempo de su base): el final del anterior se mueve con él
+  function moverInicioCapitulo(id, b) {
+    const L = capsVista(), k = L.findIndex((x) => x.c.id === id);
+    if (k < 0) return;
+    if (k === 0) { pintarInspector(); return tostada("El primer capítulo empieza siempre en 00:00 (YouTube lo exige)"); }
+    guardarHistoria();
+    L[k].c.inicio = globalDeBase(limitar(b, L[k - 1].b0 + 1, L[k].b1 - 1));
+    trasCambioCap();
+  }
+  function moverFinCapitulo(id, b) {  // el final de un capítulo es el inicio del siguiente
+    const L = capsVista(), k = L.findIndex((x) => x.c.id === id);
+    if (k < 0 || k === L.length - 1) { pintarInspector(); return tostada("El último capítulo acaba con el vídeo"); }
+    moverInicioCapitulo(L[k + 1].c.id, b);
+  }
+
+  // Arrastrar el borde izquierdo de un capítulo: se pega a los cortes entre regiones y a los silencios entre frases
+  function arrastrarCapitulo(ev, id) {
+    const L = capsVista(), k = L.findIndex((x) => x.c.id === id);
+    if (k <= 0) return;
+    const c = L[k].c, x0 = ev.clientX, t0 = L[k].t0, ini0 = c.inicio, T = totalBase();
+    const bMin = L[k - 1].b0 + 1, bMax = L[k].b1 - 1;
+    const puntos = bloques().filter((b) => b.tipo === "r").map((b) => b.x0);
+    for (const f of st.ed.datos.frases || []) puntos.push(tDeGlobal(f[2]));
+    guardarHistoria();
+    st.cap.sel = id;
+    let cambiado = false;
+    const mover = (e) => {
+      let t = t0 + (e.clientX - x0) / st.pxs;
+      if (!e.altKey) {
+        const radio = 8 / st.pxs;
+        let mejor = null;
+        for (const p of puntos) if (Math.abs(p - t) <= radio && (mejor === null || Math.abs(p - t) < Math.abs(mejor - t))) mejor = p;
+        if (mejor !== null) t = mejor;
+      }
+      const b = limitar(baseDeGlobal(globalEn(t)), bMin, bMax);
+      c.inicio = globalDeBase(b);
+      cambiado = cambiado || c.inicio !== ini0;
+      pintarLinea();
+      tip(e, `Capítulo ${k + 1} empieza en ${marcaYT(b, T)} · ${c.titulo}\nAlt: sin pegar a cortes ni frases`);
+    };
+    const soltar = () => {
+      removeEventListener("pointermove", mover);
+      removeEventListener("pointerup", soltar);
+      tip(null);
+      if (!cambiado) { st.ed.hist.pop(); pintarLinea(); pintarInspector(); return; }
+      trasCambioCap();
+    };
+    addEventListener("pointermove", mover);
+    addEventListener("pointerup", soltar);
+  }
+
   // ------------------------------------------------------------ modo Edición: cambios
+  // La historia (deshacer/rehacer) guarda a la vez las regiones del montaje y los capítulos
+  const instantanea = () => JSON.stringify({ r: st.ed.regiones, c: st.cap.lista });
   function guardarHistoria() {
-    st.ed.hist.push(JSON.stringify(st.ed.regiones));
+    st.ed.hist.push(instantanea());
     if (st.ed.hist.length > 200) st.ed.hist.shift();
     st.ed.fut = [];
   }
+  function restaurarInstantanea(txt) {
+    const a = JSON.parse(instantanea()), d = JSON.parse(txt);
+    st.ed.regiones = d.r;
+    st.cap.lista = d.c;
+    if (JSON.stringify(a.r) !== JSON.stringify(d.r)) marcarEdSucio();
+    if (JSON.stringify(a.c) !== JSON.stringify(d.c)) marcarCapSucio();
+  }
   function deshacer() {
     if (!st.ed.hist.length) return tostada("Nada que deshacer");
-    st.ed.fut.push(JSON.stringify(st.ed.regiones));
-    st.ed.regiones = JSON.parse(st.ed.hist.pop());
-    trasCambio();
+    st.ed.fut.push(instantanea());
+    restaurarInstantanea(st.ed.hist.pop());
+    trasCambio(true, false);
   }
   function rehacer() {
     if (!st.ed.fut.length) return tostada("Nada que rehacer");
-    st.ed.hist.push(JSON.stringify(st.ed.regiones));
-    st.ed.regiones = JSON.parse(st.ed.fut.pop());
-    trasCambio();
+    st.ed.hist.push(instantanea());
+    restaurarInstantanea(st.ed.fut.pop());
+    trasCambio(true, false);
   }
-  function trasCambio(repintarInspector = true) {
+  function trasCambio(repintarInspector = true, marcar = true) {
     invalidar();
-    marcarEdSucio();
+    if (marcar) marcarEdSucio();
     if (rep.activo) pausar();
     pintarLinea();
     if (repintarInspector) pintarInspector();
@@ -988,6 +1191,12 @@ const App = (() => {
     cuerpo.addEventListener("pointerdown", (ev) => {
       if (ev.button !== 0 || !st.videos.length) return;
       if (enEdicion()) {
+        const cap = ev.target.closest(".cap");
+        if (cap) {
+          ev.preventDefault();
+          if (ev.target.closest(".asa-cap")) arrastrarCapitulo(ev, cap.dataset.cap); else seleccionarCapitulo(cap.dataset.cap, true);
+          return;
+        }
         const asa = ev.target.closest(".asa"), reg = ev.target.closest(".reg");
         if (ev.target.dataset?.incluir) {
           const rc = cuerpo.getBoundingClientRect();
@@ -1144,6 +1353,11 @@ const App = (() => {
       ["h", "Visión (Ollama)"],
       ["vision", "url", "URL de Ollama", "text"],
       ["vision", "modelo", "Modelo de visión", "text", "qwen2.5vl:7b, gemma3:12b, llava:13b…"],
+      ["vision", "secuencia_s", "Describir cada (s)", "number", "Se describen secuencias de fotogramas, no fotogramas sueltos: una cada tantos segundos (o en cada cambio de escena fuerte).", 10],
+      ["vision", "imagenes", "Imágenes por secuencia", "number", "Fotogramas que ve el modelo de una vez para entender el movimiento. Más = mejor pero más lento.", 4],
+      ["h", "Sonidos del juego"],
+      ["sonidos", "activado", "Reconocer sonidos (disparos, sirenas, coches…)", "check", "Clasificador de AudioSet sobre el audio del juego. Necesita pip install transformers.", true],
+      ["sonidos", "umbral", "Umbral (0-1)", "number", "Probabilidad mínima para dar un sonido por oído. Más alto = solo lo claro.", 0.3],
     ],
     montaje: [
       ["h", "Modelo de montaje"],
@@ -1178,13 +1392,14 @@ const App = (() => {
 
   const pestanas = () => [
     ["prompt", "Prompt"], ...(enEdicion() ? [["momento", "Momento"], ...(hayProyecto() ? [["region", "Región"]] : [])] : []),
+    ["capitulos", "Capítulos"],
     ["directo", st.dir.estado?.activa ? "● Directo" : "Directo"], ["entrada", "Entrada"], ["facecam", "Facecam"],
     ["ia", "IA"], ["montaje", "Montaje"], ["cortes", "Cortes"], ["render", "Render"], ["proceso", "Proceso"],
   ];
 
   function campo([s, k, etq, tipo, ayuda, ops], alCambiar) {
     if (s === "h") return el("h3", {}, k);
-    const val = sec(s)[k];
+    const val = sec(s)[k] ?? (tipo === "select" ? undefined : ops);  // en los demás tipos, ops = valor por defecto
     const cambiar = (v) => { sec(s)[k] = v; marcarSucio(); alCambiar?.(v); };
     let input;
     if (tipo === "select") {
@@ -1218,7 +1433,7 @@ const App = (() => {
       nav.append(el("button", { class: st.pestana === id ? "sel" : "", onclick: () => { st.pestana = id; pintarInspector(); } }, txt));
     const p = $("#panel");
     p.innerHTML = "";
-    const f = { prompt: panelPrompt, region: panelRegion, momento: panelMomento, directo: panelDirecto, entrada: panelEntrada,
+    const f = { prompt: panelPrompt, region: panelRegion, momento: panelMomento, capitulos: panelCapitulos, directo: panelDirecto, entrada: panelEntrada,
       facecam: panelFacecam, proceso: panelProceso }[st.pestana];
     if (f) f(p); else CAMPOS[st.pestana].forEach((c) => add(p, campo(c)));
   }
@@ -1304,6 +1519,123 @@ const App = (() => {
       el("div", {}, el("span", { class: "tecla" }, "Ctrl+Z"), el("span", { class: "tecla" }, "Ctrl+Y"), "deshacer / rehacer"),
       el("div", {}, el("span", { class: "tecla" }, "Alt"), "al arrastrar un borde: no pegarlo a las frases"),
       el("div", {}, "Arrastra una región para cambiarla de orden; sus bordes, para ampliarla o recortarla.")));
+  }
+
+  function panelCapitulos(p) {
+    const cp = sec("capitulos");
+    const porDefecto = hayProyecto() ? "montaje" : "sesion";
+    const baseGen = () => { const b = cp.base || st.cap.base || porDefecto; return b === "montaje" && !hayProyecto() ? "sesion" : b; };
+    add(p, el("h3", {}, "Capítulos (YouTube)"),
+      el("div", { class: "ayuda", style: "margin-bottom:8px" },
+        "Divide el vídeo en tramos con título cada vez que cambia lo que pasa, como los capítulos de YouTube. No corta nada: " +
+        "solo marca dónde empieza cada capítulo. Se ven en la línea de tiempo del modo Edición, encima del vídeo."),
+      el("div", { class: "campo" }, el("label", {}, "Capítulos de"),
+        el("select", { onchange: (e) => { cp.base = e.target.value; marcarSucio(); } },
+          el("option", { value: "montaje", selected: baseGen() === "montaje", disabled: !hayProyecto() },
+            "El montaje (el vídeo editado que subes)" + (hayProyecto() ? "" : " — todavía no hay montaje")),
+          el("option", { value: "sesion", selected: baseGen() === "sesion" }, "El vídeo completo de la sesión (sin cortes)")),
+        el("div", { class: "ayuda" }, "Los tiempos de los capítulos son los de ese vídeo. Si la partida no está analizada, se analiza primero (sin crear cortes).")),
+      campo(["capitulos", "instrucciones", "Estilo o indicaciones (opcional)", "textarea",
+        "Ej.: «títulos cortos con humor, en primera persona del plural, separa cada pelea». Sin nada, usa ese estilo."]),
+      campo(["capitulos", "cantidad", "Número aproximado de capítulos", "number", "0 o vacío = automático según la duración (unos 10-15 para 20 min)."]),
+      el("div", { class: "fila-btn" }, el("button", { class: "primario", onclick: () => generarCapitulos(baseGen()) },
+        st.cap.lista.length ? "✨ Generar de nuevo" : "✨ Generar capítulos"),
+        el("button", { onclick: anadirCapitulo, title: "C" }, "+ Capítulo en el cabezal")));
+
+    if (!st.cap.lista.length) {
+      add(p, el("p", { class: "tenue" }, "Todavía no hay capítulos. Genéralos con la IA o añádelos a mano en el cabezal (tecla C, modo Edición)."));
+      return;
+    }
+    if (!capVisibles()) {
+      add(p, el("div", { class: "ayuda", style: "color:var(--peligro)" }, "Estos capítulos son de un montaje que ya no existe: genéralos de nuevo."));
+      return;
+    }
+    const L = capsVista(), T = totalBase();
+    const avisos = [];
+    if (L.length < 3) avisos.push("YouTube necesita al menos 3 capítulos.");
+    const cortos = L.filter((x) => x.b1 - x.b0 < 10);
+    if (cortos.length) avisos.push(`YouTube no admite capítulos de menos de 10 s (${cortos.map((x) => x.n + 1).join(", ")}).`);
+    const texto = el("textarea", { class: "cap-texto", id: "cap-texto", readonly: true, rows: Math.min(18, L.length + 1) });
+    texto.value = textoCapitulos();
+    add(p, el("h3", {}, `Texto para la descripción · ${L.length} capítulos`), texto,
+      avisos.map((a) => el("div", { class: "ayuda", style: "color:var(--peligro)" }, "⚠ " + a)),
+      el("div", { class: "fila-btn" },
+        el("button", { class: "primario", onclick: copiarCapitulos }, "📋 Copiar"),
+        st.cap.anterior ? el("button", { onclick: restaurarCapitulos, title: "Los que tenías retocados a mano antes de la última generación" }, "↺ Capítulos anteriores") : null),
+      el("div", { class: "ayuda" }, `Tiempos ${capBase() === "montaje" ? "del montaje" : "del vídeo completo"}` +
+        (capBase() === "montaje" ? ". Si retocas el montaje, cada capítulo sigue a su contenido y los tiempos se recalculan solos." : ".") +
+        " Se guarda también en capitulos.txt (carpeta de trabajo)."),
+      !enEdicion() ? el("div", { class: "ayuda" }, "Pasa al modo Edición para verlos y moverlos en la línea de tiempo.") : null);
+
+    add(p, el("h3", {}, "Capítulos"));
+    for (const x of L) {
+      const c = x.c;
+      const titulo = el("input", {
+        class: "cap-titulo", value: c.titulo, placeholder: "Título del capítulo",
+        onfocus: (e) => { e.target._antes = c.titulo; guardarHistoria(); },
+        onblur: (e) => { if (c.titulo === e.target._antes) st.ed.hist.pop(); },
+        oninput: (e) => { c.titulo = e.target.value; marcarCapSucio(); pintarLinea(); const t = $("#cap-texto"); if (t) t.value = textoCapitulos(); },
+        onkeydown: (e) => { if (e.key === "Enter") e.target.blur(); },
+      });
+      const ti = el("input", { class: "cap-t", value: marcaYT(x.b0, T), disabled: x.n === 0,
+        title: x.n === 0 ? "El primero empieza siempre en 00:00" : "Inicio (escribe un tiempo y pulsa Intro)",
+        onchange: (e) => moverInicioCapitulo(c.id, aSeg(e.target.value)) });
+      const tf = el("input", { class: "cap-t", value: marcaYT(x.b1, T), disabled: x.n === L.length - 1,
+        title: x.n === L.length - 1 ? "El último acaba con el vídeo" : "Final = inicio del siguiente capítulo",
+        onchange: (e) => moverFinCapitulo(c.id, aSeg(e.target.value)) });
+      add(p, el("div", {
+        class: "cap-fila" + (st.cap.sel === c.id ? " sel" : ""), "data-id": c.id,
+        onclick: (e) => { if (!e.target.closest("input, button")) seleccionarCapitulo(c.id, true); },
+      },
+      el("div", { class: "cap-cab" },
+        el("span", { class: "cap-n", style: `background:${colorCapitulo(x.n)}` }, String(x.n + 1)), ti, el("span", { class: "tenue" }, "–"), tf,
+        el("span", { class: "tenue", style: "font-size:11px" }, durTxt(x.b1 - x.b0)), el("span", { class: "hueco" }),
+        el("button", { title: "Ir al capítulo", onclick: () => seleccionarCapitulo(c.id, true) }, "Ir"),
+        el("button", { title: "Quitar (su tramo pasa al capítulo anterior)", onclick: () => quitarCapitulo(c.id) }, "✕")),
+      titulo, c.resumen ? el("div", { class: "ayuda" }, c.resumen) : null));
+    }
+    add(p, el("h3", {}, "Atajos"), el("div", { class: "atajos" },
+      el("div", {}, el("span", { class: "tecla" }, "C"), "nuevo capítulo en el cabezal"),
+      el("div", {}, el("span", { class: "tecla" }, "Supr"), "quitar el capítulo seleccionado (en esta pestaña)"),
+      el("div", {}, "Clic en un capítulo: ir a él · doble clic: cambiar el título · arrastra su borde izquierdo para mover el inicio (Alt: sin pegar)")));
+  }
+
+  async function copiarCapitulos() {
+    const txt = textoCapitulos();
+    try { await navigator.clipboard.writeText(txt); }
+    catch { const t = $("#cap-texto"); t.select(); document.execCommand("copy"); }
+    tostada("Capítulos copiados: pégalos en la descripción del vídeo de YouTube");
+  }
+
+  async function generarCapitulos(base) {
+    if (!st.videos.length) return tostada("Añade primero un vídeo", true);
+    if (st.cap.lista.length && !confirm("¿Generar los capítulos de nuevo? Los actuales se sustituyen.\n\n" +
+      "Si los habías retocado a mano, se guarda una copia que puedes recuperar con «↺ Capítulos anteriores».")) return;
+    pausar();
+    if (hayCambios() && !(await guardar())) return;
+    try { await api("/api/capitulos/generar", { base }); } catch (e) { return tostada(e.message, true); }
+    abrirRegistro();
+  }
+
+  async function guardarCapitulos() {
+    try {
+      const d = await api("/api/capitulos", { base: capBase(), capitulos: st.cap.lista });
+      st.cap.base = d.capitulos.base;
+      marcarCapSucio(false);
+      return true;
+    } catch (e) { tostada(e.message, true, 6000); return false; }
+  }
+
+  async function restaurarCapitulos() {
+    if (!confirm("¿Sustituir los capítulos actuales por los que tenías retocados antes de la última generación?")) return;
+    try {
+      const d = await api("/api/capitulos/restaurar", {});
+      guardarHistoria();
+      Object.assign(st.cap, { lista: d.capitulos.capitulos, base: d.capitulos.base, sel: null });
+      marcarCapSucio(false);
+      pintarLinea(); pintarInspector();
+      tostada("Capítulos restaurados");
+    } catch (e) { tostada(e.message, true); }
   }
 
   function selectorFuente(clave) {
@@ -1453,7 +1785,7 @@ const App = (() => {
     const dr = sec("directo");
     if (!dr.video || !dr.micro || !dr.juego) return tostada("Elige los tres dispositivos", true);
     if (!String(dr.carpeta_obs || "").trim()) return tostada("Indica la carpeta donde OBS guarda las grabaciones", true);
-    if ((st.sucio || st.ed.sucio) && !(await guardar())) return;
+    if (hayCambios() && !(await guardar())) return;
     try {
       const r = await api("/api/directo/iniciar", {});
       await cargar(false);  // se ha creado y abierto el proyecto de la partida
@@ -1475,7 +1807,7 @@ const App = (() => {
   }
 
   async function prepararDirecto() {
-    if ((st.sucio || st.ed.sucio) && !(await guardar())) return;
+    if (hayCambios() && !(await guardar())) return;
     try { await api("/api/directo/preparar", {}); abrirRegistro(); } catch (e) { tostada(e.message, true, 6000); }
   }
 
@@ -1586,11 +1918,13 @@ const App = (() => {
   }
 
   async function guardar() {
-    const conf = st.sucio, proy = st.ed.sucio;
-    if (!conf && !proy) return tostada("No hay cambios que guardar"), true;
+    const conf = st.sucio, proy = st.ed.sucio, caps = st.cap.sucio;
+    if (!conf && !proy && !caps) return tostada("No hay cambios que guardar"), true;
     if (conf && !(await guardarConfig())) return false;
     if (proy && !(await guardarProyecto())) return false;
-    tostada(conf && proy ? "Configuración y proyecto guardados" : conf ? "Configuración guardada" : "Proyecto guardado");
+    if (caps && !(await guardarCapitulos())) return false;  // después del proyecto: sus tiempos dependen del montaje
+    const que = [conf && "configuración", proy && "proyecto", caps && "capítulos"].filter(Boolean).join(", ");
+    tostada(`Guardado: ${que}`);
     return true;
   }
 
@@ -1607,7 +1941,7 @@ const App = (() => {
   async function lanzar(desde, hasta) {
     if (!st.videos.length) return tostada("Añade primero un vídeo", true);
     pausar();
-    if ((st.sucio || st.ed.sucio) && !(await guardar())) return;
+    if (hayCambios() && !(await guardar())) return;
     try {
       await api("/api/ejecutar", { desde, hasta });
     } catch (e) { return tostada(e.message, true); }
@@ -1646,6 +1980,16 @@ const App = (() => {
     }
     const c = await api("/api/config").catch(() => null);
     if (c) st.pasos = c.estado;
+    if (d.tipo === "capitulos") {
+      await cargarProyecto();
+      if (d.codigo === 0 && st.cap.lista.length) {
+        if (!enEdicion() && hayAnalisis()) cambiarModo("edicion");
+        st.pestana = "capitulos";
+        pintarInspector();
+        tostada(`${st.cap.lista.length} capítulos listos: revisa los títulos y los tiempos y guarda.`, false, 6000);
+      }
+      return;
+    }
     // El proceso puede haber creado o regenerado el proyecto, o terminado el análisis
     const firma = (x) => `${x?.proyecto?.guardado ?? ""}|${x?.diario?.length ?? 0}`;
     const antes = firma(st.ed.datos);
@@ -1701,7 +2045,7 @@ const App = (() => {
   }
 
   async function descartarCambios() {
-    if (!(st.sucio || st.ed.sucio)) return true;
+    if (!hayCambios()) return true;
     if (confirm("Hay cambios sin guardar en este proyecto. ¿Guardarlos antes de cambiar de proyecto?\n\nAceptar = guardar · Cancelar = descartarlos"))
       return await guardar();
     return true;
@@ -1709,7 +2053,8 @@ const App = (() => {
 
   async function recargarTodo() {
     pausar();
-    marcarSucio(false); marcarEdSucio(false);
+    marcarSucio(false); marcarEdSucio(false); marcarCapSucio(false);
+    st.cap = { lista: [], base: null, sel: null, sucio: false, anterior: false, generado: "", clic: null };
     st.ed = { datos: null, regiones: [], vista: st.ed.vista, sel: null, hist: [], fut: [], sucio: false, cache: null, total: 0, arrastre: false };
     st.t = 0; st.tModo = { fuentes: 0, edicion: 0 }; st.sel = null; st.externos = {};
     if (enEdicion()) st.modo = "fuentes";
@@ -1901,12 +2246,16 @@ const App = (() => {
       else if (e.key === "Escape" && st.marcando) { modoFacecam(false); pintarInspector(); }
       else if (e.key === "Home") irA(0, true, true);
       else if (e.key === "End") irA(tiempoTotal(), true, true);
-      else if (enEdicion() && (e.key === "Delete" || e.key === "Backspace")) { e.preventDefault(); quitarRegion(); }
+      else if (enEdicion() && (e.key === "Delete" || e.key === "Backspace")) {
+        e.preventDefault();
+        if (st.pestana === "capitulos" && st.cap.sel) quitarCapitulo(); else quitarRegion();
+      }
+      else if (enEdicion() && (e.key === "c" || e.key === "C") && !ctrl) { e.preventDefault(); anadirCapitulo(); }
       else if (enEdicion() && (e.key === "s" || e.key === "S") && !ctrl) cortarEnCabezal();
       else if (enEdicion() && e.key === "[") bordeAlCabezal("i");
       else if (enEdicion() && e.key === "]") bordeAlCabezal("f");
     });
-    addEventListener("beforeunload", (e) => { if (st.sucio || st.ed.sucio) { e.preventDefault(); e.returnValue = ""; } });
+    addEventListener("beforeunload", (e) => { if (hayCambios()) { e.preventDefault(); e.returnValue = ""; } });
     let temp;
     addEventListener("resize", () => { clearTimeout(temp); temp = setTimeout(() => { ajustarLienzo(); pintarLinea(); pedirFotograma(); }, 150); });
     iniciarArrastreFacecam();

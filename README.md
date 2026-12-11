@@ -10,8 +10,9 @@ avances, momentos fuertes y cierre. Solo cortes (la música, los textos y las tr
 | extraer | Saca micro y juego a WAV | ffmpeg |
 | transcribir | Todo lo que dices, con tiempo por palabra | Whisper en tu GPU |
 | audio | Volumen por segundo de voz y juego, y acción del juego (disparos, golpes) | Python |
-| fotogramas | 1 imagen cada 8 s + cambios de escena + movimiento de la facecam | ffmpeg + Python |
-| describir | Qué pasa en cada imagen (situación, interés 1-5, texto en pantalla) | Ollama (visión, local) |
+| fotogramas | 1 imagen cada `intervalo_s` + cambios de escena + movimiento de la facecam (con todas) | ffmpeg + Python |
+| describir | Qué pasa en cada SECUENCIA de ~10 s: el modelo ve 4 imágenes seguidas de una vez (situación, interés 1-5, texto en pantalla) | Ollama (visión, local) |
+| sonidos | Qué suena en el juego segundo a segundo: disparos, sirena, explosiones, coche, alarma, cristales, golpes, gritos, dinero | Clasificador AudioSet en tu GPU |
 | diario | Lo junta todo en bloques de 30 s | Python |
 | pasada1 | La IA lee el diario por tramos y saca capítulos y momentos candidatos | Claude u Ollama |
 | pasada2 | La IA elige los momentos para 20-25 min con progresión | Claude u Ollama |
@@ -22,6 +23,7 @@ avances, momentos fuertes y cierre. Solo cortes (la música, los textos y las tr
 
 1. **Python 3.11 o superior** y **ffmpeg** en el PATH (`winget install Gyan.FFmpeg`).
 2. Dependencias: `pip install -r requirements.txt`
+   - El paso de sonidos usa `transformers` y `torch` (con CUDA). Sin ellos el análisis sigue, sin sonidos.
    - Para Whisper en GPU hacen falta las librerías CUDA de NVIDIA (cuBLAS y cuDNN). La forma más fácil:
      `pip install nvidia-cublas-cu12 nvidia-cudnn-cu12`. Si da problemas, pon `dispositivo = "cpu"` y
      `compute_type = "int8"` (más lento).
@@ -52,6 +54,23 @@ python interfaz.py            # o: python interfaz.py otro.toml --puerto 5000
    - cambiar a «Solo lo incluido» para verlo como quedará.
    Vídeo y audio de una región se mueven siempre juntos.
 5. **Guardar** (Ctrl+S) y **🎬 Renderizar** cuando esté a tu gusto: `trabajo/montaje_edicion1.mp4`.
+
+## Capítulos de YouTube
+Pestaña **Capítulos**: la IA divide el vídeo en tramos con título cada vez que cambia lo que pasa (llegar a un sitio,
+un combate, volver a base, una opinión…), a alto nivel, como los capítulos de la descripción de YouTube. **No corta
+nada**: solo marca dónde empieza cada capítulo.
+1. Elige de qué vídeo: **el montaje** (el que subes) o **el vídeo completo** de la sesión. Opcional: estilo de los
+   títulos y número aproximado (0 = automático).
+2. **✨ Generar capítulos**. Si la partida no está analizada, se analiza primero (sin crear cortes).
+3. Revisa en el modo Edición: el carril **📑 Capítulos** (encima del vídeo) muestra cada capítulo. Clic = ir a él;
+   doble clic = cambiar el título; arrastra su borde izquierdo para mover el inicio (se pega a los cortes y a los
+   silencios entre frases; Alt para soltarlo libre); **C** añade uno en el cabezal. En la pestaña puedes editar título,
+   inicio y final (el final de un capítulo es el inicio del siguiente, como en YouTube) y quitar capítulos.
+4. **Guardar** y **📋 Copiar** el texto (`00:00 - Inicio…`) para pegarlo en la descripción. También queda en
+   `capitulos.txt` en la carpeta de trabajo.
+
+Si después retocas el montaje, cada capítulo sigue empezando en el mismo contenido y sus tiempos se recalculan solos.
+YouTube exige que el primero esté en 00:00, al menos 3 capítulos y de 10 s o más (la pestaña avisa si no se cumple).
 
 ## Análisis en directo (mientras juegas)
 Pensado para el PC de grabación (con OBS y la capturadora). Pestaña **Directo** de la interfaz:
@@ -104,6 +123,9 @@ El `config.toml` de siempre también se abre como proyecto.
 - Otra selección de momentos (por ejemplo, con otra duración): `python editar.py config.toml --desde pasada2`
 - Volver a analizar la partida: `--desde pasada1`
 - Todo se reanuda: si se corta a mitad de la descripción de fotogramas, sigue donde lo dejó.
+- Análisis hechos con la versión anterior (fotogramas descritos uno a uno, sin sonidos): repite desde «sonidos»
+  (↻ en la pestaña Proceso) para tener los sonidos, o desde «describir» para describir por secuencias. Ambos
+  rehacen el diario y lo que va detrás.
 
 ### Pulirlo en DaVinci Resolve
 `trabajo/montaje.edl` → Archivo > Importar > Línea de tiempo (EDL) y enlaza el vídeo original.
@@ -111,7 +133,10 @@ Tendrás los cortes en la línea de tiempo para ajustarlos a mano.
 
 ## Tiempos aproximados para 4 h (RTX 4080 SUPER)
 - Whisper large-v3: 10-20 min
-- Descripción de ~1800 fotogramas con un modelo de 7B: 30-60 min (sube `intervalo_s` para ir más rápido)
+- Descripción: ~1440 secuencias (una cada 10 s, 4 imágenes por petición) con un modelo de 7B. Sin medir aún;
+  cada petición tarda más que con una imagen, pero hay muchas menos. Baja `imagenes` o sube `secuencia_s` para ir más rápido.
+  Da igual cuántos fotogramas captures (1 cada 1,5 s en directo está bien): solo cambia cuántas imágenes se miden.
+- Sonidos: unos minutos.
 - Pasadas de IA: unos minutos. Con Claude solo se envía texto (~100.000 tokens en total).
 - Render: unos minutos con NVENC.
 

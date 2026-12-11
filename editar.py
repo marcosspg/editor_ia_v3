@@ -9,7 +9,7 @@ Uso:
 El proceso termina en el paso «cortes», que crea el proyecto. Revísalo y retócalo en la interfaz
 (python interfaz.py) y renderiza cuando quieras.
 
-Pasos: extraer, transcribir, audio, fotogramas, describir, diario, pasada1, pasada2, cortes, render
+Pasos: extraer, transcribir, audio, fotogramas, describir, sonidos, diario, pasada1, pasada2, cortes, render
 """
 import argparse
 import hashlib
@@ -26,6 +26,7 @@ from editor.extraer import extraer
 from editor.fotogramas import sacar_fotogramas
 from editor.montaje import firma_pasada1, firma_pasada2, pasada1, pasada2
 from editor.render import renderizar
+from editor.sonidos import clasificar_sonidos
 from editor.transcribir import transcribir
 from editor.util import cargar_config, comprobar_ffmpeg
 
@@ -35,7 +36,8 @@ PASOS = [
     ("transcribir", transcribir, ["transcripcion.json"], "Transcribir micro (Whisper)"),
     ("audio", analizar_audio, ["audio.json"], "Analizar volumen y acción"),
     ("fotogramas", sacar_fotogramas, ["fotogramas.json", "fotogramas"], "Sacar fotogramas"),
-    ("describir", describir_fotogramas, ["descripciones.jsonl"], "Describir fotogramas (visión local)"),
+    ("describir", describir_fotogramas, ["descripciones.jsonl"], "Describir secuencias de fotogramas (visión local)"),
+    ("sonidos", clasificar_sonidos, ["sonidos.json"], "Clasificar sonidos del juego (disparos, sirenas...)"),
     ("diario", crear_diario, ["diario.json", "diario.txt"], "Crear diario"),
     ("pasada1", pasada1, ["analisis.json", "pasada1"], "IA: entender la partida según las instrucciones"),
     ("pasada2", pasada2, ["seleccion.json"], "IA: elegir los momentos"),
@@ -126,7 +128,9 @@ def main() -> None:
         fin = NOMBRES.index("cortes")  # el render se hace cuando el usuario lo pide
     for i, (nombre, funcion, salidas, desc) in enumerate(PASOS[:fin + 1], 1):
         hecho = all((trabajo / s).exists() for s in salidas)
-        if nombre == "describir":
+        if nombre in ("describir", "sonidos") and (trabajo / "diario.json").exists():
+            hecho = True  # el diario ya está hecho con lo que hubiera: para rehacerlos, --desde describir/sonidos
+        elif nombre == "describir":
             hecho = False  # se reanuda solo y salta lo ya descrito
         if hecho:
             print(f"[{i}/{len(PASOS)}] {desc}: ya hecho")

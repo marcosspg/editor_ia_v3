@@ -25,8 +25,11 @@ LEYENDA = """Formato del diario: cada línea es un bloque de tiempo.
   explosiones, impactos). fuerza = cuánto destaca el sonido más fuerte (más de 30 = muy fuerte).
   Es la señal MÁS FIABLE de que hay acción. ACCION=0 significa que en el juego no suena nada destacado
   (caminar, navegar, recolectar en calma, menús, comerciar…).
-- situacion/int: lo que detecta un modelo de visión (int 1-5 = interés visual). Es poco fiable: puede inventarse
-  cosas, úsalo solo como apoyo.
+- OYE: segundos del bloque en que un clasificador de sonidos reconoce cada tipo de sonido en el audio del juego
+  (disparos, sirena, explosiones, coche, alarma, cristales, gritos...). Es fiable: no se inventa sonidos, aunque
+  puede confundir sonidos parecidos o lejanos.
+- situacion/int: lo que detecta un modelo de visión al ver una secuencia de imágenes (int 1-5 = interés visual).
+  Es poco fiable: puede inventarse cosas, úsalo solo como apoyo.
 - voz/juego/escena/reac: intensidad 0-9 relativa al vídeo completo (volumen de la voz, volumen del juego,
   cambio de imagen, movimiento de la cara del jugador). 8-9 = de lo más intenso de toda la sesión.
 - VE: lo que se ve. PANTALLA: texto en pantalla. DICE: lo que comenta el jugador (transcripción automática,

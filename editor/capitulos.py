@@ -54,6 +54,8 @@ spoiler de lo que viene).
 - VE: lo que detecta un modelo de visión en la imagen (poco fiable: puede inventar, úsalo solo como apoyo).
 - DICE: lo que comenta el jugador (transcripción automática, puede tener errores). Suele explicar qué intenta hacer.
 - PANTALLA: texto que aparece en pantalla.
+- «--- episodio (notas del editor) ---»: lo que una IA entendió al ver la partida entera (qué pasa y por qué). Es
+  la mejor guía para saber dónde cambia el contexto.
 
 CRONOLOGÍA:
 {lineas}
@@ -191,10 +193,25 @@ def _cantidad(cfg: dict, total: float) -> str:
     return f"entre {min(a, b)} y {b} capítulos en total para este vídeo"
 
 
+def _episodios(trabajo: Path) -> list[dict]:
+    """Episodios de la crónica (lo que la IA entendió de la partida), si se ha hecho."""
+    return cargar_json(trabajo / "cronica.json")["episodios"] if (trabajo / "cronica.json").exists() else []
+
+
+def _nota_episodio(eps: list[dict], t: float, ultimo: list) -> str:
+    """Encabezado con el episodio de la crónica la primera vez que se entra en él."""
+    e = next((x for x in eps if x["inicio"] <= t < x["fin"]), None)
+    if not e or (ultimo and ultimo[0] == e["id"]):
+        return ""
+    ultimo[:] = [e["id"]]
+    return f"episodio (notas del editor): {e['titulo']}: {e['que_pasa']}"
+
+
 def _tramos_sesion(trabajo: Path) -> list[dict]:
-    res = []
+    res, eps, ultimo = [], _episodios(trabajo), []
     for b in cargar_json(trabajo / "diario.json"):
-        res.append({"m0": b["ini"], "m1": b["fin"], "orig": b["ini"], "sit": b.get("situacion", ""),
+        res.append({"m0": b["ini"], "m1": b["fin"], "orig": b["ini"], "cab": _nota_episodio(eps, b["ini"], ultimo),
+                    "sit": b.get("situacion", ""),
                     "accion": b.get("accion", 0), "oye": dict(b.get("sonidos", {})), "ve": list(b.get("visto", [])),
                     "pantalla": list(b.get("texto_pantalla", [])), "dice": b.get("dicho", "")})
     return res
@@ -213,6 +230,7 @@ def _tramos_montaje(cfg: dict, regiones: list[dict]) -> list[dict]:
     sonidos = cargar_json(trabajo / "sonidos.json")["categorias"] if (trabajo / "sonidos.json").exists() else {}
     umbral_son = float(cfg.get("sonidos", {}).get("umbral", 0.3)) * 100
     res, acc, grupo, fin_prev = [], 0.0, object(), None
+    eps, ultimo = _episodios(trabajo), []
     for r in regiones:
         a0, a1 = float(r["inicio"]), float(r["fin"])
         cab = []
@@ -227,6 +245,8 @@ def _tramos_montaje(cfg: dict, regiones: list[dict]) -> list[dict]:
             if b - a < 0.5:
                 continue
             d = next((x for x in diario if x["ini"] <= a < x["fin"]), {})
+            if nota := _nota_episodio(eps, a, ultimo):
+                cab.append(nota)
             res.append({
                 "m0": acc + a - a0, "m1": acc + b - a0, "orig": a, "cab": " · ".join(cab),
                 "sit": d.get("situacion", ""), "accion": sum(e >= umbral for e in exceso[int(a):int(b)]),

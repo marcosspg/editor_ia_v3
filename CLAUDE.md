@@ -25,10 +25,11 @@ el botón Renderizar).
   unen en disco: todo trabaja con tiempo global (`util.fuentes`, `util.tramos`). extraer encadena el audio
   ajustando cada archivo a su duración; fotogramas guarda tiempos globales; render y EDL parten las regiones
   que cruzan de un archivo a otro.
-- **Instrucciones de edición** (`[montaje] instrucciones`, el «prompt»): guían las dos pasadas de IA. Si dicen
+- **Instrucciones de edición** (`[montaje] instrucciones`, el «prompt»): guían el guion y la selección. Si dicen
   una duración («15 minutos»), manda sobre duracion_min/max (`montaje.duracion_pedida`).
-- **Firmas**: `trabajo/entrada.json` (vídeos y pistas: si cambian, se analiza todo de nuevo), `analisis.json`
-  (instrucciones y contexto: si cambian, se repite desde pasada1) y `seleccion.json` (duración: desde pasada2).
+- **Firmas**: `trabajo/entrada.json` (vídeos y pistas: si cambian, se analiza todo de nuevo), `cronica.json`
+  (contexto del juego: si cambia, desde cronica) y `guion.json` (instrucciones, contexto o duración: desde guion;
+  la crónica se aprovecha).
 - **Proyecto** (`editor/proyecto.py`, `trabajo/proyecto.json`): lista ORDENADA de regiones {id, inicio, fin,
   grupo, descripcion, motivo} en tiempo global. De él salen cortes.json, montaje.edl y montaje_resumen.txt.
   `proyecto_ia.json` = propuesta original; `proyecto_anterior.json` = copia del editado a mano antes de regenerar.
@@ -42,8 +43,9 @@ el botón Renderizar).
 | describir | editor/describir.py | descripciones.jsonl (Ollama visión, reanudable): por SECUENCIAS de ~`[vision] secuencia_s` (también se parten en un cambio de escena fuerte), `imagenes` fotogramas repartidos en una sola petición. El id de cada secuencia depende de sus fotogramas y la config; las que no coinciden se descartan |
 | sonidos | editor/sonidos.py | sonidos.json: probabilidad 0-100 por segundo de cada categoría (disparos, sirena, coche…) con AST de AudioSet (`transformers`, GPU), ventanas de 2 s cada 1 s (vale la menor de las dos que cubren un segundo). Sin `transformers`, avisa y sigue |
 | diario | editor/diario.py | diario.json/.txt (bloques de 30 s, métricas 0-9 por percentil; `sonidos` = s por categoría ≥ `[sonidos] umbral` -> «OYE:») |
-| pasada1 | editor/montaje.py | pasada1/tramo_*.json + analisis.json (capítulos + momentos candidatos M001…, según las instrucciones; `sin_recorte` = no quitar tiempos muertos) |
-| pasada2 | editor/montaje.py | seleccion.json (la IA elige IDs; bucle de corrección de duración + ajuste automático) |
+| cronica | editor/cronica.py | cronica/tramo_*.json + cronica.json/.txt: la IA «visiona» la sesión en orden por tramos de `[cronica] ventana_min` llevando un ESTADO acumulado (dónde está, qué lleva, qué pretende, conflictos) e hilos; saca EPISODIOS contiguos {id E001, inicio, fin, titulo, que_pasa (con el porqué), objetivo, resultado, tipo, interes 1-5, claves [{t, que}], hilo}. No depende de las instrucciones. Un episodio con `continua` se une con su continuación del tramo siguiente |
+| guion | editor/montaje.py | guion.json: con la crónica entera + instrucciones + duración, la IA decide la historia («idea») y las SECUENCIAS del vídeo {funcion, episodios, que_contar, imprescindible, duracion_s} |
+| seleccion | editor/montaje.py | seleccion/secuencia_*.json + seleccion.json: montaje fino por secuencia (detalle del tramo: frases exactas con tiempo, VE por secuencia, OYE, ACCION; y lo ya montado) -> clips; luego revisión del corte entero como espectador (quitar/ajustar/añadir, hasta 3 vueltas si la duración no encaja). Clips siempre en orden cronológico y sin solapes |
 | cortes | editor/ajustar.py | proyecto.json (+ cortes.json, montaje_resumen.txt, montaje.edl): amplía a frases enteras y quita tiempos muertos (sin voz ni acción > `tiempo_muerto_s`) |
 | render | editor/render.py | montaje_edicion1.mp4 desde proyecto.json (3 pistas de audio: mezcla, micro, juego). Solo bajo petición |
 
@@ -55,6 +57,12 @@ el botón Renderizar).
 - Por qué secuencias: describir cada fotograma suelto (1 cada 1,5 s en directo) era lento, el interés = máximo del
   bloque se disparaba con un solo fotograma mal visto y una imagen fija no distingue apuntar de disparar.
   describir y sonidos probados con Ollama y transformers simulados; falta medir tiempos y calidad reales.
+- Por qué crónica + guion + selección (2026-12): con el sistema anterior (momentos sueltos por tramos de 20 min y
+  elegir IDs) un vídeo de 1 h -> 15 min no tenía sentido con el prompt ni se veía el progreso. Ahora imita a un
+  editor: visionar y entender (con el porqué: defender la base no es lo mismo que asaltar otra), decidir la
+  historia y después cortar cada secuencia con el detalle delante, y revisar el resultado. La mejor pista del
+  porqué es lo que dice el jugador (DICE). Probado con IA simulada sobre un diario real; falta probarlo con Claude.
+- Los capítulos de YouTube usan los episodios de la crónica, si existe, como encabezados de la cronología.
 - Se probó de punta a punta con un vídeo sintético, con Whisper, Ollama y Claude simulados. Lo que falta por probar son los modelos reales.
 
 ## Proyectos
@@ -143,5 +151,5 @@ audio, explorar, ejecutar), `web/plantillas/index.html`, `web/estatico/app.js|ap
   hacía inventarse peleas; por eso la acción se mide sobre todo con el audio del juego.
 
 ## Siguiente paso
-Probar el flujo con instrucciones con la sesión real de 2 vídeos (2026-11-20, en `//192.168.2.2/videos3`), ajustar
-los prompts de `montaje.py` según la calidad de la selección. Después, diseñar la edición 2.
+Probar crónica + guion + selección con Claude real (leer cronica.txt: ¿entiende la partida?) y ajustar los prompts
+de `cronica.py`/`montaje.py` según la calidad. Después, diseñar la edición 2.

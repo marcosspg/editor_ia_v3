@@ -1365,7 +1365,7 @@ const App = (() => {
       ["montaje", "modelo_claude", "Modelo de Claude", "text", "Para claude_code y claude. También vale un alias: sonnet, opus."],
       ["montaje", "modelo_ollama", "Modelo de Ollama", "text"],
       ["montaje", "contexto_ollama", "Contexto de Ollama (num_ctx)", "number"],
-      ["montaje", "ventana_min", "Tramo de la 1.ª pasada (min)", "number", "Bájalo a 10-15 si Ollama se olvida de cosas."],
+      ["cronica", "ventana_min", "Tramo de la crónica (min)", "number", "La IA visiona la partida por tramos de estos minutos, llevando lo que ha pasado antes. Bájalo si se le escapan cosas.", 10],
       ["diario", "bloque_s", "Bloque del diario (s)", "number"],
     ],
     cortes: [

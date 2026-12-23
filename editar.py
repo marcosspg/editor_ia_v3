@@ -2,14 +2,14 @@
 
 Uso:
     python editar.py config.toml                  # analiza y crea el proyecto de edición (trabajo/proyecto.json)
-    python editar.py config.toml --desde pasada2  # repite desde un paso (p. ej. otra selección)
+    python editar.py config.toml --desde guion     # repite desde un paso (p. ej. otra historia)
     python editar.py config.toml --render         # además renderiza el proyecto en un MP4
     python editar.py config.toml --desde render   # solo renderiza (lo normal tras retocar en la interfaz)
 
 El proceso termina en el paso «cortes», que crea el proyecto. Revísalo y retócalo en la interfaz
 (python interfaz.py) y renderiza cuando quieras.
 
-Pasos: extraer, transcribir, audio, fotogramas, describir, sonidos, diario, pasada1, pasada2, cortes, render
+Pasos: extraer, transcribir, audio, fotogramas, describir, sonidos, diario, cronica, guion, seleccion, cortes, render
 """
 import argparse
 import hashlib
@@ -24,7 +24,8 @@ from editor.describir import describir_fotogramas
 from editor.diario import crear_diario
 from editor.extraer import extraer
 from editor.fotogramas import sacar_fotogramas
-from editor.montaje import firma_pasada1, firma_pasada2, pasada1, pasada2
+from editor import cronica
+from editor.montaje import firma_guion, guion, seleccion
 from editor.render import renderizar
 from editor.sonidos import clasificar_sonidos
 from editor.transcribir import transcribir
@@ -39,8 +40,9 @@ PASOS = [
     ("describir", describir_fotogramas, ["descripciones.jsonl"], "Describir secuencias de fotogramas (visión local)"),
     ("sonidos", clasificar_sonidos, ["sonidos.json"], "Clasificar sonidos del juego (disparos, sirenas...)"),
     ("diario", crear_diario, ["diario.json", "diario.txt"], "Crear diario"),
-    ("pasada1", pasada1, ["analisis.json", "pasada1"], "IA: entender la partida según las instrucciones"),
-    ("pasada2", pasada2, ["seleccion.json"], "IA: elegir los momentos"),
+    ("cronica", cronica.crear_cronica, ["cronica.json", "cronica"], "IA: visionar y entender la partida (crónica)"),
+    ("guion", guion, ["guion.json"], "IA: decidir la historia del vídeo según las instrucciones (guion)"),
+    ("seleccion", seleccion, ["seleccion.json", "seleccion"], "IA: elegir los cortes de cada secuencia y revisar el corte"),
     ("cortes", ajustar_cortes, ["proyecto.json", "cortes.json", "montaje_resumen.txt", "montaje.edl"],
      "Crear el proyecto de edición"),
     ("render", renderizar, ["montaje_edicion1.mp4"], "Renderizar el vídeo final"),
@@ -110,13 +112,13 @@ def main() -> None:
     (trabajo / "entrada.json").write_text(json.dumps({"firma": firma, "videos": cfg["entrada"]["videos"]},
                                                      ensure_ascii=False, indent=1), encoding="utf-8")
     if not desde:
-        # Si han cambiado las instrucciones o el contexto, la IA tiene que volver a mirar la partida
-        if (trabajo / "analisis.json").exists() and _firma_guardada(trabajo / "analisis.json") != firma_pasada1(cfg):
-            print("Las instrucciones o el contexto han cambiado: se repite el análisis de la IA (pasada1).")
-            desde = "pasada1"
-        elif (trabajo / "seleccion.json").exists() and _firma_guardada(trabajo / "seleccion.json") != firma_pasada2(cfg):
-            print("La duración pedida ha cambiado: se repite la selección de momentos (pasada2).")
-            desde = "pasada2"
+        # La crónica solo depende del contexto del juego; el guion, de las instrucciones y la duración
+        if (trabajo / "cronica.json").exists() and _firma_guardada(trabajo / "cronica.json") != cronica.firma(cfg):
+            print("El contexto del juego ha cambiado: la IA vuelve a visionar la partida (crónica).")
+            desde = "cronica"
+        elif (trabajo / "guion.json").exists() and _firma_guardada(trabajo / "guion.json") != firma_guion(cfg):
+            print("Las instrucciones o la duración han cambiado: se repite el guion (la crónica se aprovecha).")
+            desde = "guion"
     if desde:
         borrar_desde(trabajo, desde)
 

@@ -44,6 +44,7 @@ class Frases:
             sig_ini = grupos[n + 1][0][0] if n + 1 < len(grupos) else fin + 1
             self.frases.append((ini, fin, max(ini - 0.3, (prev_fin + ini) / 2), min(fin + 0.4, (fin + sig_ini) / 2)))
         self.inicios = [f[0] for f in self.frases]
+        self.textos = [" ".join(w[2] for w in g).strip() for g in grupos]
 
     def en(self, t: float):
         """La frase que se está diciendo en el instante t (o None)."""

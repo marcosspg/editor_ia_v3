@@ -1,0 +1,1954 @@
+[
+ {
+  "ini": 0.0,
+  "fin": 30.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Jugador navega por la ciudad en coche, evitando obstáculos y siguiendo el camino.",
+   "Jugador navega por el juego, revisa inventario y construye en el desierto.",
+   "jugador abre inventario, recoge objetos, intercambia en inventario"
+  ],
+  "texto_pantalla": [
+   "EN EL VÍDEO DE HOY...",
+   "FUKURO SPARK, MARCOSNODEI, EN E, VÍDEO, EN E, VÍDEO, EN E, VÍDEO, EN E, VÍDEO",
+   "SISTEMA DE SEGURIDAD"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Oye, ¿por qué su coche corre más que el mío? Corre, corre. Oh, Dios, que llevo 400 .000, tú. Sal dorao, sal dorao, sal dorao. ¿Cuánto vale esta estatua de oro? A ver, ¿qué tiene este señor aquí?",
+  "accion": 1,
+  "accion_max": 20.0,
+  "sonidos": {},
+  "voz": 9,
+  "juego": 9,
+  "escena": 7,
+  "reaccion": 9,
+  "habla": 2
+ },
+ {
+  "ini": 30.0,
+  "fin": 60.0,
+  "situacion": "exploracion",
+  "interes": 5,
+  "visto": [
+   "El jugador es eliminado y se muestra un mensaje de fallo.",
+   "Personaje camina por el desierto, pasa por un coche y una estructura.",
+   "Personaje camina por una oficina, busca objetos y interactúa con el entorno."
+  ],
+  "texto_pantalla": [
+   "BUSCAR",
+   "¡FALLO! Te han eliminado. Has predicho el contenido de la bolsa y el equipamiento."
+  ],
+  "cara": [
+   "serio",
+   "triste"
+  ],
+  "dicho": "Matarme. Es que me da exactamente igual. Es de las primeras veces que he sacado tanto loot, tanto dinero y he hecho tantas llaves y tanto todo. Bueno, ya llego tarde. Cinco minutos tiene el server. Hoy nuestro aliado va a ser el motel. Va a ser la ruleta. Esa va a ser nuestra estrategia. En cuanto pillemos algo, 20 .000, 40 .000, 800 .000, lo duplico en la ruleta o lo pierdo todo.",
+  "accion": 0,
+  "accion_max": 12.0,
+  "sonidos": {},
+  "voz": 9,
+  "juego": 6,
+  "escena": 8,
+  "reaccion": 9,
+  "habla": 7
+ },
+ {
+  "ini": 60.0,
+  "fin": 90.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por almacén, busca en estanterías y armario.",
+   "Jugador selecciona opción en menú de apuestas",
+   "Personaje camina por un interior con plantas y muebles."
+  ],
+  "texto_pantalla": [
+   "13S",
+   "FOTOS"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Doble carga. Lo voy a vender todo y lo voy a duplicar. Llevamos buena ganancia. Lo apuesto todo al rojo. Venga, me he cansado ya de... He apostado aquí medio random, pero voy a apostarlo todo al rojo. Un rojito. Se puede policía. Pues ya está. Me meto a policía. No. Ahora pillo",
+  "accion": 0,
+  "accion_max": 18.0,
+  "sonidos": {},
+  "voz": 4,
+  "juego": 6,
+  "escena": 1,
+  "reaccion": 5,
+  "habla": 4
+ },
+ {
+  "ini": 90.0,
+  "fin": 120.0,
+  "situacion": "conduccion",
+  "interes": 3,
+  "visto": [
+   "El personaje conduce un coche por una calle de la ciudad.",
+   "Jugador persigue a un coche de policía, se detiene y apunta con un arma.",
+   "Jugador camina por una ciudad, pasa por un coche de policía y se acerca a un edificio."
+  ],
+  "texto_pantalla": [],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "baches. Baches no. Parches. Vamos a hacer un poquillo el rata de policía. Y ahora en cuanto pille parches. Hacemos más el rata todavía. Ahora este sin hacer nada se lleva la mitad. Podría haber llevado muchísimo dinero. Si no hubiera venido este señor.",
+  "accion": 0,
+  "accion_max": 18.0,
+  "sonidos": {},
+  "voz": 3,
+  "juego": 2,
+  "escena": 2,
+  "reaccion": 1,
+  "habla": 3
+ },
+ {
+  "ini": 120.0,
+  "fin": 150.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Jugador camina por un área abierta con coches y edificios al fondo.",
+   "Jugador se mueve en coche por campo, pasa por sendero.",
+   "jugador revisa inventario en un edificio"
+  ],
+  "texto_pantalla": [
+   "INFORMATION",
+   "NUEVO SERVIDOR DISPONIBLE: SHADY CANYON"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "Hola. A gastarte otro 100 .000 en comprarte el arma. Siempre hay que rematar cuando veas que alguien no va con pistola. Y con pistola también. Da igual, no pasa nada. Lo rematas y así pierde el arma y se tiene que gastar más dinero en comprársela. Hay que fastidiar mucho en este juego. Se trata de dar por saco a la gente. Porque ellos te lo dan a ti. Siempre. Hombre, tengo 60 .000 ahora mismo. No voy a dejar de ser policía. Voy a pillar un poquito más. Pero vamos a pillar algún parche. Cuatro. Ocho.",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 8,
+  "juego": 7,
+  "escena": 5,
+  "reaccion": 6,
+  "habla": 9
+ },
+ {
+  "ini": 150.0,
+  "fin": 180.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Personaje camina por un estacionamiento de un edificio comercial.",
+   "Personaje camina por un estacionamiento, mira a su alrededor.",
+   "Personaje camina por una zona urbana, interactúa con objetos y recoge objetos del suelo."
+  ],
+  "texto_pantalla": [
+   "EXIT ONLY"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Vámonos. Menos un compañero. Uno menos. No, no, no. Uy. Menos dos compañeros.",
+  "accion": 1,
+  "accion_max": 23.0,
+  "sonidos": {},
+  "voz": 6,
+  "juego": 8,
+  "escena": 1,
+  "reaccion": 4,
+  "habla": 1
+ },
+ {
+  "ini": 180.0,
+  "fin": 210.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Jugador interactúa con personaje caído en un aparcamiento.",
+   "Personaje camina por un estacionamiento, interactúa con objetos y personajes.",
+   "Jugador conduce un coche de policía por la ciudad, evita a otros vehículos."
+  ],
+  "texto_pantalla": [
+   "Ayu... Reanimando...",
+   "Desconocido"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Ya, ¿no? Sinceramente no reanimaría a los policías. Pero bueno. Vamos a ser un poquito de buena persona. O sea, este viene a no hacer nada porque me los he cargado yo a los otros dos. Y ya está. Y se lleva todo el dinero. ¡600! ¡En serio! ¡Eres un poquito retrasado mental!",
+  "accion": 3,
+  "accion_max": 27.0,
+  "sonidos": {},
+  "voz": 9,
+  "juego": 9,
+  "escena": 6,
+  "reaccion": 5,
+  "habla": 4
+ },
+ {
+  "ini": 210.0,
+  "fin": 240.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por la ciudad, interacción con policía.",
+   "Personaje camina por la ciudad, pasa por un coche de policía y sigue avanzando.",
+   "Personaje en interior de edificio, mirando a través de ventana."
+  ],
+  "texto_pantalla": [
+   "14",
+   "FOTOS"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "Lo bueno es que mira. Ningún policía. Todo para mí. Van a tener 2000 cada uno. 8000. 2000. Y 15000. Bueno.",
+  "accion": 1,
+  "accion_max": 22.0,
+  "sonidos": {},
+  "voz": 8,
+  "juego": 7,
+  "escena": 0,
+  "reaccion": 3,
+  "habla": 1
+ },
+ {
+  "ini": 240.0,
+  "fin": 270.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje en una oficina, mira a través de una ventana y se mueve hacia una puerta abierta.",
+   "Personaje se mueve por interior de edificio, interactúa con objetos.",
+   "Personaje camina por un edificio, observa el exterior y se dirige a una ventana."
+  ],
+  "texto_pantalla": [],
+  "cara": [],
+  "dicho": "¡No te veo!",
+  "accion": 1,
+  "accion_max": 24.0,
+  "sonidos": {},
+  "voz": 0,
+  "juego": 9,
+  "escena": 3,
+  "reaccion": 2,
+  "habla": 0
+ },
+ {
+  "ini": 270.0,
+  "fin": 300.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Personaje camina por un edificio, interactúa con objetos y coches.",
+   "Jugador camina cerca de un camión policial, interactúa con el entorno.",
+   "jugador organiza su inventario en el menú de registro"
+  ],
+  "texto_pantalla": [
+   "BOLSAS, BIENES CONFISCADOS, EQUIPAMIENTO",
+   "FOTOS, Sali, LONGHORN, MARCOSNODEL, POLICE"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Estaba clarísimo. Eras igual de rata que ellos. Bueno, ahora... Vamos a recoger las ganancias. Que será una auténtica basura. Pero bueno, creo",
+  "accion": 0,
+  "accion_max": 19.0,
+  "sonidos": {},
+  "voz": 3,
+  "juego": 4,
+  "escena": 3,
+  "reaccion": 3,
+  "habla": 1
+ },
+ {
+  "ini": 300.0,
+  "fin": 330.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa su inventario en un casino",
+   "Jugador realiza apuesta en ruleta, luego la rueda gira y se detiene en un número.",
+   "jugador organiza su inventario en un bar"
+  ],
+  "texto_pantalla": [
+   "Mercado, Envíos, Alijo de efectivo"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "que a unos 100 .000 o por ahí llegamos en total. 135. Ah, puedo meterme a policía otra vez. Ya no. Vamos a apostar la mitad solo a la fila de abajo. Creo que no me da, ¿no? Es en la fila de arriba. Uy, pues casi, ¿eh? Venga, aquí hay que jugarlo todo. Lo apuesto todo. No, aquí no. Aquí. La fila de abajo. ¡Uno! ¡Ese sí! Entonces gano 150. ¡Sí! Me voy con más de lo que he venido. Vale, pues esa",
+  "accion": 0,
+  "accion_max": 10.0,
+  "sonidos": {},
+  "voz": 8,
+  "juego": 5,
+  "escena": 0,
+  "reaccion": 7,
+  "habla": 9
+ },
+ {
+  "ini": 330.0,
+  "fin": 360.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "Jugador interactúa con personaje en bar, luego se mueve a otro personaje.",
+   "Personaje camina por el desierto, interactúa con coche abandonado.",
+   "jugador organiza su inventario en el menú de caravana.",
+   "El jugador revisa su inventario en una habitación."
+  ],
+  "texto_pantalla": [
+   "BURCANDO...",
+   "FUKUBOO SPARK",
+   "Paga tu deuda con Lenny"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "va a ser la estrategia, ¿eh? Yo lo meto todo aquí. Voy a desbloquear el asentamiento este. Pues yo creo que ya estamos bien. No me pueden saltar por ninguna piedra, como en otras casas. Aquí mismo. Me llevo todo esto para vender, que es una auténtica basura. Pero bueno, unos 25 más o menos serán con el bonus. 25 .000, sí.",
+  "accion": 0,
+  "accion_max": 15.0,
+  "sonidos": {},
+  "voz": 4,
+  "juego": 1,
+  "escena": 8,
+  "reaccion": 6,
+  "habla": 6
+ },
+ {
+  "ini": 360.0,
+  "fin": 390.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "El jugador recoge efectivo y armas en un coche, luego revisa su inventario.",
+   "El personaje conduce un coche por una carretera costera y luego por el desierto.",
+   "jugador navega por el inventario en el mercado negro."
+  ],
+  "texto_pantalla": [
+   "MERCADO NEGRO",
+   "Recoger efectivo"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Sal dorao, sal dorao, sal dorao. Madre santa. Corre, corre. Adiós, que llevo 400 .000, tú. Y por esto me gusta jugar solo en servidores mezclados contra equipos. Porque tienes un bonus de la leche. Voy a hacer la estrategia y la mitad la voy a guardar y la voy a apostar la otra mitad. Vamos a desbloquear el AK. Bueno, claro, tenemos 300 .000. Me pillo",
+  "accion": 2,
+  "accion_max": 23.0,
+  "sonidos": {},
+  "voz": 8,
+  "juego": 5,
+  "escena": 9,
+  "reaccion": 4,
+  "habla": 6
+ },
+ {
+  "ini": 390.0,
+  "fin": 420.0,
+  "situacion": "juego",
+  "interes": 2,
+  "visto": [
+   "Roulette en curso, bola en movimiento, número 7 ganador",
+   "jugador intercambia fichas por dinero en el menú de intercambio."
+  ],
+  "texto_pantalla": [],
+  "cara": [
+   "satisfecho"
+  ],
+  "dicho": "el AK y munición. Y ya está. Me voy a tocar la armadura esta así desde el principio. Todo a la fila de abajo. 1, 4, 7, 10. Ya no me acuerdo de más. 1, 4, 7. 390 que me llevo. Pues está bien. Me ha gustado la estrategia. Bueno, pues tenemos ya para comprarnos la valla. No me la había comprado, no tenía espacio. Tenemos para una estantería. Tenemos 600 .000",
+  "accion": 0,
+  "accion_max": 9.0,
+  "sonidos": {},
+  "voz": 7,
+  "juego": 7,
+  "escena": 1,
+  "reaccion": 6,
+  "habla": 7
+ },
+ {
+  "ini": 420.0,
+  "fin": 450.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador navega por el menú de inventario, selecciona y desplaza objetos.",
+   "Personaje camina por la ciudad, pasa por un coche y se detiene.",
+   "Jugador selecciona motivo para denuncia en pantalla de Rob Run."
+  ],
+  "texto_pantalla": [
+   "DETALLES DE LA DENUNCIA",
+   "MERCADO NEGRO, EQUIPAMIENTO, BOLSAS, EQUIPAMIENTO"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "ahora mismo. No está nada mal. Ahora lo voy a quitar de aquí. Y lo meto todo aquí, en el váter. Sospechoso, ¿no? Vamos a hacer una hazaña. Una hazaña",
+  "accion": 0,
+  "accion_max": 18.0,
+  "sonidos": {},
+  "voz": 2,
+  "juego": 4,
+  "escena": 6,
+  "reaccion": 1,
+  "habla": 2
+ },
+ {
+  "ini": 450.0,
+  "fin": 480.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador navega por el mercado negro, selecciona y compra objetos.",
+   "Jugador conduce un coche por una calle urbana.",
+   "jugador revisa inventario y recoge objetos"
+  ],
+  "texto_pantalla": [
+   "BOLSA",
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "que va a ser desbloquear la... Mejora de la caja. Y ya está. Ay, no tenía mejora... No tenía desbloqueado nada de esto. Claro, si es que iba yo tan sobrado de dinero. No tenía nada. Voy a guardar todos los ítems verdes y hacemos la mesa de colecciones. Por lo menos para aprovecharlos. Para ganar algo de dinero también ahí.",
+  "accion": 1,
+  "accion_max": 21.0,
+  "sonidos": {},
+  "voz": 6,
+  "juego": 2,
+  "escena": 4,
+  "reaccion": 3,
+  "habla": 5
+ },
+ {
+  "ini": 480.0,
+  "fin": 510.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por una gasolinera, mira alrededor y se acerca a una estantería.",
+   "Personaje camina por la ciudad, interacción con coche y personaje caído.",
+   "Jugador navega en coche por el desierto, recoge objetos y se mueve a diferentes ubicaciones."
+  ],
+  "texto_pantalla": [
+   "Quick Gas"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Esa caja es mía. No la había visto. Se habían quedado para ver lo que tenía, eh. Ah... Cotillas, eh. Había que matarlos. Si no los mataba se iban a poner la máscara, me iban a quitar la planta, me iban a matar. Iban a hacer de todo ahí.",
+  "accion": 1,
+  "accion_max": 23.0,
+  "sonidos": {},
+  "voz": 9,
+  "juego": 8,
+  "escena": 4,
+  "reaccion": 0,
+  "habla": 4
+ },
+ {
+  "ini": 510.0,
+  "fin": 540.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "El jugador navega por el inventario, seleccionando y desbloqueando objetos en el Mercado Negro.",
+   "jugador navega por el inventario, selecciona y desactiva objetos.",
+   "Personaje camina por una ciudad, pasa por un edificio y se dirige hacia una calle."
+  ],
+  "texto_pantalla": [
+   "MERCADO NEGRO, EQUIPAMIENTO, VEHÍCULOS, CONSTRUCCIÓN",
+   "PLANO DE LA CASA (CARAVANA), BOLSAS, EQUIPAMIENTO"
+  ],
+  "cara": [
+   "serio",
+   "serio, concentrado"
+  ],
+  "dicho": "La planta la voy a guardar de momento. Ah, sí, tenemos aquí otro de estos. ¿Esto era morado? Ah, no. Voy a bloquear la mesa de carga. La mesa de colecciones. Es la mesa de colecciones. Y esto también. Para hacer colecciones adicionales. Vale, muy bien. Si no la pongo... Ahí está. Lo que pasa es que la mesa de colecciones va a ser por si acaso. Por si consigo ítems. Yo los voy guardando aquí en el coche y ya está. Pero no va a ser lo principal. Voy a meterme a policía, ya que ha salido.",
+  "accion": 0,
+  "accion_max": 15.0,
+  "sonidos": {},
+  "voz": 8,
+  "juego": 5,
+  "escena": 8,
+  "reaccion": 8,
+  "habla": 9
+ },
+ {
+  "ini": 540.0,
+  "fin": 570.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje interactúa con objeto en calle, recoge botín y sigue caminando.",
+   "Personaje camina por una calle, mira a su alrededor, interactúa con objetos.",
+   "Personaje camina por un patio, se acerca a una ventana y luego se aleja."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "Interactuar"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Espérate. ¡Qué susto tú! Ahora,",
+  "accion": 2,
+  "accion_max": 27.0,
+  "sonidos": {},
+  "voz": 0,
+  "juego": 9,
+  "escena": 3,
+  "reaccion": 1,
+  "habla": 0
+ },
+ {
+  "ini": 570.0,
+  "fin": 600.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por una terraza, interactúa con otro personaje y luego se dirige a una puerta.",
+   "Jugador se mueve en coche por la ciudad, pasa por un cruce.",
+   "Personaje camina por la ciudad, pasa por una tienda de armas y una oficina de policía."
+  ],
+  "texto_pantalla": [],
+  "cara": [],
+  "dicho": "el que tenía el loot se ha ido. Y se han quedado... Bueno, bueno, bueno. 65 .000 que llevamos aquí de momento, ¿eh? Si hubiéramos matado a... ¿Ves cómo no está bien de la cabeza la gente? Estoy yo confiscando y viene a confiscar la misma bolsa cuando le va a dar la misma mitad. Ahí, ahí.",
+  "accion": 2,
+  "accion_max": 32.0,
+  "sonidos": {},
+  "voz": 9,
+  "juego": 8,
+  "escena": 2,
+  "reaccion": 4,
+  "habla": 5
+ },
+ {
+  "ini": 600.0,
+  "fin": 630.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por calle, interactúa con contenedores y vehículos.",
+   "Personaje se mueve por un almacén, interactúa con objetos y armas.",
+   "jugador compra fichas en un casino"
+  ],
+  "texto_pantalla": [
+   "COMPRAR FICHAS",
+   "FOTOS"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "Ah, que se ha metido ahí. Pensaba que estaba looteando la llave. Ah, bueno, vamos con 148. Venga, dame todas las fichas que tengas. 22 pedazos de fichas.",
+  "accion": 1,
+  "accion_max": 21.0,
+  "sonidos": {},
+  "voz": 7,
+  "juego": 6,
+  "escena": 3,
+  "reaccion": 4,
+  "habla": 2
+ },
+ {
+  "ini": 630.0,
+  "fin": 660.0,
+  "situacion": "menu",
+  "interes": 2,
+  "visto": [
+   "Jugador realiza apuestas en ruleta virtual.",
+   "ruleta girando, bola parándose en número 28",
+   "Personaje camina por una zona de pueblo, observa coches y edificios."
+  ],
+  "texto_pantalla": [
+   "1-10",
+   "Apostar total: $1,290,000"
+  ],
+  "cara": [
+   "pensativo",
+   "serio"
+  ],
+  "dicho": "En vez de apostar... No me da tiempo, no me da tiempo. No me da tiempo. Ahora sí. Vamos a perder los 148 .000 que hemos pillado. Alguien ha apostado todo 100 aquí. Ese señor no está bien de la cabeza, pero va a salir 28. Va a salir 28, ya verás. Eh, no lo he hecho a posta, pero bueno. No pasa nada, si los he apuesto en el 28 todo. Ah, payaso. Has perdido todo.",
+  "accion": 0,
+  "accion_max": 14.0,
+  "sonidos": {},
+  "voz": 7,
+  "juego": 8,
+  "escena": 1,
+  "reaccion": 8,
+  "habla": 7
+ },
+ {
+  "ini": 660.0,
+  "fin": 690.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Jugador maneja un coche en el desierto, evita obstáculos y otros vehículos.",
+   "Personaje camina por el desierto, observa el entorno y se acerca a un coche abandonado.",
+   "Jugador camina por el desierto, recoge objetos y interactúa con coches."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, MARCOSNODER, emok1d2007"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "Bueno, pues nos hemos venido con 148, nos vamos con 230 y tantos.",
+  "accion": 0,
+  "accion_max": 14.0,
+  "sonidos": {},
+  "voz": 1,
+  "juego": 2,
+  "escena": 7,
+  "reaccion": 0,
+  "habla": 1
+ },
+ {
+  "ini": 690.0,
+  "fin": 720.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Jugador camina por el desierto, interactúa con coche y observa el entorno.",
+   "jugador organiza su inventario en el menú de inventario.",
+   "Jugador conduce coche por desierto, pasa cerca de edificio y valla.",
+   "Personaje camina por una caravana, mira al exterior y entra en una habitación."
+  ],
+  "texto_pantalla": [
+   "COFRE DE TECNO, MALETERO, BOLSAS, EQUIPAMIENTO",
+   "FOTOS"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "Nah, este ya se han pirado, este ya no han dejado nada. Vale. Entonces, ¿qué me han raideado? ¿Para robarme el qué? O sea, en verdad no me han robado nada. Bueno, a ver, era por el dinero que yo tenía, pero me han dejado 200 .000, que",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 1,
+  "juego": 1,
+  "escena": 8,
+  "reaccion": 5,
+  "habla": 3
+ },
+ {
+  "ini": 720.0,
+  "fin": 750.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Jugador camina por el exterior de una estructura en el desierto.",
+   "Personaje camina por un edificio, interactúa con objetos.",
+   "El jugador interactúa con un panel de control en una habitación."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "PUERTA"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "era lo que yo tenía de dinero. Pero bueno, menos mal que ya justo a tiempo, por lo menos, yo que sé, 200 .000 o por ahí he podido recuperar. Vamos a reparar aquí. Ay, madre mía. Bueno, pues ya está Raidado defendido Vamos a comprarnos más munición Que me han dejado sin Voy a guardar esto también Y luego si podemos, si no nos viene nadie Hacemos un laboratorio y una plantación Bueno, hay",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 5,
+  "juego": 6,
+  "escena": 9,
+  "reaccion": 7,
+  "habla": 7
+ },
+ {
+  "ini": 750.0,
+  "fin": 780.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Personaje camina por un garaje, inspecciona vehículos y se dirige a una puerta.",
+   "Jugador conduce coche por calle urbana",
+   "jugador organiza inventario, recoge objetos y cierra caja fuerte"
+  ],
+  "texto_pantalla": [
+   "CAJA FUERTE, BOLSAS, EQUIPAMIENTO",
+   "FOTOS; Salir"
+  ],
+  "cara": [
+   "Neutral",
+   "neutral"
+  ],
+  "dicho": "que jugársela un poquito Ya no Ya no hay que jugársela tanto Oye, ¿por qué su coche corre más que el mío? Menos mal que ahora se pegan entre ellos Hay que jugársela Un pelín más Nos llevamos la llave. A ver si puedo vender esto también y ya nos llevamos ganancia buena. La llave de farmacia. Farmacia de aquí.",
+  "accion": 3,
+  "accion_max": 25.0,
+  "sonidos": {},
+  "voz": 4,
+  "juego": 9,
+  "escena": 6,
+  "reaccion": 5,
+  "habla": 5
+ },
+ {
+  "ini": 780.0,
+  "fin": 810.0,
+  "situacion": "menu",
+  "interes": 1,
+  "visto": [
+   "Jugador realiza apuestas en ruleta virtual",
+   "Jugador realiza apuesta en ruleta, luego se muestran ganadores.",
+   "Jugador realiza apuesta en ruleta, luego se mueve a la mesa de ruleta."
+  ],
+  "texto_pantalla": [
+   "16S",
+   "Apostar total $684,000",
+   "GANADORES"
+  ],
+  "cara": [
+   "concentrado",
+   "pensativo",
+   "serio"
+  ],
+  "dicho": "Vamos a apostar aquí. Así, así, así. En toda la fila esta. En el 14. Uh, creo que me llevo algo. Me llevo aquí estos dos. Toma ya. Que son 180. Bueno. He hecho algunas apuestas random. Es que no sé ni por dónde van ahora mismo. Sale el 7. Justo ahí. Bueno, sí, he apostado aquí el 7, sí. Muy poco me llevo, pero algo me llevo. Bueno,",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 4,
+  "juego": 3,
+  "escena": 0,
+  "reaccion": 8,
+  "habla": 6
+ },
+ {
+  "ini": 810.0,
+  "fin": 840.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador vende fichas en el menú de intercambio",
+   "jugador revisa inventario en una casa",
+   "Personaje camina por una habitación y luego hacia una puerta."
+  ],
+  "texto_pantalla": [
+   "MERCADO NE",
+   "VENDER FICHAS"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "venga, ya, ya. Ya está, ya está. Con multiplicarlo un pelín ya está bien la cosa. No hay que seguir arriesgando. 290 nos llevamos. Toma ya. Veníamos con 100 y nos vamos con 200. Y ahora llámenme cobarde, yo me llamaré inteligente. Voy a pillar la caravana. La pillo, claramente. Y voy a lootear esto, pero voy a lootear en modo solo. Por supuesto, es una... Encima es que es en la playa soleada. Si fuera donde no, en Downtown, entonces no. No iría solo, pero ahora sí voy a ir solo.",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 7,
+  "juego": 5,
+  "escena": 2,
+  "reaccion": 4,
+  "habla": 9
+ },
+ {
+  "ini": 840.0,
+  "fin": 870.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por un hospital, interactúa con puertas y armario.",
+   "Personaje camina por la ciudad, mira vehículos y edificios.",
+   "jugador selecciona una caja en un área desértica.",
+   "jugador organiza su inventario en la caravana."
+  ],
+  "texto_pantalla": [
+   "719 m",
+   "FOTOS, PUERTA, Desbloquear, Vulneración en curso...",
+   "MESA DE TRABAJO, BAJO DE CARGA, MALETERO"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Buenas tardes, vengo a robarte. Me parece que ya te han robado, pero... Vengo a robarte yo también. Dos plantas verdes. Y una caja verde también. Vámonos. Era una basura, pero bueno, tenemos dos plantas. Mira aquí un señor robando. Pues el cajón lo dejo abriéndose. A ver si toca aquí mejor loot que lo que ha tocado",
+  "accion": 0,
+  "accion_max": 14.0,
+  "sonidos": {},
+  "voz": 6,
+  "juego": 4,
+  "escena": 7,
+  "reaccion": 3,
+  "habla": 5
+ },
+ {
+  "ini": 870.0,
+  "fin": 900.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "jugador navega por el menú de compras en el mercado negro",
+   "Personaje camina por una habitación, interactúa con objetos y luego sale a un exterior desértico.",
+   "Personaje camina por una estructura de madera en un entorno desértico."
+  ],
+  "texto_pantalla": [
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "neutral"
+  ],
+  "dicho": "en las cajas estas rancias asquerosas, putrefactas. Bueno, 600 tenemos. Tampoco es mucho. Podría ser sinceramente más. 150 más 100. Pues ahora la ponemos. La plantación. Y además tenemos justo para completar una mesa con plantas. Ahí está nuestra plantación.",
+  "accion": 0,
+  "accion_max": 14.0,
+  "sonidos": {},
+  "voz": 2,
+  "juego": 1,
+  "escena": 7,
+  "reaccion": 3,
+  "habla": 3
+ },
+ {
+  "ini": 900.0,
+  "fin": 930.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por un interior industrial, interactúa con objetos y observa el exterior.",
+   "Personaje camina por el desierto, inspecciona coche y estructura.",
+   "Personaje sube escaleras, interactúa con puerta, ve plan de zona.",
+   "Personaje camina por un área desértica, pasa por un puesto de gasolina y se acerca a un coche."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, EQUIPANDO..."
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "Bueno, pues media horita. Media horita hasta que se crezcan y se puedan cosechar. He dejado abriendo si hay una caja morada. Vámonos a ir a vender que he cosechado un poquito de las plantas. He hecho dos cosechas rancias, pero bueno. Y me he bajado los bidones y todo esto aquí. Más que nada por si alguien pasa y ve algo en la estantería que no vea nada. Que vea la estantería vacía. Lo importante está aquí dentro que no pueden entrar. Vamos a vender aquí rauda y velozmente.",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 6,
+  "juego": 3,
+  "escena": 9,
+  "reaccion": 8,
+  "habla": 9
+ },
+ {
+  "ini": 930.0,
+  "fin": 960.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Personaje camina por el desierto, interactúa con vehículos y colecciona dinero.",
+   "Personaje camina cerca de un camión blindado y un coche de policía.",
+   "Personaje camina por un área abierta con vehículos y edificios."
+  ],
+  "texto_pantalla": [
+   "FOTOS"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Antes de que venga alguien. Luego seguimos vendiendo, ¿vale? De momento me",
+  "accion": 0,
+  "accion_max": 14.0,
+  "sonidos": {},
+  "voz": 1,
+  "juego": 5,
+  "escena": 3,
+  "reaccion": 3,
+  "habla": 0
+ },
+ {
+  "ini": 960.0,
+  "fin": 990.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "El jugador revisa su inventario en un camión blindado.",
+   "jugador revisa su inventario en el interior de un edificio.",
+   "jugador selecciona equipo en menú de configuración."
+  ],
+  "texto_pantalla": [
+   "BOLSAS, EQUIPAMIENTO",
+   "Fotos, Intercambi",
+   "SELECCIONAR EQUIPAMIENTO"
+  ],
+  "cara": [
+   "pensativo",
+   "serio"
+  ],
+  "dicho": "quiero ir de aquí ya. Este dinero ya no lo voy a duplicar en la ruleta. O intentar duplicar en la ruleta. A ver si podemos llegar a tier 2. Así rapidillo. ¡Uh! 205 .000. Pues era más de lo que yo me pensaba. Claro, es que es un 50 % más de bonus. No sé cuándo fue, pero me metí a policía. Y tengo que cobrar. ¡Ah! Es una auténtica basura. ¡Uh! ¿Puedo meter otra vez?",
+  "accion": 0,
+  "accion_max": 11.0,
+  "sonidos": {},
+  "voz": 5,
+  "juego": 7,
+  "escena": 8,
+  "reaccion": 5,
+  "habla": 8
+ },
+ {
+  "ini": 990.0,
+  "fin": 1020.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Jugador camina por la ciudad, interactúa con coches policiales.",
+   "Personaje camina por un sendero en un entorno natural.",
+   "Personaje camina por un sendero, pasa por un edificio y se acerca a un arbusto."
+  ],
+  "texto_pantalla": [
+   "FOTOS, MARCOSNODEL"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 0,
+  "juego": 0,
+  "escena": 4,
+  "reaccion": 6,
+  "habla": 0
+ },
+ {
+  "ini": 1020.0,
+  "fin": 1050.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por una zona verde con edificios y vehículos al fondo.",
+   "Personaje camina por la ciudad, pasa por un coche policial.",
+   "Jugador persigue a un coche de policía en una autopista."
+  ],
+  "texto_pantalla": [],
+  "cara": [],
+  "dicho": "¡Ay, ay, ay, ay, ay! 18 .000 porque se repartió entre tres. ¿Sabes? Ojo, cuidado. Que ellos solo han venido a... Creo que a matar a uno. Yo me he cargado a los otros.",
+  "accion": 0,
+  "accion_max": 18.0,
+  "sonidos": {},
+  "voz": 5,
+  "juego": 7,
+  "escena": 2,
+  "reaccion": 7,
+  "habla": 2
+ },
+ {
+  "ini": 1050.0,
+  "fin": 1080.0,
+  "situacion": "conduccion",
+  "interes": 2,
+  "visto": [
+   "Jugador conduce coche de policía por ciudad, evita obstáculos.",
+   "Jugador maneja un coche de policía por la ciudad.",
+   "Personaje camina por la ciudad, pasa por un coche de policía y se acerca a una barrera."
+  ],
+  "texto_pantalla": [],
+  "cara": [],
+  "dicho": "Remata, remata. Va a morir el policía. Se ha quedado ahí en medio sin cobertura ninguna. No llevaban nada porque estos yo creo que se acababan de poner la máscara, pero bueno. Como te pongas tú la máscara, te reviento la boca.",
+  "accion": 4,
+  "accion_max": 26.0,
+  "sonidos": {},
+  "voz": 9,
+  "juego": 9,
+  "escena": 2,
+  "reaccion": 1,
+  "habla": 3
+ },
+ {
+  "ini": 1080.0,
+  "fin": 1110.0,
+  "situacion": "exploracion",
+  "interes": 3,
+  "visto": [
+   "joven en uniforme de policía se esconde tras un árbol y dispara",
+   "Personaje camina por la ciudad, pasa por un árbol y un muro.",
+   "jugador revisa inventario, saca y pone objetos."
+  ],
+  "texto_pantalla": [
+   "BOLSAS, BIENES CONFISCADOS, EQUIPAMIENTO",
+   "FOTOS"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "A ver si llevaban aquí estas cosas. A ver, 3 .000, pero que ahí ha sacado 12 .000 en una... En una bolsita. Bueno,",
+  "accion": 0,
+  "accion_max": 16.0,
+  "sonidos": {},
+  "voz": 4,
+  "juego": 3,
+  "escena": 2,
+  "reaccion": 4,
+  "habla": 1
+ },
+ {
+  "ini": 1110.0,
+  "fin": 1140.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador organiza inventario, recoge dinero y objetos en contenedor",
+   "Jugador organiza inventario en una caravana.",
+   "jugador navega por el inventario, selecciona y desactiva objetos."
+  ],
+  "texto_pantalla": [
+   "MENSAJE DE BLA"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "pues terminamos el servicio. 343 .000. No está nada mal. Adiós. Por aquí puedo hacer deteniente como tres veces, dos veces. Es bastante entretenido jugar de policía. Es un poco cansino porque siempre vas a matar y a no hacer nada más. Y no tienes tanta tensión como de perder el loot. Pero es bastante entretenido, oye. Yo tenía esta tableta de códigos, que le faltan tres. Bueno.",
+  "accion": 0,
+  "accion_max": 10.0,
+  "sonidos": {},
+  "voz": 7,
+  "juego": 4,
+  "escena": 0,
+  "reaccion": 2,
+  "habla": 6
+ },
+ {
+  "ini": 1140.0,
+  "fin": 1170.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador abre caja fuerte y recoge botín",
+   "Personaje camina por una ciudad con coches y edificios alrededor."
+  ],
+  "texto_pantalla": [
+   "CAJA FUERTE"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Bueno, luego nos metemos en el modo de solos. Y nos hacemos esa llave. Uy, le persiguen a alguien. Oh, buenas tardes. Vengo a robarte, ¿puedo? Otra llave. Dime que no es de la playa. ¡Uh! De la farmacia de aquí. Me da tiempo, me da tiempo, me da",
+  "accion": 1,
+  "accion_max": 27.0,
+  "sonidos": {},
+  "voz": 8,
+  "juego": 8,
+  "escena": 4,
+  "reaccion": 0,
+  "habla": 4
+ },
+ {
+  "ini": 1170.0,
+  "fin": 1200.0,
+  "situacion": "conduccion",
+  "interes": 2,
+  "visto": [
+   "El personaje conduce un coche por una carretera urbana.",
+   "Jugador se mueve en coche, se detiene y sale del vehículo.",
+   "El jugador revisa el inventario en una caravana."
+  ],
+  "texto_pantalla": [
+   "LONGHORN VAN MALTEREO"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "tiempo. ¡No me da tiempo! Pues sí, me daba tiempo, ¿eh? Al final sí me ha dado tiempo. Voy a ir con la furgoneta a pillarnos la llave esta de... De la playa soleada, la de hoteles.",
+  "accion": 3,
+  "accion_max": 29.0,
+  "sonidos": {},
+  "voz": 5,
+  "juego": 8,
+  "escena": 4,
+  "reaccion": 1,
+  "habla": 2
+ },
+ {
+  "ini": 1200.0,
+  "fin": 1230.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "El personaje abre un armario de oficina y revisa su inventario.",
+   "Jugador maneja un vehículo por una carretera costera.",
+   "jugador interactúa con el inventario en una caravana"
+  ],
+  "texto_pantalla": [
+   "Vulneración en curso..."
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Esto si lo vendo son 60 .000. Si lo abro creo que son unos ciento y tantos mil, ¿no? A lo mejor es el doble, 120 .000 o por ahí. Ahora ahí. Voy a comprar la mejora para abrir más rápido. Pa' dentro. 23 minutos. Y como hemos pillado dos plantitas más, voy a coger otra mesa para plantación.",
+  "accion": 0,
+  "accion_max": 20.0,
+  "sonidos": {},
+  "voz": 2,
+  "juego": 2,
+  "escena": 5,
+  "reaccion": 2,
+  "habla": 5
+ },
+ {
+  "ini": 1230.0,
+  "fin": 1260.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por una estructura industrial, inspecciona plantas y carteles.",
+   "Jugador camina por el desierto, inspecciona vehículos y objetos en el suelo.",
+   "jugador organiza su inventario en el menú de inventario"
+  ],
+  "texto_pantalla": [
+   "Fotos, Montón de dinero, Recogiendo todo",
+   "No se muestra texto importante."
+  ],
+  "cara": [
+   "Neutral",
+   "serio"
+  ],
+  "dicho": "Esto por aquí. Y esto ya lo puedo cosechar. ¡Qué bien, qué bien, qué bien, qué bien! 20, 40 y 24. 80 .000 más o menos. 80, 90 casi. Vamos a hacer una ronda de ventas que tengo como unos 200 o 300 .000 para vender. Aquí no, en la base. Vamos a vender de poco en poco. ¡Ábranos! 179 nos llevamos.",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 1,
+  "juego": 1,
+  "escena": 9,
+  "reaccion": 5,
+  "habla": 5
+ },
+ {
+  "ini": 1260.0,
+  "fin": 1290.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por una zona de playa y bosque, pasa por un coche y una estructura.",
+   "Personaje camina por el desierto, interactúa con vehículos.",
+   "El personaje conduce un coche por una carretera costera."
+  ],
+  "texto_pantalla": [],
+  "cara": [
+   "concentrado",
+   "serio"
+  ],
+  "dicho": "Madre mía. ¡Tío! ¿En serio? No puedo vender ni 100 .000. ¿Pero esto qué es? Como me vea muy apurado tiro el dinero y que le den.",
+  "accion": 2,
+  "accion_max": 28.0,
+  "sonidos": {},
+  "voz": 9,
+  "juego": 9,
+  "escena": 4,
+  "reaccion": 0,
+  "habla": 1
+ },
+ {
+  "ini": 1290.0,
+  "fin": 1320.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "Jugador camina por una zona urbana, explorando alrededor de un vehículo.",
+   "jugador revisa inventario y bolsa en un edificio",
+   "Jugador selecciona opción en menú de Rob Run",
+   "El jugador revisa su inventario y bolsa, selecciona objetos y dinero."
+  ],
+  "texto_pantalla": [
+   "FUKUBOO SPARK MALTERO CARGA",
+   "PERISTA, MARCOSNODEI, BOLSAS, EQUIPAMIENTO, IMPORTE DE LA OPERACIÓN",
+   "ROB RUN"
+  ],
+  "cara": [
+   "serio",
+   "serio, concentrado"
+  ],
+  "dicho": "En cuanto lo tenga pegado en el santo ojete, tiro el dinero, lo dropeo. Lleva los 25. No sé si me ha quedado 25. Madre santa.",
+  "accion": 3,
+  "accion_max": 23.0,
+  "sonidos": {},
+  "voz": 8,
+  "juego": 8,
+  "escena": 7,
+  "reaccion": 0,
+  "habla": 1
+ },
+ {
+  "ini": 1320.0,
+  "fin": 1350.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Jugador camina por terreno abierto, pasa por vehículos y edificios.",
+   "El personaje conduce un coche por una ciudad costera.",
+   "Jugador camina por la ciudad, pasa por una intersección."
+  ],
+  "texto_pantalla": [
+   "FOTOS, MARCOSNODEL"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Oye, te pones... Gracias. Se ha puesto hoy la inserción esta. No esperaba mañana. Hasta luego, pringados. Hasta luego, pringados. ¡Mala suerte! Te has bajado encima. Si es que se nota que no tienes... No te da. Te he vendido un poquito. Y encima todavía me está siguiendo como si fuera a conseguir",
+  "accion": 6,
+  "accion_max": 26.0,
+  "sonidos": {},
+  "voz": 9,
+  "juego": 9,
+  "escena": 2,
+  "reaccion": 7,
+  "habla": 4
+ },
+ {
+  "ini": 1350.0,
+  "fin": 1380.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa inventario en una casa",
+   "jugador navega por el inventario, selecciona y desactiva objetos.",
+   "Pantalla de menú del mercado negro con opciones de compra y venta."
+  ],
+  "texto_pantalla": [
+   "MERCADO NEGRO",
+   "texto importante visible (objetivos, avisos, nombres de zona) o cadena vacía"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "algo, ¿sabes? Un millón cien mil. A ver cuánto tiene y ahora ponemos esta. ¡Uh! Tiene bastante. Bueno, tampoco te creas tú que mucho, pero oye. Ciento setenta mil, sí. Pues venga. Tier 2, ¿no? Eh, pa 'lante. Venga. Esto pa' dentro y esto pa' dentro. Y nos quedamos... Madre mía. De lo lleno que estaba, ahora está vacío. Java. Me gusta. Bueno, en realidad",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 1,
+  "juego": 0,
+  "escena": 8,
+  "reaccion": 9,
+  "habla": 6
+ },
+ {
+  "ini": 1380.0,
+  "fin": 1410.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Jugador navega en el mapa, busca ubicación de terreno para comprar.",
+   "Personaje camina por el desierto, recoge objetos y se acerca a un coche abandonado.",
+   "Personaje camina por un edificio, interactúa con objetos y armas.",
+   "Jugador conduce un coche por la ciudad, pasa por un edificio comercial."
+  ],
+  "texto_pantalla": [
+   "DUINAS DEL NORTE, MESETA ARENSA, SALIR ZONA"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "no. Es un lenguaje de mierda, pero bueno. Esta está bien, ¿no? Yo creo que me pueden entrar por ahí, pero bueno, en casi todas las bases te pueden entrar. Y si no, se bustean entre ellos y te entran. O sea, queda exactamente igual. Vamos a llevarnos para la tienda de armas. Y la furgoneta, por supuesto. Aquí si no rompemos ningún cristal no debería de saltar la alarma, ¿no? Bueno, pues otra run successful. Y",
+  "accion": 0,
+  "accion_max": 12.0,
+  "sonidos": {},
+  "voz": 3,
+  "juego": 1,
+  "escena": 9,
+  "reaccion": 9,
+  "habla": 8
+ },
+ {
+  "ini": 1410.0,
+  "fin": 1440.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador navega por el inventario, selecciona y desbloquea objetos",
+   "jugador revisa inventario y equipamiento",
+   "Jugador navega por el inventario, selecciona y desactiva objetos."
+  ],
+  "texto_pantalla": [
+   "MERCADO NEGRO, EQUIPAMIENTO, BOLSA, CÁMARA DE ACCIÓN",
+   "RECOGER TODO, VIAJE RÁPIDO, CERRAR"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "esta vez no me he ido a solo. Me he ido aquí a contra equipos. Bueno, pues luego vamos abriendo esta... En cuanto se abran, vamos abriendo estas cajitas. Vamos a empezar a comprarnos bichos de estos. Camarillas. Que parece de todo menos una cámara. Parece una araña o cualquier cosa. Los llenamos y los cambiamos por decodificadores buenos. Y vamos a robar a la gente. Pero bueno, hemos ganado 7 fichas. Corre.",
+  "accion": 0,
+  "accion_max": 10.0,
+  "sonidos": {},
+  "voz": 3,
+  "juego": 3,
+  "escena": 5,
+  "reaccion": 9,
+  "habla": 7
+ },
+ {
+  "ini": 1440.0,
+  "fin": 1470.0,
+  "situacion": "puzle",
+  "interes": 2,
+  "visto": [
+   "Jugador interactúa con un panel de control para resolver un puzle.",
+   "Personaje camina por una gasolinera, interactúa con personajes y objetos."
+  ],
+  "texto_pantalla": [
+   "OIL-UP",
+   "PUERTA SOSPECHOSA"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "19. Y esto es... 19. Ojo, cuidado que nos llevamos un poquito más. ¿Y esto qué lo cambiamos? Para llevarnos un decodificador de los buenos que vale por 3. Andes bastante decidido, muchacho. Creo que es la primera vez que me ha funcionado la cámara de la izquierda.",
+  "accion": 0,
+  "accion_max": 15.0,
+  "sonidos": {},
+  "voz": 7,
+  "juego": 6,
+  "escena": 0,
+  "reaccion": 3,
+  "habla": 4
+ },
+ {
+  "ini": 1470.0,
+  "fin": 1500.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador recoge y organiza objetos en el inventario.",
+   "El personaje navega por el inventario, selecciona y desactiva objetos.",
+   "El jugador navega por el menú de inventario y comercio en Rob Run."
+  ],
+  "texto_pantalla": [
+   "Bolsa, Equipamiento",
+   "COLE DE TECHO, MALETERO, BOLS",
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Curioso. ¡Uh! Oye, cógelo, ¿no? Gracias. Tremenda basura tenía la caja esa. A ver qué tenía la que nos ha traído aquí nuestro amigo. Esto ya no lo quiero para cargas verdes. Para las moras sí que me guardo todo esto, pero para las verdes no merece la pena ya. 50 .000 no vamos a compararlo con 150 .000 que valen las cargas moras de nivel 2. Entonces ahora yo me compro el laboratorio de nivel 2. Bueno,",
+  "accion": 0,
+  "accion_max": 14.0,
+  "sonidos": {},
+  "voz": 6,
+  "juego": 5,
+  "escena": 5,
+  "reaccion": 7,
+  "habla": 8
+ },
+ {
+  "ini": 1500.0,
+  "fin": 1530.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "El jugador selecciona un objeto en el mercado negro y lo añade a su inventario.",
+   "jugador organiza inventario, recoge contenedores y bidones de reactivos.",
+   "jugador revisa inventario y equipamiento en una habitación"
+  ],
+  "texto_pantalla": [
+   "FOTOS, MERCADO NE, MARCOSNODEL, GRO, ENVIOS",
+   "MENSAJE DE NOCHE PEQUEÑA",
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "el reactor químico del laboratorio ya lo tengo, pero el reactor químico de nivel 2. La mesa y el frigorífico y todo eso luego lo compramos. Voy a comprar esto también para que salga de mejor calidad. Y nos llevamos alguna para ir haciendo esto por aquí y esto por aquí. ¡Hala! ¡A trabajar! De aquí salen seis. Podemos hacer una ronda de ventas, ¿no? Tengo aquí como 500 .000 para vender. Lo voy a vender de poco en poco, por supuesto. Pero",
+  "accion": 0,
+  "accion_max": 17.0,
+  "sonidos": {},
+  "voz": 4,
+  "juego": 2,
+  "escena": 7,
+  "reaccion": 9,
+  "habla": 8
+ },
+ {
+  "ini": 1530.0,
+  "fin": 1560.0,
+  "situacion": "inventario",
+  "interes": 1,
+  "visto": [
+   "jugador revisa inventario y equipamiento en una caravana",
+   "Personaje revisa inventario en una habitación.",
+   "jugador navega por el menú de equipamiento en el Mercado Negro."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "FOTOS, MARCOSNODE, ENVÍOS",
+   "MERCADO NEGRO, EQUIPAMIENTO, VEHÍCULOS, CONSTRUCCIÓN, BOLSAS, OBJETOS DE NIVEL 2, DESBLOQUEAR, ABIR ENVIOS, CHALECO ANTIBALAS DE ASALTO, DESBLOQUEAR"
+  ],
+  "cara": [
+   "jugador hablando",
+   "serio"
+  ],
+  "dicho": "lo vamos a vender todo. 253 .000 más. Más 295 .000. Más 323 .000. A ver, igual me podría desbloquear alguna cosilla así de decir. Por ejemplo, el arma. ¿No? Esta, por ejemplo, la podemos desbloquear. ¿Qué? Y la equipación... Aunque sea la equipación, lo demás no. Yo creo que también. Y la valla esta son 50 .000 comprarla y 100 .000. Venga. Que nos hemos quedado",
+  "accion": 0,
+  "accion_max": 10.0,
+  "sonidos": {},
+  "voz": 2,
+  "juego": 0,
+  "escena": 6,
+  "reaccion": 4,
+  "habla": 6
+ },
+ {
+  "ini": 1560.0,
+  "fin": 1590.0,
+  "situacion": "menu",
+  "interes": 1,
+  "visto": [
+   "jugador navega por el menú de construcción en el mercado negro.",
+   "jugador selecciona y compra malla para construir en el inventario.",
+   "El jugador navega por el mapa, selecciona un servidor y revisa su inventario.",
+   "Personaje camina hacia un contenedor abierto en el desierto."
+  ],
+  "texto_pantalla": [
+   "FUKUBOO TENSIA, BOLSA, EQUIPAMIENTO",
+   "MERCADO NEGRO",
+   "VALLA DE MALLA"
+  ],
+  "cara": [
+   "concentrado",
+   "serio"
+  ],
+  "dicho": "con 600 .000. ¿Solo con 600 .000? ¡Ojo! Valla metálica. Esta la puedo vender... Bueno, 6 .000 son. Llevo 500 .000. He vendido por 500 .000. Llevo las piernas ahora mismo temblando. Vamos a buscar algún objetivo para intentar entrar a su base, robarle cosas. A ver, a este le han abierto ya. Lo que pasa es que le han abierto aquí esto, tenía esta planta nada más. Y ahora venimos con unos decodificadores porque tiene aquí un cajón",
+  "accion": 0,
+  "accion_max": 11.0,
+  "sonidos": {},
+  "voz": 5,
+  "juego": 6,
+  "escena": 9,
+  "reaccion": 2,
+  "habla": 8
+ },
+ {
+  "ini": 1590.0,
+  "fin": 1620.0,
+  "situacion": "puzle",
+  "interes": 3,
+  "visto": [
+   "Personaje interactúa con una puerta, se muestra una interfaz de puzle.",
+   "jugador organiza su inventario en la caravana",
+   "Jugador interactúa con un panel de seguridad en una pared.",
+   "jugador navega por el inventario, selecciona y desactiva objetos."
+  ],
+  "texto_pantalla": [
+   "CONFICTO PARA NEGOCIOS",
+   "LONGHORN VAN",
+   "LONGHORN VAN MALETERO 1 CARGA",
+   "VULNERACIÓN EN CURSO"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "de estos de equipamiento, otro de equipamiento y una bolsa de dinero. Tampoco tiene mucho así de decir, esto es gordísimo, pero oye, algo es algo. A lo mejor con cinco decodificadores entramos aquí directamente. Voy a hacer lo de siempre. Voy a pillar solo uno. Y no me sé que me use más. No quiero usar muchos morados. Solo uno morado y uno verde. Que serían cinco. Bueno, no sé. Dos verdes, dos verdes. No sé. Tenía cinco. No tenía ningún fusible.",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 2,
+  "juego": 1,
+  "escena": 7,
+  "reaccion": 6,
+  "habla": 8
+ },
+ {
+  "ini": 1620.0,
+  "fin": 1650.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador organiza inventario, selecciona y desplaza objetos.",
+   "jugador recoge objetos del suelo y los almacena en el maletero.",
+   "jugador abre inventario, selecciona y recoge objetos"
+  ],
+  "texto_pantalla": [
+   "CONTENEDOR PEQUEÑO",
+   "Vulnerar"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Un dinerillo. Tenía. La caja no me la puedo llevar. Ocupa menos la caja que si me llevo todos los ítems. Bueno, algo nos llevamos. Y ya que estoy voy a terminar el raideo aquí, ¿no? Ah, pero ahora sí. No me digas. ¿En serio le habían petado aquí? Venga ya. Esto no se veía desde fuera. Qué cochinería. Una renta de nivel 1. Era yo para venderla. Bueno, algo nos llevamos. Más",
+  "accion": 0,
+  "accion_max": 10.0,
+  "sonidos": {},
+  "voz": 1,
+  "juego": 0,
+  "escena": 8,
+  "reaccion": 0,
+  "habla": 7
+ },
+ {
+  "ini": 1650.0,
+  "fin": 1680.0,
+  "situacion": "exploracion",
+  "interes": 1,
+  "visto": [
+   "Personaje camina por el desierto, pasa por un coche y un edificio.",
+   "El jugador navega por el menú de construcción en el Mercado Negro.",
+   "jugador navega por el menú de inventario y selecciona objetos."
+  ],
+  "texto_pantalla": [
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "pensativo",
+   "serio"
+  ],
+  "dicho": "o menos. No salió casi gratis. Por la puerta estaba hecha. Tenemos 2 millones ahora mismo. Yo creo que comprarnos la siguiente casa. No, esto es la caravana. Claro, tengo que desbloquear la caravana. Y después ya tengo la casa, ¿no? Sí, casa pequeña que son 200 .000 más 600 .000. Merece la pena, ¿no? Bueno, pues ahora por lo menos tenemos un poquito más de espacio. Y he visto que yo no lo sabía que aquí podemos comprar esto de aquí. La llave maestra que abre los",
+  "accion": 0,
+  "accion_max": 11.0,
+  "sonidos": {},
+  "voz": 2,
+  "juego": 0,
+  "escena": 9,
+  "reaccion": 7,
+  "habla": 9
+ },
+ {
+  "ini": 1680.0,
+  "fin": 1710.0,
+  "situacion": "menu",
+  "interes": 2,
+  "visto": [
+   "Jugador navega por el menú del mercado negro, selecciona objetos y vehículos.",
+   "Personaje camina por una casa, interactúa con una caja fuerte y revisa inventario.",
+   "jugador abre caja fuerte y recoge objetos"
+  ],
+  "texto_pantalla": [
+   "CAJA FUERTE PEQUEÑA",
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "Atento",
+   "Neutral"
+  ],
+  "dicho": "almacenes estos. Son 50 .000 para desbloquear. Voy a necesitar dos. Así que voy a ir a donde hemos raideado al señor que ya estaba raideado. Ahora, ¿qué tiene este señor aquí? Pues tenía cositas, ¿eh? Ya ves tú que esto es lo más sencillo que cuesta 50... Me tenía que haber traído la caravana. La furgoneta, de hecho. Bueno, a ver, esto tampoco es nada. De lo que hay aquí no me hace falta mucha cosa.",
+  "accion": 0,
+  "accion_max": 11.0,
+  "sonidos": {},
+  "voz": 3,
+  "juego": 2,
+  "escena": 0,
+  "reaccion": 6,
+  "habla": 8
+ },
+ {
+  "ini": 1710.0,
+  "fin": 1740.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador organiza inventario, recoge objetos y actualiza inventario.",
+   "El personaje equipa un objeto en un inventario en una habitación.",
+   "Personaje camina por una sala, interactúa con puertas y objetos."
+  ],
+  "texto_pantalla": [
+   "EQUIPANDO...",
+   "RECOGER TODO"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Voy a llevar todo lo que pueda, pero... No me hace falta mucha cosa, la verdad. Pero además lo tengo. Vamos a ir primero al club. Abrir la tarjeta... La llave amarilla. Esta sí que la he abierto alguna vez y esta no ha estado mal, la verdad. Vamos a ver. Me tenía que haber traído algún taladro, pero bueno. A poco pasa nada.",
+  "accion": 4,
+  "accion_max": 28.0,
+  "sonidos": {},
+  "voz": 1,
+  "juego": 1,
+  "escena": 6,
+  "reaccion": 7,
+  "habla": 6
+ },
+ {
+  "ini": 1740.0,
+  "fin": 1770.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador navega por el inventario, selecciona y desplaza objetos.",
+   "Personaje interactúa con un vehículo en una zona urbana.",
+   "Jugador maneja un vehículo por una carretera costera, con vistas al mar y edificios en el horizonte."
+  ],
+  "texto_pantalla": [
+   "Bolsa, Cómoda, Equipamiento",
+   "FOTOS",
+   "NUEVO SERVIDOR DISPONIBLE: SHADY RIOS"
+  ],
+  "cara": [
+   "neutral",
+   "serio"
+  ],
+  "dicho": "¿Qué es esto? Tarjeta de acceso de la galería. La cámara corazón de la galería. Uf. Bueno. Eso, la de irse. Han cerrado ahí la barricada esta. Creo que me puedo escapar. Pues es el momento. Listo. ¡Hasta luego, pringaos! Nos vamos viendo.",
+  "accion": 1,
+  "accion_max": 25.0,
+  "sonidos": {},
+  "voz": 5,
+  "juego": 3,
+  "escena": 6,
+  "reaccion": 1,
+  "habla": 3
+ },
+ {
+  "ini": 1770.0,
+  "fin": 1800.0,
+  "situacion": "exploracion|conduccion",
+  "interes": 2,
+  "visto": [
+   "Jugador navega por la ciudad en coche, recoge objetos y se dirige a su base en el desierto.",
+   "El personaje maneja un coche rojo por una ciudad costera.",
+   "Personaje camina por una habitación, interactúa con objetos y abre un cajón."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "Fotos",
+   "LA ALARMA SONARÁ EN"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "No tenía gran cosa. Lo único que tenía eran plantas moradas y la bolsa de dinero y lo demás. Vamos a abrir el huevo, ¿no? Esto yo creo que abre el huevo. Creo. Si no, abro lo que abra. Lo que sea. Ah, no, no abre el huevo. Abre la sala esa. Yo pensaba que era para abrir el huevo directamente. En vez de cortarlo con el cortavidrios, abrirlo. Bueno, entonces voy a por la caravana. Ah, furgoneta. Corre. No, tío. Y encima está aquí justo la policía. Bueno, da igual. Hay que hacerlo.",
+  "accion": 0,
+  "accion_max": 11.0,
+  "sonidos": {},
+  "voz": 5,
+  "juego": 4,
+  "escena": 3,
+  "reaccion": 0,
+  "habla": 9
+ },
+ {
+  "ini": 1800.0,
+  "fin": 1830.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Jugador interactúa con objeto en estantería, obtiene recompensa.",
+   "El personaje camina por un interior de un edificio, inspeccionando objetos y tomando fotos.",
+   "Personaje camina por un pasillo, interactúa con objetos y armas."
+  ],
+  "texto_pantalla": [
+   "FOTOS"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "Adiós. Ya están aquí. Buenas tardes.",
+  "accion": 2,
+  "accion_max": 22.0,
+  "sonidos": {},
+  "voz": 0,
+  "juego": 0,
+  "escena": 0,
+  "reaccion": 2,
+  "habla": 0
+ },
+ {
+  "ini": 1830.0,
+  "fin": 1860.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "El personaje camina por un interior con muebles y artefactos.",
+   "Personaje camina por un edificio, interactúa con objetos y observa el entorno.",
+   "Jugador conduce un coche por una carretera costera."
+  ],
+  "texto_pantalla": [
+   "ARBUSTO EN CRECIMIENTO",
+   "FOTOS"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "¿Cuánto valdrá esta estatua de oro? Tengo a un poli ahí detrás que ha venido ahora. Creo que está por la parte de la derecha, que lo he escuchado. No se ha tratado muy bien la estrategia, eh. Vamos, de aquí ya",
+  "accion": 0,
+  "accion_max": 16.0,
+  "sonidos": {},
+  "voz": 0,
+  "juego": 2,
+  "escena": 1,
+  "reaccion": 8,
+  "habla": 3
+ },
+ {
+  "ini": 1860.0,
+  "fin": 1890.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador recoge objetos en el maletero y bolsa del coche, luego vuelve al coche.",
+   "Personaje camina por la ciudad, luego se sube a un coche y conduce por la calle."
+  ],
+  "texto_pantalla": [
+   "GEAR STORM",
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "pensativo",
+   "serio"
+  ],
+  "dicho": "no queda nada. Tiene suerte que me han tocado los polis tontos. Que no han puseado los tres a la vez. Bueno, irían cada uno a su bola. Ostras, todo lo que nos llevamos. Esto va a 250. Voy a comprar 72 .000 fusibles. Ahí está. Y esto es para la puerta. Lo de aquí, lo de aquí, me da igual.",
+  "accion": 2,
+  "accion_max": 21.0,
+  "sonidos": {},
+  "voz": 3,
+  "juego": 4,
+  "escena": 5,
+  "reaccion": 8,
+  "habla": 5
+ },
+ {
+  "ini": 1890.0,
+  "fin": 1920.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por la ciudad, pasa por un coche y se acerca a una tienda.",
+   "Personaje se esconde detrás de arbustos, luego emerge y se mueve hacia un edificio.",
+   "Jugador camina por una calle, pasa por un edificio y observa a otros personajes."
+  ],
+  "texto_pantalla": [],
+  "cara": [],
+  "dicho": "Y le he dado a la pistola",
+  "accion": 1,
+  "accion_max": 20.0,
+  "sonidos": {},
+  "voz": 0,
+  "juego": 7,
+  "escena": 3,
+  "reaccion": 1,
+  "habla": 0
+ },
+ {
+  "ini": 1920.0,
+  "fin": 1950.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por una calle, pasa por un coche de policía y entra en un edificio.",
+   "Pantalla de menú del mercado negro, opciones de compra y venta de objetos.",
+   "Personaje camina por un interior moderno, interactúa con objetos electrónicos."
+  ],
+  "texto_pantalla": [
+   "MERCADO NEGRO"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "y no tiene pistola. Matarme, es que me da exactamente igual. Han venido los cuatro policías a por mí. Brutal. Encima como no estoy acostumbrado a este arma Estoy haciendo el recoil de laca Entonces me está fastidiando mucho A",
+  "accion": 0,
+  "accion_max": 17.0,
+  "sonidos": {},
+  "voz": 6,
+  "juego": 4,
+  "escena": 5,
+  "reaccion": 2,
+  "habla": 2
+ },
+ {
+  "ini": 1950.0,
+  "fin": 1980.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por la ciudad, interactúa con coche y se dirige a un contenedor.",
+   "Personaje camina por la ciudad, interactúa con objetos y vehículos."
+  ],
+  "texto_pantalla": [
+   "FOTOS"
+  ],
+  "cara": [
+   "Neutral",
+   "serio"
+  ],
+  "dicho": "",
+  "accion": 5,
+  "accion_max": 23.0,
+  "sonidos": {},
+  "voz": 0,
+  "juego": 0,
+  "escena": 1,
+  "reaccion": 2,
+  "habla": 0
+ },
+ {
+  "ini": 1980.0,
+  "fin": 2010.0,
+  "situacion": "inventario",
+  "interes": 2,
+  "visto": [
+   "jugador revisa inventario y equipamiento",
+   "jugador roba botellas de alcohol en una tienda",
+   "Personaje camina por una estructura de madera, mira alrededor y se acerca a una ventana."
+  ],
+  "texto_pantalla": [
+   "BOLSA, EQUIPAMIENTO",
+   "BOTELLAS DE ALCOHOL"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "veces hay que jugarlo rata Porque ellos son dos, yo soy uno Se han puesto a buscarme por todos los lados Por los armarios estos Se me han puesto a buscar y todo y no me han encontrado Como iba en sigilo Bueno como era de esperar Me han reideado, pero me han abierto absolutamente ¿Cuántos decodificadores Se han pasado por aquí macho? Pero he salido como media hora, una hora Y",
+  "accion": 0,
+  "accion_max": 13.0,
+  "sonidos": {},
+  "voz": 7,
+  "juego": 7,
+  "escena": 5,
+  "reaccion": 8,
+  "habla": 7
+ },
+ {
+  "ini": 2010.0,
+  "fin": 2040.0,
+  "situacion": "exploracion|conduccion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por una casa, luego sale y se dirige a un coche rojo.",
+   "Jugador interactúa con un panel de control en un edificio.",
+   "jugador revisa su inventario y saca un objeto"
+  ],
+  "texto_pantalla": [
+   "BOLSA",
+   "PUERTA"
+  ],
+  "cara": [
+   "serio"
+  ],
+  "dicho": "al volver Ya no voy a volver. ¿Que me he quedado con un poquillo de dinero aquí en el inventario? Sí. Esto no me lo han robado. Pero mientras, vamos a ir a buscar riña por ahí. Vamos a dar por saco a la gente.",
+  "accion": 1,
+  "accion_max": 21.0,
+  "sonidos": {},
+  "voz": 2,
+  "juego": 5,
+  "escena": 4,
+  "reaccion": 5,
+  "habla": 3
+ },
+ {
+  "ini": 2040.0,
+  "fin": 2070.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje camina por un almacén, interactúa con objetos y otros personajes.",
+   "Personaje camina por la gasolinera, mira alrededor.",
+   "Personaje camina por una gasolinera y luego entra a una tienda."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "Oil-Up"
+  ],
+  "cara": [
+   "Neutral",
+   "neutral"
+  ],
+  "dicho": "",
+  "accion": 2,
+  "accion_max": 20.0,
+  "sonidos": {},
+  "voz": 0,
+  "juego": 0,
+  "escena": 0,
+  "reaccion": 0,
+  "habla": 0
+ },
+ {
+  "ini": 2070.0,
+  "fin": 2100.0,
+  "situacion": "exploracion",
+  "interes": 2,
+  "visto": [
+   "Personaje interactúa con puerta, luego se mueve hacia otro área.",
+   "Personaje recoge botellas de alcohol y revisa estanterías.",
+   "El personaje sale de un garaje y se dirige a una carretera."
+  ],
+  "texto_pantalla": [
+   "BOTELLAS DE ALCOHOL",
+   "FOTOS",
+   "Pulsa"
+  ],
+  "cara": [
+   "sereno",
+   "serio"
+  ],
+  "dicho": "¡No! Y me mata a través de la pared. Me encanta eso. Pero es un civil que se acaba de poner la máscara. Es que suele pasar. Tiene que hacer urgentemente",
+  "accion": 0,
+  "accion_max": 15.0,
+  "sonidos": {},
+  "voz": 3,
+  "juego": 6,
+  "escena": 1,
+  "reaccion": 6,
+  "habla": 2
+ },
+ {
+  "ini": 2100.0,
+  "fin": 2130.0,
+  "situacion": "conduccion",
+  "interes": 1,
+  "visto": [
+   "Jugador conduce coche por desierto, pasa cerca de contenedores y edificios.",
+   "El personaje conduce un coche por el desierto.",
+   "Confirmación de rendición ante los federales"
+  ],
+  "texto_pantalla": [
+   "AGRI",
+   "FOTOS",
+   "RENDIRSE ANTE LOS FEDERALES"
+  ],
+  "cara": [
+   "concentrado",
+   "serio"
+  ],
+  "dicho": "de que si eres civil y estás en medio de una pelea, no te puedas poner la máscara a no ser que te salgas del rango o esperes dos minutos. Tiene que ser así. No, no tiene sentido. No, no tiene sentido que haya una pelea aquí, yo esté rondando, ya han matado todos, queda solo uno, me pongo la máscara en el coche, pum, pum, pum y hasta luego. Y gano todo. No tiene sentido. A ver, la verdad es que podría seguir. Ahí tengo un pequeño dinero. Ahí tengo el arma y todo eso. Pero bueno, no merece la pena. Es mejor empezar desde cero. Es más entretenido. Bueno, siete años de condena.",
+  "accion": 0,
+  "accion_max": 8.0,
+  "sonidos": {},
+  "voz": 6,
+  "juego": 3,
+  "escena": 9,
+  "reaccion": 9,
+  "habla": 9
+ },
+ {
+  "ini": 2130.0,
+  "fin": 2158.31,
+  "situacion": "menu",
+  "interes": 1,
+  "visto": [
+   "Jugador acepta sentencia judicial en Rob Run.",
+   "Personaje camina por la prisión, interacción con otros personajes.",
+   "Pantalla de fin de partida con texto de agradecimiento y redes sociales.",
+   "Pantalla de título con texto en español."
+  ],
+  "texto_pantalla": [
+   "FOTOS",
+   "SENTENCIA JUDICIAL",
+   "¡SACABAO!",
+   "¡SACABAO! ¡Gracias por pasarte!"
+  ],
+  "cara": [
+   "neutral"
+  ],
+  "dicho": "Tres millones hemos almacenado solo. Podría haber sido un poquito más. Ha sido de las últimas veces que he pillado más cosas. Y he hecho más cosas. Que he ido a lo de la galería. Lo de la armería de la policía no me ha dado tiempo. Pero bueno, en media hora me han raideado.",
+  "accion": 0,
+  "accion_max": 11.0,
+  "sonidos": {},
+  "voz": 4,
+  "juego": 3,
+  "escena": 6,
+  "reaccion": 9,
+  "habla": 4
+ }
+]

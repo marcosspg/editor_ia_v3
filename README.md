@@ -14,8 +14,9 @@ avances, momentos fuertes y cierre. Solo cortes (la música, los textos y las tr
 | describir | Qué pasa en cada SECUENCIA de ~10 s: el modelo ve 4 imágenes seguidas de una vez (situación, interés 1-5, texto en pantalla) | Ollama (visión, local) |
 | sonidos | Qué suena en el juego segundo a segundo: disparos, sirena, explosiones, coche, alarma, cristales, golpes, gritos, dinero | Clasificador AudioSet en tu GPU |
 | diario | Lo junta todo en bloques de 30 s | Python |
-| pasada1 | La IA lee el diario por tramos y saca capítulos y momentos candidatos | Claude u Ollama |
-| pasada2 | La IA elige los momentos para 20-25 min con progresión | Claude u Ollama |
+| cronica | La IA «visiona» la partida entera en orden y toma notas como un editor: episodios, qué pasa y POR QUÉ, cómo acaba, qué interesa (`cronica.txt`). No depende del prompt | Claude u Ollama |
+| guion | Con esas notas y tu prompt, decide qué historia cuenta el vídeo y en qué secuencias | Claude u Ollama |
+| seleccion | Corta cada secuencia viendo el detalle (frases exactas, imágenes, sonidos) y luego revisa el corte entero como un espectador | Claude u Ollama |
 | cortes | Amplía los cortes para no partir frases, une clips cercanos, quita tiempos muertos (sin voz ni acción), crea EDL | Python |
 | render | Corta y une el vídeo final | ffmpeg (NVENC) |
 
@@ -120,8 +121,9 @@ El `config.toml` de siempre también se abre como proyecto.
    de audio: mezcla, micro y juego.
 
 ### Repetir solo una parte
-- Otra selección de momentos (por ejemplo, con otra duración): `python editar.py config.toml --desde pasada2`
-- Volver a analizar la partida: `--desde pasada1`
+- Otro vídeo con la misma partida (otro prompt u otra duración): basta con cambiarlo y pulsar ▶ Analizar; se
+  repite desde el guion y la crónica se aprovecha. A mano: `python editar.py config.toml --desde guion`
+- Que la IA vuelva a visionar la partida: `--desde cronica`
 - Todo se reanuda: si se corta a mitad de la descripción de fotogramas, sigue donde lo dejó.
 - Análisis hechos con la versión anterior (fotogramas descritos uno a uno, sin sonidos): repite desde «sonidos»
   (↻ en la pestaña Proceso) para tener los sonidos, o desde «describir» para describir por secuencias. Ambos
@@ -137,7 +139,8 @@ Tendrás los cortes en la línea de tiempo para ajustarlos a mano.
   cada petición tarda más que con una imagen, pero hay muchas menos. Baja `imagenes` o sube `secuencia_s` para ir más rápido.
   Da igual cuántos fotogramas captures (1 cada 1,5 s en directo está bien): solo cambia cuántas imágenes se miden.
 - Sonidos: unos minutos.
-- Pasadas de IA: unos minutos. Con Claude solo se envía texto (~100.000 tokens en total).
+- IA (crónica + guion + selección): solo texto. Para 1 h de partida, unas 15-20 peticiones: 6 de crónica (una cada
+  10 min), 1 de guion, 1 por secuencia y 1-3 de revisión. Al cambiar el prompt solo se repiten guion y selección.
 - Render: unos minutos con NVENC.
 
 ## Claude u Ollama para el montaje
